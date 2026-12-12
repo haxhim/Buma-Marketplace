@@ -1,0 +1,894 @@
+{
+  "schema": 1,
+  "id": "buma-kids",
+  "version": "1.0.0",
+  "name": "Buma Kids",
+  "summary": {
+    "ms": "Cuti sekolah di rumah pun seronok! Selesaikan misteri wau bulan, buka panggung stoking dan rancang piknik keluarga.",
+    "en": "Turn the school holidays into an adventure at home. Solve a missing kite mystery, put on a sock puppet show and plan a family picnic."
+  },
+  "theme": "sun",
+  "workspace": "kids",
+  "templates": [
+    {
+      "id": "pasar-pagi",
+      "name": {
+        "ms": "Misi sarapan di pasar pagi",
+        "en": "Breakfast at the morning market"
+      },
+      "goal": {
+        "ms": "Ikut Hana dari gerai ke gerai. Gunakan jari atau lukis kuih untuk membantu Hana mengira.",
+        "en": "Join Hana at the market. Count on your fingers or draw the treats to help her solve each puzzle."
+      },
+      "activity": "quiz",
+      "items": [
+        {
+          "text": {
+            "ms": "Hana pilih 3 ketul kuih lapis dan 4 biji onde-onde. Berapa semuanya?",
+            "en": "Hana picks 3 pieces of kuih lapis and 4 onde-onde. How many treats is that?"
+          },
+          "detail": {
+            "ms": "Lukis 3 petak dan 4 bulatan. Kira kesemuanya dan kamu dapat 7.",
+            "en": "Draw 3 squares and 4 circles. Count them all to get 7."
+          },
+          "choices": [
+            {
+              "ms": "6",
+              "en": "6"
+            },
+            {
+              "ms": "7",
+              "en": "7"
+            },
+            {
+              "ms": "8",
+              "en": "8"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Ada 9 biji karipap di atas dulang. Pak Cik Din jual 2 biji. Berapa yang tinggal?",
+            "en": "There are 9 curry puffs on a tray. Uncle Din sells 2. How many are left?"
+          },
+          "detail": {
+            "ms": "Tutup 2 daripada 9 bulatan dengan jari. Masih nampak 7 bulatan.",
+            "en": "Cover 2 of 9 circles with your fingers. You can still see 7."
+          },
+          "choices": [
+            {
+              "ms": "7",
+              "en": "7"
+            },
+            {
+              "ms": "8",
+              "en": "8"
+            },
+            {
+              "ms": "11",
+              "en": "11"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": {
+            "ms": "Sebungkus nasi lemak berharga RM2. Berapa harga 3 bungkus?",
+            "en": "One packet of nasi lemak costs RM2. How much are 3 packets?"
+          },
+          "detail": {
+            "ms": "Kira dua-dua sambil tepuk tangan. Dua, empat, enam!",
+            "en": "Clap once per packet and count in twos. Two, four, six!"
+          },
+          "choices": [
+            {
+              "ms": "RM3",
+              "en": "RM3"
+            },
+            {
+              "ms": "RM5",
+              "en": "RM5"
+            },
+            {
+              "ms": "RM6",
+              "en": "RM6"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Hana bayar RM10 untuk sarapan berharga RM6. Berapakah baki wangnya?",
+            "en": "Hana pays with RM10 for a breakfast that costs RM6. How much change does she get?"
+          },
+          "detail": {
+            "ms": "Kira dari 6 hingga 10. Empat langkah lagi, jadi bakinya RM4.",
+            "en": "Count up from 6 to 10. That takes four steps, so her change is RM4."
+          },
+          "choices": [
+            {
+              "ms": "RM3",
+              "en": "RM3"
+            },
+            {
+              "ms": "RM4",
+              "en": "RM4"
+            },
+            {
+              "ms": "RM6",
+              "en": "RM6"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Empat orang berkongsi 12 potong betik sama rata. Berapa potong seorang dapat?",
+            "en": "Four people share 12 slices of papaya equally. How many slices does each person get?"
+          },
+          "detail": {
+            "ms": "Bayangkan 4 pinggan. Letak satu potong di setiap pinggan. Selepas 3 pusingan, habis semua betik.",
+            "en": "Imagine 4 plates. Give each plate one slice at a time. After 3 rounds, all 12 slices are gone."
+          },
+          "choices": [
+            {
+              "ms": "2",
+              "en": "2"
+            },
+            {
+              "ms": "4",
+              "en": "4"
+            },
+            {
+              "ms": "3",
+              "en": "3"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Hana ada RM5. Dia mahu beli jus RM3 dan pisang RM2. Cukupkah wangnya?",
+            "en": "Hana has RM5. A juice costs RM3 and bananas cost RM2. Does she have enough?"
+          },
+          "detail": {
+            "ms": "RM3 campur RM2 tepat RM5. Tiada baki dan tiada yang kurang.",
+            "en": "RM3 plus RM2 makes exactly RM5. She has just enough."
+          },
+          "choices": [
+            {
+              "ms": "Cukup-cukup",
+              "en": "Exactly enough"
+            },
+            {
+              "ms": "Kurang RM1",
+              "en": "RM1 short"
+            },
+            {
+              "ms": "Lebih RM1",
+              "en": "RM1 left over"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "teka-haiwan",
+      "name": {
+        "ms": "Siapa di kebun Nenek?",
+        "en": "Who's in Grandma's garden?"
+      },
+      "goal": {
+        "ms": "Bacakan petunjuk kepada keluarga. Teka haiwan itu sebelum membalikkan kad, kemudian cuba gayanya bersama-sama!",
+        "en": "Read each clue aloud. Guess the animal before you turn the card over, then act it out together!"
+      },
+      "activity": "cards",
+      "items": [
+        {
+          "text": {
+            "ms": "Aku bawa rumah berpusing di belakang. Selepas hujan, aku tinggalkan jalan yang berkilat.",
+            "en": "I carry a spiral house on my back. After rain I leave a shiny trail."
+          },
+          "detail": {
+            "ms": "Siput! Genggam sebelah tangan sebagai cangkerang. Gerakkan dua jari tangan satu lagi seperti sesungut.",
+            "en": "A snail! Make a shell with one fist and wiggle two fingers of your other hand like feelers."
+          }
+        },
+        {
+          "text": {
+            "ms": "Aku berenang ketika kecil. Kini aku melompat di tepi kolam sambil berbunyi kung kang.",
+            "en": "I swam as a baby. Now I hop beside the pond and croak."
+          },
+          "detail": {
+            "ms": "Katak! Lompatkan dua jari seperti katak dari satu daun teratai ke daun yang lain.",
+            "en": "A frog! Hop two fingers from one imaginary lily pad to the next."
+          }
+        },
+        {
+          "text": {
+            "ms": "Aku ada lapan kaki. Jaring halusku berkilau apabila terkena embun pagi.",
+            "en": "I have eight legs. My fine web sparkles with morning dew."
+          },
+          "detail": {
+            "ms": "Labah-labah! Rapatkan ibu jari dan gerakkan lapan jari lain di atas meja.",
+            "en": "A spider! Touch your thumbs together and make the other eight fingers scuttle across the table."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dulu aku ulat beluncas yang suka makan daun. Kini sayapku besar dan berwarna-warni.",
+            "en": "I used to be a leaf-munching caterpillar. Now I have big, colourful wings."
+          },
+          "detail": {
+            "ms": "Rama-rama! Silangkan ibu jari dan kepakkan tangan perlahan-lahan seperti sayap.",
+            "en": "A butterfly! Cross your thumbs and flap your hands gently like wings."
+          }
+        },
+        {
+          "text": {
+            "ms": "Aku suka pisang. Dengan tangan yang panjang aku berayun dari dahan ke dahan sambil menjerit riang.",
+            "en": "I like bananas. I swing from branch to branch on long arms and chatter away."
+          },
+          "detail": {
+            "ms": "Monyet! Buat muka lucu sambil mengupas pisang olok-olok.",
+            "en": "A monkey! Pull a funny face as you peel an imaginary banana."
+          }
+        },
+        {
+          "text": {
+            "ms": "Ekorku kembang. Aku pantas memanjat pokok dan menggigit buah dengan gigi depan.",
+            "en": "My tail is bushy. I race up trees and nibble fruit with my front teeth."
+          },
+          "detail": {
+            "ms": "Tupai! Rapatkan tangan ke pipi dan pura-pura menggigit sebiji jambu kecil.",
+            "en": "A squirrel! Hold your hands close to your cheeks and pretend to nibble a tiny guava."
+          }
+        }
+      ]
+    },
+    {
+      "id": "misteri-wau",
+      "name": {
+        "ms": "Misteri wau bulan yang hilang",
+        "en": "The missing wau bulan"
+      },
+      "goal": {
+        "ms": "Semalam angin kencang. Ke mana perginya wau bulan Afiq? Susun cebisan cerita mengikut jejak petunjuk, kemudian ceritakan semula.",
+        "en": "Last night was windy. Where did Afiq's moon kite go? Follow the clues to put the story in order, then tell it in your own words."
+      },
+      "activity": "sequence",
+      "items": [
+        {
+          "text": {
+            "ms": "Pagi itu, Afiq nampak cangkuk wau kosong. Seutas benang merah menjulur dari cangkuk ke pintu.",
+            "en": "That morning, Afiq spotted an empty kite hook. A red string ran from the hook to the door."
+          },
+          "detail": {
+            "ms": "Di sinilah misteri bermula. Wau tiada di tempat biasa.",
+            "en": "The mystery starts here. The kite is missing from its usual spot."
+          }
+        },
+        {
+          "text": {
+            "ms": "Di hujung benang merah di pintu, Afiq jumpa reben emas dengan kesan tapak kaki kucing.",
+            "en": "At the end of the red string by the door, Afiq found a gold ribbon with a muddy paw print."
+          },
+          "detail": {
+            "ms": "Benang dari cangkuk membawa Afiq ke reben.",
+            "en": "The string led from the hook to the ribbon."
+          }
+        },
+        {
+          "text": {
+            "ms": "Afiq ikut kesan tapak kaki dari reben hingga ke bakul rotan di serambi.",
+            "en": "Afiq followed a trail of paw prints from the ribbon to a rattan basket on the porch."
+          },
+          "detail": {
+            "ms": "Tapak kaki itu menjadi petunjuk baharu.",
+            "en": "The paw prints became his next clue."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dari dalam bakul, Si Tompok mengiau lalu berlari ke belakang pasu bunga raya.",
+            "en": "Tompok meowed from inside the basket and dashed behind a hibiscus pot."
+          },
+          "detail": {
+            "ms": "Kini Afiq tahu siapa yang meninggalkan kesan tapak kaki.",
+            "en": "Now Afiq knew who had left those paw prints."
+          }
+        },
+        {
+          "text": {
+            "ms": "Di belakang pasu itu terselit wau bulan Afiq. Reben emas pada ekornya sudah tercabut!",
+            "en": "There was Afiq's moon kite, tucked behind the pot. Its gold tail ribbon was missing!"
+          },
+          "detail": {
+            "ms": "Afiq sudah menemui waunya tetapi ekornya perlu dibaiki.",
+            "en": "Afiq had found the kite, but its tail needed fixing."
+          }
+        },
+        {
+          "text": {
+            "ms": "Afiq ikat semula reben emas pada ekor wau. Dia tunjukkan wau itu kepada Si Tompok.",
+            "en": "Afiq tied the ribbon he had found back onto the kite's tail. He showed the kite to Tompok."
+          },
+          "detail": {
+            "ms": "Misteri selesai! Agaknya bagaimana wau itu boleh sampai ke sana?",
+            "en": "Mystery solved! How do you think the kite got there?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "panggung-stoking",
+      "name": {
+        "ms": "Panggung stoking di ruang tamu",
+        "en": "Living room sock theatre"
+      },
+      "goal": {
+        "ms": "Dua stoking, satu durian yang boleh bercakap! Bahagikan tugas dan pentaskan cerita dua minit untuk keluarga.",
+        "en": "Two socks and a talking durian! Share the jobs and put on a two-minute show for your family."
+      },
+      "activity": "board",
+      "items": [
+        {
+          "text": {
+            "ms": "Pilih pelakon stoking",
+            "en": "Cast your sock puppets"
+          },
+          "detail": {
+            "ms": "Cari dua stoking bersih. Satu menjadi buah durian yang pemalu, satu lagi menjadi peniaga buah yang suka menyanyi.",
+            "en": "Find two clean socks. One is a shy durian and the other is a fruit seller who loves to sing."
+          }
+        },
+        {
+          "text": {
+            "ms": "Cipta dua suara",
+            "en": "Invent two voices"
+          },
+          "detail": {
+            "ms": "Cuba sebut “Selamat pagi!” dengan suara halus dan suara garau. Suara mana sesuai untuk durian?",
+            "en": "Try saying “Good morning!” in a squeak and a rumble. Which voice suits the durian?"
+          }
+        },
+        {
+          "text": {
+            "ms": "Buka gerai buah",
+            "en": "Set up the fruit stall"
+          },
+          "detail": {
+            "ms": "Susun dua kusyen sebagai kaunter. Lukis tanda harga yang lucu, misalnya “Sebiji durian, tiga senyuman”.",
+            "en": "Use two cushions as a counter. Draw a funny price sign like “One durian for three smiles”."
+          }
+        },
+        {
+          "text": {
+            "ms": "Latih babak kejutan",
+            "en": "Rehearse the surprise"
+          },
+          "detail": {
+            "ms": "Peniaga mula menyanyi. Durian tiba-tiba bersin! Apakah yang dikatakan oleh peniaga apabila buahnya menjawab?",
+            "en": "The seller starts singing. Suddenly the durian sneezes! What does the seller say when the fruit talks back?"
+          }
+        },
+        {
+          "text": {
+            "ms": "Minta penonton pilih penamat",
+            "en": "Let the audience pick the ending"
+          },
+          "detail": {
+            "ms": "Tanya sama ada durian patut menyanyi bersama atau membuka gerai sendiri. Latih kedua-dua penamat.",
+            "en": "Ask whether the durian should sing along or open a stall of its own. Practise both endings."
+          }
+        },
+        {
+          "text": {
+            "ms": "Tiba masa persembahan!",
+            "en": "It's showtime!"
+          },
+          "detail": {
+            "ms": "Jemput keluarga, mainkan babak dan ikut pilihan penonton. Akhiri dengan kedua-dua stoking tunduk hormat.",
+            "en": "Invite your family, act out the scene and follow the audience vote. End with both socks taking a bow."
+          }
+        }
+      ]
+    },
+    {
+      "id": "piknik-keluarga",
+      "name": {
+        "ms": "Cabaran piknik RM30",
+        "en": "The RM30 picnic challenge"
+      },
+      "goal": {
+        "ms": "Tetapkan had RM30 untuk empat orang. Kekalkan empat sandwic dan air minuman. Tukar kos barang yang dibawa dari rumah kepada RM0. Cukupkah bajet kamu?",
+        "en": "Set a RM30 limit for four people. Keep four sandwiches and drinking water. Set items you can bring from home to RM0. Can you stay within budget?"
+      },
+      "activity": "budget",
+      "items": [
+        {
+          "text": {
+            "ms": "Empat sandwic telur",
+            "en": "Four egg sandwiches"
+          },
+          "detail": {
+            "ms": "Setiap orang mendapat satu sandwic berharga RM3. Kekalkan jumlah ini.",
+            "en": "Everyone gets one RM3 sandwich. Keep this amount."
+          },
+          "amount": 12
+        },
+        {
+          "text": {
+            "ms": "Sebotol besar air minuman",
+            "en": "Large bottle of drinking water"
+          },
+          "detail": {
+            "ms": "Beli sebotol besar atau isi botol sendiri di rumah tanpa belanja tambahan.",
+            "en": "Buy a large bottle or fill one at home at no extra cost."
+          },
+          "amount": 4
+        },
+        {
+          "text": {
+            "ms": "Empat potong tembikai",
+            "en": "Four watermelon slices"
+          },
+          "detail": {
+            "ms": "Sepotong berharga RM2. Cuba gantikan dengan empat biji pisang berharga RM4 semuanya.",
+            "en": "Each slice costs RM2. Try swapping them for four bananas costing RM4 in total."
+          },
+          "amount": 8
+        },
+        {
+          "text": {
+            "ms": "Sewa tikar",
+            "en": "Picnic mat rental"
+          },
+          "detail": {
+            "ms": "Sewa tikar di taman atau pinjam tikar Nenek secara percuma.",
+            "en": "Rent a mat at the park or borrow Grandma's mat for free."
+          },
+          "amount": 6
+        },
+        {
+          "text": {
+            "ms": "Bola untuk bermain",
+            "en": "Ball for a game"
+          },
+          "detail": {
+            "ms": "Beli bola kecil atau bawa bola yang sudah ada di rumah.",
+            "en": "Buy a small ball or bring one you already have."
+          },
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "muzium-rumah",
+      "name": {
+        "ms": "Muzium mini cuti sekolah",
+        "en": "My holiday mini museum"
+      },
+      "goal": {
+        "ms": "Buka muzium sekecil dulang. Pilih tiga benda biasa dari rumah dan ceritakan sebab setiap satu istimewa kepada seorang pelawat.",
+        "en": "Open a museum the size of a tray. Choose three everyday things from home and tell one visitor why each is special."
+      },
+      "activity": "checklist",
+      "items": [
+        {
+          "text": {
+            "ms": "Pilih tema pameran",
+            "en": "Pick a theme"
+          },
+          "detail": {
+            "ms": "Cuba “Benda yang bulat”, “Kenangan kampung” atau “Semua benda biru”. Beri nama kepada muzium kamu.",
+            "en": "Try “Round things”, “Village memories” or “Everything blue”. Give your museum a name."
+          }
+        },
+        {
+          "text": {
+            "ms": "Cari tiga bahan pameran",
+            "en": "Find three exhibits"
+          },
+          "detail": {
+            "ms": "Cari tiga benda kecil yang sepadan dengan tema. Minta izin sebelum meminjam barang keluarga.",
+            "en": "Find three small objects that fit your theme. Ask before borrowing anything from your family."
+          }
+        },
+        {
+          "text": {
+            "ms": "Tulis label rahsia",
+            "en": "Make secret labels"
+          },
+          "detail": {
+            "ms": "Lipat tiga keping kertas. Lukis petunjuk di luar dan tulis nama benda di dalamnya.",
+            "en": "Fold three slips of paper. Draw a clue on the outside and write the object's name inside."
+          }
+        },
+        {
+          "text": {
+            "ms": "Susun galeri",
+            "en": "Arrange the gallery"
+          },
+          "detail": {
+            "ms": "Letakkan tiga benda di atas dulang. Padankan setiap benda dengan labelnya dan pilih laluan untuk pelawat.",
+            "en": "Place the three objects on a tray. Match each one with its label and choose a route for your visitor."
+          }
+        },
+        {
+          "text": {
+            "ms": "Bawa pelawat menjelajah",
+            "en": "Give a guided tour"
+          },
+          "detail": {
+            "ms": "Ajak pelawat teka nama setiap benda sebelum membuka label. Ceritakan satu kenangan tentang benda kegemaran kamu.",
+            "en": "Ask your visitor to guess each object before opening its label. Share one memory about your favourite exhibit."
+          }
+        },
+        {
+          "text": {
+            "ms": "Tutup muzium",
+            "en": "Close the museum"
+          },
+          "detail": {
+            "ms": "Tanya pameran mana paling menarik dan mengapa. Pulangkan semua benda ke tempat asal.",
+            "en": "Ask which exhibit was the most interesting and why. Return each object to its home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "posmen-tapir",
+      "name": {
+        "ms": "Posmen Tapir dan peta kampung",
+        "en": "Tapir's village mail route"
+      },
+      "goal": {
+        "ms": "Tolong Tapir hantar kad hari jadi ke rumah Tok Wan. Padankan tempat tiba dengan tempat mula arahan seterusnya. Lukis laluan pada kertas petak dan cuba ikut dengan jari.",
+        "en": "Help Tapir deliver a birthday card to Grandpa. Match each stop to the start of the next direction. Draw the route on squared paper and trace it with a finger."
+      },
+      "activity": "sequence",
+      "items": [
+        {
+          "text": {
+            "ms": "Bermula di pejabat pos, gerak dua petak ke kanan hingga ke pokok mangga.",
+            "en": "From the post office, move right two squares to the mango tree."
+          },
+          "detail": {
+            "ms": "Letak jari di penjuru kiri bawah peta. Kira dua petak ke kanan.",
+            "en": "Start at the bottom left of your map. Count two squares to the right."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dari pokok mangga, naik satu petak ke pondok biru.",
+            "en": "From the mango tree, go up one square to the blue hut."
+          },
+          "detail": {
+            "ms": "Lukis bumbung biru di atas pokok mangga pada peta.",
+            "en": "Draw a blue roof one square above the mango tree on your map."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dari pondok biru, gerak dua petak ke kanan untuk menyeberangi jambatan.",
+            "en": "From the blue hut, move right two squares across the bridge."
+          },
+          "detail": {
+            "ms": "Lukis jambatan yang menghubungkan pondok dengan tebing sebelah.",
+            "en": "Draw a bridge connecting the hut to the far bank."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dari hujung jambatan, naik dua petak hingga ke gerai jagung.",
+            "en": "From the far end of the bridge, go up two squares to the corn stall."
+          },
+          "detail": {
+            "ms": "Nampak jagung kuning? Tapir semakin dekat dengan rumah Tok Wan.",
+            "en": "Spot the yellow corn? Tapir is getting close to Grandpa's house."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dari gerai jagung, gerak satu petak ke kiri hingga ke rumah Tok Wan.",
+            "en": "From the corn stall, go one square left to Grandpa's house."
+          },
+          "detail": {
+            "ms": "Kad selamat sampai! Bolehkah kamu tunjuk jalan pulang dari rumah Tok Wan ke pejabat pos?",
+            "en": "The card has arrived! Can you trace a path from Grandpa's house back to the post office?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rentak-kompang",
+      "name": {
+        "ms": "Gema kompang lapan kiraan",
+        "en": "Eight beats of kompang"
+      },
+      "goal": {
+        "ms": "Bayangkan tangan kamu sepasang kompang. Sebut “dum” sambil menepuk paha dan “pak” sambil bertepuk tangan. Hati-hati, “diam” bermakna satu kiraan tanpa bunyi!",
+        "en": "Imagine your hands are kompang drums. Tap your knees for “dum” and clap for “pak”. Each “rest” lasts one silent beat. Play the pattern, then flip for a new challenge."
+      },
+      "activity": "cards",
+      "items": [
+        {
+          "text": {
+            "ms": "Dum dum pak pak • Dum dum pak pak",
+            "en": "Dum dum pak pak • Dum dum pak pak"
+          },
+          "detail": {
+            "ms": "Pusingan kedua, cuba main rentak sama sambil mengira satu hingga lapan.",
+            "en": "Play the pattern again while counting from one to eight."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dum pak dum pak • Dum pak dum pak",
+            "en": "Dum pak dum pak • Dum pak dum pak"
+          },
+          "detail": {
+            "ms": "Bergilir dengan rakan. Seorang main “dum” dan seorang lagi main “pak”.",
+            "en": "Share the pattern. One person plays the “dum” beats and the other plays the “pak” beats."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dum diam pak diam • Dum diam pak diam",
+            "en": "Dum rest pak rest • Dum rest pak rest"
+          },
+          "detail": {
+            "ms": "Ada empat kiraan senyap. Goyangkan jari apabila tiba masa diam.",
+            "en": "There are four silent beats. Wiggle your fingers during each rest."
+          }
+        },
+        {
+          "text": {
+            "ms": "Pak pak dum diam • Pak pak dum diam",
+            "en": "Pak pak dum rest • Pak pak dum rest"
+          },
+          "detail": {
+            "ms": "Minta rakan ulang empat kiraan pertama seperti gema. Bolehkah kamu tamat serentak?",
+            "en": "Ask a friend to echo the first four beats. Can you finish the next round together?"
+          }
+        },
+        {
+          "text": {
+            "ms": "Dum pak pak diam • Pak dum dum diam",
+            "en": "Dum pak pak rest • Pak dum dum rest"
+          },
+          "detail": {
+            "ms": "Tukar tempat “dum” dengan “pak”. Kekalkan kiraan senyap di tempat asal.",
+            "en": "Swap “dum” and “pak”. Keep each rest in its original place."
+          }
+        },
+        {
+          "text": {
+            "ms": "Cipta rentak sendiri dengan lapan kiraan termasuk dua kiraan senyap.",
+            "en": "Make your own eight-beat pattern with two silent beats."
+          },
+          "detail": {
+            "ms": "Contohnya, “Pak diam dum dum • Pak diam pak dum”. Cuba cipta satu lagi rentak untuk keluarga tiru.",
+            "en": "Try “Pak rest dum dum • Pak rest pak dum”. Invent another pattern for your family to copy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jambatan-kertas",
+      "name": {
+        "ms": "Cabaran jambatan kertas",
+        "en": "The paper bridge challenge"
+      },
+      "goal": {
+        "ms": "Kertas rata atau berlipat boleh menampung lebih banyak pemadam? Buat tekaan dan uji dua jambatan kecil di atas meja.",
+        "en": "Will flat or folded paper hold more erasers? Make a prediction and test two tiny bridges on a table."
+      },
+      "activity": "checklist",
+      "items": [
+        {
+          "text": {
+            "ms": "Sediakan bahan",
+            "en": "Gather your materials"
+          },
+          "detail": {
+            "ms": "Ambil dua buku sama tebal, dua helai kertas sama saiz dan beberapa pemadam kecil yang sama berat.",
+            "en": "Find two books of equal thickness, two identical sheets of paper and some small erasers of equal weight."
+          }
+        },
+        {
+          "text": {
+            "ms": "Buat tekaan",
+            "en": "Make a prediction"
+          },
+          "detail": {
+            "ms": "Lukis satu jambatan rata dan satu jambatan berlipat. Bulatkan jambatan yang kamu rasa lebih kuat.",
+            "en": "Sketch one flat bridge and one folded bridge. Circle the one you think will hold more."
+          }
+        },
+        {
+          "text": {
+            "ms": "Uji kertas rata",
+            "en": "Test the flat sheet"
+          },
+          "detail": {
+            "ms": "Letak dua buku sejarak satu tapak tangan. Rentangkan kertas rata. Letak pemadam satu demi satu di tengah dan catat jumlah yang dapat ditampung.",
+            "en": "Set the books a handspan apart. Lay the sheet across them. Add erasers to the centre one at a time and record how many stay up."
+          }
+        },
+        {
+          "text": {
+            "ms": "Uji kertas berlipat",
+            "en": "Test the folded sheet"
+          },
+          "detail": {
+            "ms": "Lipat kertas kedua seperti kipas dari satu sisi panjang. Kekalkan jarak buku dan letak pemadam yang sama di tengah jambatan baharu.",
+            "en": "Fold the second sheet like a fan along its long edge. Keep the books in place and test the same erasers in the middle."
+          }
+        },
+        {
+          "text": {
+            "ms": "Lukis keputusan",
+            "en": "Draw the results"
+          },
+          "detail": {
+            "ms": "Lukis satu kotak bagi setiap pemadam yang dapat ditampung. Barisan mana lebih panjang? Bagaimana jika kedua-duanya sama?",
+            "en": "Draw one square per eraser held. Which row is longer? What if the rows tie?"
+          }
+        },
+        {
+          "text": {
+            "ms": "Ulang dengan lipatan lain",
+            "en": "Try another fold"
+          },
+          "detail": {
+            "ms": "Ubah saiz lipatan sahaja. Lihat sama ada keputusan berubah dan ceritakan apa yang kamu perhatikan.",
+            "en": "Change only the size of the folds. See if your results change and tell someone what you noticed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sayap-wau",
+      "name": {
+        "ms": "Corak cermin pada wau",
+        "en": "Mirror patterns on a kite"
+      },
+      "goal": {
+        "ms": "Bayangkan satu garisan dari atas ke bawah di tengah wau. Jadikan dua sayapnya seperti bayangan dalam cermin. Lukis corak kamu selepas bermain!",
+        "en": "Imagine a line running down the middle of a kite. Make its wings mirror each other. Draw your pattern when you finish!"
+      },
+      "activity": "quiz",
+      "items": [
+        {
+          "text": {
+            "ms": "Ada dua bunga di sayap kiri. Berapa bunga perlu ada di sayap kanan supaya sepadan?",
+            "en": "There are two flowers on the left wing. How many matching flowers belong on the right?"
+          },
+          "detail": {
+            "ms": "Setiap bunga di kiri ada pasangannya di kanan. Dua di kiri, dua di kanan.",
+            "en": "Each flower on the left has a partner on the right. Two on each side."
+          },
+          "choices": [
+            {
+              "ms": "1",
+              "en": "1"
+            },
+            {
+              "ms": "2",
+              "en": "2"
+            },
+            {
+              "ms": "4",
+              "en": "4"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Bintang di kiri dekat dengan hujung atas wau. Di manakah pasangannya di kanan?",
+            "en": "A star on the left is near the top of the kite. Where does its partner go on the right?"
+          },
+          "detail": {
+            "ms": "Cermin di tengah wau menukar kiri dengan kanan. Ketinggian bintang kekal sama.",
+            "en": "The centre line swaps left and right. The star stays at the same height."
+          },
+          "choices": [
+            {
+              "ms": "Dekat hujung atas",
+              "en": "Near the top"
+            },
+            {
+              "ms": "Dekat hujung bawah",
+              "en": "Near the bottom"
+            },
+            {
+              "ms": "Pada ekor wau",
+              "en": "On the tail"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": {
+            "ms": "Anak panah di sayap kiri menghala ke kiri. Ke mana anak panah cerminnya menghala?",
+            "en": "An arrow on the left wing points left. Which way does its mirror arrow point?"
+          },
+          "detail": {
+            "ms": "Kedua-dua anak panah menghala keluar dari tengah wau.",
+            "en": "Both arrows point away from the middle of the kite."
+          },
+          "choices": [
+            {
+              "ms": "Kiri",
+              "en": "Left"
+            },
+            {
+              "ms": "Atas",
+              "en": "Up"
+            },
+            {
+              "ms": "Kanan",
+              "en": "Right"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Tiga titik kuning di setiap sayap. Berapa titik kuning pada kedua-dua sayap?",
+            "en": "Three yellow dots on each wing. How many yellow dots are there across both wings?"
+          },
+          "detail": {
+            "ms": "Gabungkan dua kumpulan tiga titik. Tiga campur tiga ialah enam.",
+            "en": "Put two groups of three dots together. Three plus three makes six."
+          },
+          "choices": [
+            {
+              "ms": "3",
+              "en": "3"
+            },
+            {
+              "ms": "6",
+              "en": "6"
+            },
+            {
+              "ms": "9",
+              "en": "9"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Kamu padam satu titik kuning di kiri. Apakah cara untuk memadankan sayap sambil mengurangkan jumlah titik?",
+            "en": "You erase one yellow dot on the left. How can you match the wings using fewer dots?"
+          },
+          "detail": {
+            "ms": "Padam pasangan titik itu di kanan. Kini tinggal dua titik pada setiap sayap.",
+            "en": "Erase its matching dot on the right. Two dots now remain on each wing."
+          },
+          "choices": [
+            {
+              "ms": "Padam pasangannya di kanan",
+              "en": "Erase its partner on the right"
+            },
+            {
+              "ms": "Tambah satu di kiri",
+              "en": "Add one on the left"
+            },
+            {
+              "ms": "Padam dua di kanan",
+              "en": "Erase two on the right"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

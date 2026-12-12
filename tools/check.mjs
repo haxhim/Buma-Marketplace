@@ -1,0 +1,175 @@
+// Pemeriksa luar talian. Semua fail modul dibaca sebagai data.
+import { readFileSync, readdirSync, lstatSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const modules = fileURLToPath(new URL("../modules/", import.meta.url));
+const official = new Map(["kids", "teens", "uni", "business"].map((id) => ["buma-" + id, id]));
+const activities = ["quiz", "cards", "checklist", "budget", "board", "sequence"];
+const workspaces = ["learn", ...official.values(), "accounting", "marketing"];
+const themes = ["sun", "violet", "ocean", "jade", "rose", "amber"];
+const slug = /^[a-z][a-z0-9-]{1,49}$/;
+const utf8 = new TextDecoder("utf-8", { fatal: true });
+
+function check(ok, path, reason) {
+  if (!ok) throw new Error(path + " — " + reason);
+}
+
+function readJson(path, limit = Infinity) {
+  const stat = lstatSync(path);
+  check(stat.isFile(), path, "fail biasa diperlukan");
+  check(stat.size <= limit, path, "melebihi 64 KiB");
+  try {
+    return JSON.parse(utf8.decode(readFileSync(path)));
+  } catch (error) {
+    throw new Error(path + " — " + error.message);
+  }
+}
+
+function object(value, path, fields) {
+  check(value && typeof value === "object" && !Array.isArray(value), path, "objek diperlukan");
+  if (!fields) return;
+  for (const key of fields) check(Object.hasOwn(value, key), path, "medan tiada — " + key);
+  for (const key of Object.keys(value)) check(fields.includes(key), path, "medan tidak dikenali — " + key);
+}
+
+function list(value, path, min, max) {
+  check(Array.isArray(value) && value.length >= min && value.length <= max,
+    path, "bilangan entri mestilah " + min + "–" + max);
+}
+
+function text(value, path, min, max) {
+  check(typeof value === "string" && value.trim().length >= min &&
+    value.length <= max && !/[<>\0]/.test(value), path,
+    "teks biasa diperlukan (" + min + "–" + max + " aksara)");
+}
+
+function bilingual(value, path, min, max) {
+  object(value, path, ["ms", "en"]);
+  for (const key of ["ms", "en"]) text(value[key], path + "." + key, min, max);
+}
+
+function checkItem(item, path, activity) {
+  const fields = ["text", "detail"];
+  if (activity === "quiz") fields.push("choices", "answer");
+  if (activity === "budget") fields.push("amount");
+  object(item, path, fields);
+  bilingual(item.text, path + ".text", 1, 140);
+  bilingual(item.detail, path + ".detail", 1, 250);
+  if (activity === "quiz") {
+    list(item.choices, path + ".choices", 2, 4);
+    item.choices.forEach((choice, index) => bilingual(choice, path + ".choices[" + index + "]", 1, 85));
+    check(Number.isInteger(item.answer) && item.answer >= 0 && item.answer < item.choices.length,
+      path + ".answer", "indeks jawapan mesti sepadan dengan pilihan dan bermula pada 0");
+  }
+  if (activity === "budget") {
+    check(Number.isInteger(item.amount) && item.amount >= 0 && item.amount <= 1_000_000,
+      path + ".amount", "gunakan ringgit penuh antara 0 hingga 1,000,000");
+  }
+}
+
+function checkManifest(dir, ids) {
+  const file = join(modules, dir, "buma.json");
+  const data = readJson(file, 64 * 1024);
+  object(data, dir, ["schema", "id", "version", "name", "summary", "workspace", "theme", "templates"]);
+  check(data.schema === 1, dir, "hanya schema 1 disokong");
+  check(typeof data.id === "string" && slug.test(data.id) && dir === data.id,
+    dir, "ID modul mesti sah dan sama dengan nama folder");
+  check(!ids.has(data.id), dir, "ID modul berulang");
+  ids.add(data.id);
+  check(typeof data.version === "string" && /^\d+\.\d+\.\d+$/.test(data.version),
+    dir + ".version", "gunakan tiga nombor seperti 1.0.0");
+  text(data.name, dir + ".name", 2, 54);
+  bilingual(data.summary, dir + ".summary", 3, 240);
+  check(themes.includes(data.theme), dir, "tema tidak dikenali");
+  check(workspaces.includes(data.workspace), dir, "ruang kerja tidak dikenali");
+  const workspace = official.get(dir);
+  if (workspace) check(data.workspace === workspace, dir, "ruang kerja mesti " + workspace);
+  list(data.templates, dir + ".templates", workspace ? 10 : 1, 20);
+  const templates = new Set();
+  for (const [index, template] of data.templates.entries()) {
+    const path = dir + ".templates[" + index + "]";
+    object(template, path, ["id", "name", "goal", "activity", "items"]);
+    check(typeof template.id === "string" && slug.test(template.id) && !templates.has(template.id),
+      path + ".id", "ID templat tidak sah atau berulang");
+    templates.add(template.id);
+    bilingual(template.name, path + ".name", 2, 65);
+    bilingual(template.goal, path + ".goal", 3, 220);
+    check(activities.includes(template.activity), path, "jenis aktiviti tidak dikenali");
+    list(template.items, path + ".items", 2, 12);
+    template.items.forEach((item, i) => checkItem(item, path + ".items[" + i + "]", template.activity));
+  }
+  return templates.size;
+}
+
+// Bandingkan senarai fail dan kandungan asal, termasuk subfolder.
+function sourceFiles(root, prefix = "", files = new Map()) {
+  const dir = join(root, prefix);
+  check(lstatSync(dir).isDirectory(), dir, "folder papan pemuka diperlukan");
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name === ".DS_Store") continue;
+    const key = join(prefix, entry.name);
+    if (entry.isDirectory()) sourceFiles(root, key, files);
+    else {
+      check(entry.isFile(), join(root, key), "fail biasa diperlukan");
+      files.set(key, readFileSync(join(root, key)));
+    }
+  }
+  return files;
+}
+
+function checkStudio(client) {
+  const en = readJson(join(client, "locales", "en.json"));
+  const ms = readJson(join(client, "locales", "ms.json"));
+  for (const [id, workspace] of official) {
+    const dir = join(modules, id);
+    const dashboard = sourceFiles(join(dir, "dashboard"));
+    const source = sourceFiles(join(client, "modules", workspace));
+    check(source.size > 0, id, "sumber papan pemuka kosong");
+    const labels = readJson(join(dir, "labels.json"));
+    object(labels, id + "/labels.json");
+    check(Object.keys(labels).length, id, "senarai terjemahan kosong");
+    for (const file of new Set([...source.keys(), ...dashboard.keys()])) {
+      const name = join(id, "dashboard", file);
+      check(source.has(file), name, "fail tambahan yang tiada dalam Studio");
+      check(dashboard.has(file), name, "salinan fail Studio tiada");
+      check(source.get(file).equals(dashboard.get(file)), name, "kandungan berbeza daripada Studio");
+      // Kesan label literal yang tertinggal semasa menyalin terjemahan.
+      if (/\.[jt]sx?$/.test(file)) {
+        for (const match of source.get(file).toString().matchAll(/\bt\(\s*("(?:[^"\\]|\\.)*")\s*\)/g)) {
+          const key = JSON.parse(match[1]);
+          check(Object.hasOwn(labels, key), name, "label tiada dalam labels.json — " + key);
+        }
+      }
+    }
+    for (const [key, value] of Object.entries(labels)) {
+      const name = id + "/labels.json — " + key;
+      check(key.trim() && typeof value === "string" && value.trim(), name, "terjemahan kosong");
+      check(en[key] === key, name, "kunci berbeza atau tiada dalam en.json");
+      check(ms[key] === value, name, "terjemahan berbeza atau tiada dalam ms.json");
+    }
+  }
+}
+
+function main() {
+  const ids = new Set();
+  let count = 0;
+  for (const entry of readdirSync(modules, { withFileTypes: true })) {
+    if (entry.name === ".DS_Store") continue;
+    check(entry.isDirectory(), entry.name, "setiap entri modules/ mesti berupa folder modul");
+    count += checkManifest(entry.name, ids);
+  }
+  for (const id of official.keys()) check(ids.has(id), id, "folder modul rasmi tiada");
+  if (process.env.STUDIO_PATH) {
+    checkStudio(resolve(process.env.STUDIO_PATH, "studio", "client"));
+    console.log("Kod papan pemuka dan terjemahan sepadan dengan Studio.");
+  }
+  console.log("Lulus — " + ids.size + " modul, " + count + " templat dalam bahasa Melayu dan Inggeris.");
+}
+
+try {
+  main();
+} catch (error) {
+  console.error("Semakan gagal — " + error.message);
+  process.exitCode = 1;
+}

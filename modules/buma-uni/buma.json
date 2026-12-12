@@ -1,0 +1,850 @@
+{
+  "schema": 1,
+  "id": "buma-uni",
+  "version": "1.0.0",
+  "name": "Buma Uni",
+  "summary": {
+    "ms": "Uji dua jadual bas kampus, susun tugasan projek tahun akhir dan berlatih menjawab soalan temu duga latihan industri.",
+    "en": "Test two campus shuttle schedules, organise a final-year project and rehearse an internship interview."
+  },
+  "theme": "ocean",
+  "workspace": "uni",
+  "templates": [
+    {
+      "id": "bas-kampus",
+      "name": {
+        "ms": "Bas kampus • Dua minit lebih awal",
+        "en": "Campus shuttle • Two minutes earlier"
+      },
+      "goal": {
+        "ms": "Tiga penumpang rekaan tiba pada 8.01, 8.04 dan 8.07 pagi. Bandingkan masa menunggu jika bas bertolak pada 8.10 atau 8.08 pagi. Andaikan semua dapat menaiki bas.",
+        "en": "Three fictional passengers arrive at 8.01, 8.04 and 8.07 am. Compare their waits if the bus leaves at 8.10 or 8.08 am. Assume everyone can board."
+      },
+      "activity": "quiz",
+      "items": [
+        {
+          "text": {
+            "ms": "Berapa lama penumpang pertama menunggu bas 8.10 pagi?",
+            "en": "How long does the first passenger wait for the 8.10 am bus?"
+          },
+          "detail": {
+            "ms": "Dari 8.01 hingga 8.10 pagi ada sembilan minit.",
+            "en": "Nine minutes pass between 8.01 and 8.10 am."
+          },
+          "choices": [
+            {
+              "ms": "3 minit",
+              "en": "3 minutes"
+            },
+            {
+              "ms": "7 minit",
+              "en": "7 minutes"
+            },
+            {
+              "ms": "9 minit",
+              "en": "9 minutes"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Berapakah purata masa menunggu untuk bas 8.10 pagi?",
+            "en": "What is the mean wait for the 8.10 am bus?"
+          },
+          "detail": {
+            "ms": "Masa menunggu ialah 9, 6 dan 3 minit. Bahagikan jumlah 18 minit dengan tiga penumpang.",
+            "en": "The waits are 9, 6 and 3 minutes. Divide the total of 18 minutes by three passengers."
+          },
+          "choices": [
+            {
+              "ms": "3 minit",
+              "en": "3 minutes"
+            },
+            {
+              "ms": "6 minit",
+              "en": "6 minutes"
+            },
+            {
+              "ms": "18 minit",
+              "en": "18 minutes"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Jika bas bertolak pada 8.08 pagi, apakah purata baharu?",
+            "en": "If the bus leaves at 8.08 am, what is the new mean?"
+          },
+          "detail": {
+            "ms": "Kini mereka menunggu 7, 4 dan 1 minit. Jumlah 12 minit dibahagi tiga memberikan purata 4 minit.",
+            "en": "The waits are now 7, 4 and 1 minute. The total is 12 minutes, which gives a mean of 4 minutes."
+          },
+          "choices": [
+            {
+              "ms": "4 minit",
+              "en": "4 minutes"
+            },
+            {
+              "ms": "6 minit",
+              "en": "6 minutes"
+            },
+            {
+              "ms": "8 minit",
+              "en": "8 minutes"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": {
+            "ms": "Berapakah jumlah masa yang dijimatkan oleh ketiga-tiga penumpang apabila bas bertolak lebih awal?",
+            "en": "How much time do the three passengers save in total with the earlier departure?"
+          },
+          "detail": {
+            "ms": "Setiap orang menjimatkan dua minit. Tiga kali dua bersamaan enam minit.",
+            "en": "Each person saves two minutes. Three times two gives six minutes."
+          },
+          "choices": [
+            {
+              "ms": "2 minit",
+              "en": "2 minutes"
+            },
+            {
+              "ms": "4 minit",
+              "en": "4 minutes"
+            },
+            {
+              "ms": "6 minit",
+              "en": "6 minutes"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Penumpang keempat tiba pada 8.09 pagi selepas bas 8.08 bertolak. Apakah maklumat yang diperlukan untuk mengira masa menunggunya?",
+            "en": "A fourth passenger arrives at 8.09 am after the 8.08 bus leaves. What else do you need to calculate their wait?"
+          },
+          "detail": {
+            "ms": "Kita perlu tahu bila penumpang itu boleh menaiki bas seterusnya. Purata tiga penumpang awal tidak menjawab soalan ini.",
+            "en": "We need to know when the fourth passenger can take the next bus. The earlier group's average cannot tell us that."
+          },
+          "choices": [
+            {
+              "ms": "Jarak ke fakulti",
+              "en": "Distance to the faculty"
+            },
+            {
+              "ms": "Waktu bas seterusnya",
+              "en": "Time of the next bus"
+            },
+            {
+              "ms": "Purata tiga penumpang tadi",
+              "en": "Mean for the first three"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "pelan-kajian",
+      "name": {
+        "ms": "Susun pelan kajian bas kampus",
+        "en": "Plan a campus shuttle study"
+      },
+      "goal": {
+        "ms": "Penyelia meminta satu kajian rintis sebelum simulasi penuh. Susun langkah supaya setiap hasil digunakan dalam langkah berikutnya.",
+        "en": "Your supervisor requests a pilot before a full simulation. Order the tasks so that each step uses the result of the previous one."
+      },
+      "activity": "sequence",
+      "items": [
+        {
+          "text": {
+            "ms": "Rumuskan soalan tentang kesan dua waktu bertolak terhadap purata masa menunggu.",
+            "en": "Frame a question about how two departure times affect the mean waiting time."
+          },
+          "detail": {
+            "ms": "Tetapkan skop kepada satu hentian dan dua jadual pagi.",
+            "en": "Limit the scope to one stop and two morning schedules."
+          }
+        },
+        {
+          "text": {
+            "ms": "Pilih pemboleh ubah berdasarkan soalan dan sediakan jadual kosong dengan unit minit.",
+            "en": "Use the question to choose variables and build a blank table with units in minutes."
+          },
+          "detail": {
+            "ms": "Sediakan ruang untuk waktu tiba, waktu bertolak dan tempoh menunggu.",
+            "en": "Include arrival time, departure time and waiting duration."
+          }
+        },
+        {
+          "text": {
+            "ms": "Uji jadual kosong dengan tiga waktu tiba rekaan dalam kajian rintis.",
+            "en": "Pilot the blank table with three fictional arrival times."
+          },
+          "detail": {
+            "ms": "Masukkan satu waktu tiba selepas bas bertolak untuk menguji andaian anda.",
+            "en": "Include an arrival after departure to test your assumptions."
+          }
+        },
+        {
+          "text": {
+            "ms": "Baiki jadual berdasarkan ujian rintis dengan menambah waktu bas seterusnya.",
+            "en": "Revise the table after the pilot to include the next bus time."
+          },
+          "detail": {
+            "ms": "Penumpang yang terlepas bas pertama perlu menunggu bas berikutnya.",
+            "en": "Passengers who miss the first bus must wait for the next one."
+          }
+        },
+        {
+          "text": {
+            "ms": "Gunakan jadual yang dibaiki untuk menjalankan simulasi penuh dan hitung purata bagi kedua-dua jadual bas.",
+            "en": "Run the full simulation with the revised table and calculate both mean waits."
+          },
+          "detail": {
+            "ms": "Gunakan set waktu tiba yang sama untuk kedua-dua jadual.",
+            "en": "Use the same set of arrivals for both schedules."
+          }
+        },
+        {
+          "text": {
+            "ms": "Laporkan kedua-dua purata daripada simulasi penuh dan terangkan batasan model.",
+            "en": "Report both means from the full simulation and discuss the model's limits."
+          },
+          "detail": {
+            "ms": "Bezakan hasil simulasi daripada pemerhatian sebenar di kampus.",
+            "en": "Distinguish the simulation findings from actual campus observations."
+          }
+        }
+      ]
+    },
+    {
+      "id": "log-tahun-akhir",
+      "name": {
+        "ms": "Log mingguan projek tahun akhir",
+        "en": "Final-year project weekly log"
+      },
+      "goal": {
+        "ms": "Lengkapkan satu catatan mingguan dalam buku log anda. Kaitkan satu objektif dengan bukti kerja dan satu keputusan yang perlu dibincangkan bersama penyelia.",
+        "en": "Complete one weekly entry in your project log. Link one objective to evidence of work and a decision to discuss with your supervisor."
+      },
+      "activity": "checklist",
+      "items": [
+        {
+          "text": {
+            "ms": "Tetapkan hasil minggu ini",
+            "en": "Define this week's outcome"
+          },
+          "detail": {
+            "ms": "Tulis hasil yang boleh diperiksa, misalnya membandingkan dua jadual bagi 30 waktu tiba rekaan.",
+            "en": "Write a verifiable outcome, such as comparing two schedules across 30 simulated arrivals."
+          }
+        },
+        {
+          "text": {
+            "ms": "Catat satu bacaan",
+            "en": "Record one reading"
+          },
+          "detail": {
+            "ms": "Nyatakan sumber, halaman dan sebab kaedah yang dibaca sesuai atau kurang sesuai untuk projek.",
+            "en": "Record a source, page and reason why the method you read about fits or falls short for this project."
+          }
+        },
+        {
+          "text": {
+            "ms": "Lampirkan bukti bertarikh",
+            "en": "Attach dated evidence"
+          },
+          "detail": {
+            "ms": "Simpan jadual atau graf bersama nombor versi, tarikh ujian dan unit ukuran.",
+            "en": "Save a table or chart with the version, test date and measurement units."
+          }
+        },
+        {
+          "text": {
+            "ms": "Jelaskan satu halangan",
+            "en": "Describe one obstacle"
+          },
+          "detail": {
+            "ms": "Catat keputusan yang terjejas dan tindakan yang sudah dicuba. Sediakan soalan khusus untuk penyelia.",
+            "en": "Identify which result is affected and what you have tried. Prepare a specific question for your supervisor."
+          }
+        },
+        {
+          "text": {
+            "ms": "Rekod keputusan pertemuan",
+            "en": "Record the meeting decision"
+          },
+          "detail": {
+            "ms": "Ringkaskan keputusan bersama penyelia. Tetapkan satu tindakan, orang yang bertanggungjawab dan tarikh semakan.",
+            "en": "Summarise the decision reached with your supervisor. Set one action, an owner and a review date."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pasukan-poster",
+      "name": {
+        "ms": "Pasukan poster penyelidikan",
+        "en": "Research poster team"
+      },
+      "goal": {
+        "ms": "Agihkan peranan untuk menghasilkan poster simulasi bas. Alihkan kad selepas bukti kerja disemak oleh seorang lagi ahli pasukan.",
+        "en": "Assign roles to build a bus simulation poster. Move each task to done once another team member checks its evidence."
+      },
+      "activity": "board",
+      "items": [
+        {
+          "text": {
+            "ms": "Penyelaras • Skop",
+            "en": "Coordinator • Scope"
+          },
+          "detail": {
+            "ms": "Tulis satu soalan kajian dan tetapkan tarikh siap draf sekurang-kurangnya sehari sebelum pembentangan.",
+            "en": "Write a research question and set the draft deadline at least a day before the presentation."
+          }
+        },
+        {
+          "text": {
+            "ms": "Penganalisis • Jadual",
+            "en": "Analyst • Table"
+          },
+          "detail": {
+            "ms": "Hasilkan jadual ketibaan dan tempoh menunggu. Sertakan pengiraan manual bagi satu baris untuk semakan.",
+            "en": "Build the arrival and wait table. Include a hand calculation for one row so others can check it."
+          }
+        },
+        {
+          "text": {
+            "ms": "Penyemak • Pengiraan",
+            "en": "Reviewer • Calculations"
+          },
+          "detail": {
+            "ms": "Kira semula purata secara bebas. Catat sebarang perbezaan dan semak pembahagi sebelum menyerahkan jadual.",
+            "en": "Recalculate the means independently. Record discrepancies and check the divisor before handing over the table."
+          }
+        },
+        {
+          "text": {
+            "ms": "Pereka • Graf",
+            "en": "Designer • Chart"
+          },
+          "detail": {
+            "ms": "Gunakan jadual yang disemak untuk dua bar bermula pada sifar. Labelkan paksi dalam minit dan tandakan data sebagai simulasi.",
+            "en": "Use the checked table to draw two bars starting at zero. Label the axis in minutes and mark the data as simulated."
+          }
+        },
+        {
+          "text": {
+            "ms": "Pembentang • Raptai",
+            "en": "Speaker • Rehearsal"
+          },
+          "detail": {
+            "ms": "Terangkan satu dapatan dan satu batasan dalam 45 saat. Minta pasukan menyemak angka pada poster.",
+            "en": "Explain one finding and one limitation in 45 seconds. Have the team verify the numbers on the poster."
+          }
+        }
+      ]
+    },
+    {
+      "id": "latihan-industri",
+      "name": {
+        "ms": "Temu duga latihan industri",
+        "en": "Internship interview rehearsal"
+      },
+      "goal": {
+        "ms": "Jawab dengan pengalaman sendiri dahulu. Balikkan kad untuk contoh simulasi mengikut kaedah STAR yang merangkumi situasi, tugas, tindakan dan hasil.",
+        "en": "Answer from your own experience first. Flip each card for a simulated example using STAR, covering the situation, task, action and result."
+      },
+      "activity": "cards",
+      "items": [
+        {
+          "text": {
+            "ms": "Situasi • Apakah masalah yang dihadapi pasukan anda?",
+            "en": "Situation • What problem did your team face?"
+          },
+          "detail": {
+            "ms": "Dalam simulasi bas kampus, pasukan kami mendapati masa menunggu negatif bagi penumpang yang terlepas bas.",
+            "en": "In a campus shuttle simulation, our team found negative waiting times for passengers who missed the bus."
+          }
+        },
+        {
+          "text": {
+            "ms": "Tugas • Bahagian mana tanggungjawab anda?",
+            "en": "Task • Which part were you responsible for?"
+          },
+          "detail": {
+            "ms": "Saya perlu mengenal pasti punca ralat dan menyediakan tiga kes ujian sebelum semakan poster.",
+            "en": "I needed to find the source of the error and prepare three test cases before the poster review."
+          }
+        },
+        {
+          "text": {
+            "ms": "Tindakan • Apa yang anda lakukan sendiri?",
+            "en": "Action • What did you do personally?"
+          },
+          "detail": {
+            "ms": "Saya uji ketibaan sebelum, tepat pada dan selepas waktu bertolak. Saya ubah pengiraan supaya penumpang lewat menunggu bas seterusnya.",
+            "en": "I tested arrivals before, at and after departure. I changed the calculation so late passengers waited for the next bus."
+          }
+        },
+        {
+          "text": {
+            "ms": "Hasil • Bagaimana anda mengesahkan perubahan itu?",
+            "en": "Result • How did you verify the change?"
+          },
+          "detail": {
+            "ms": "Ketiga-tiga tempoh menunggu sepadan dengan kiraan manual. Seorang rakan menyemak jadual sebelum kami mengemas kini graf.",
+            "en": "All three waits matched my manual calculations. A teammate checked the table before we updated the chart."
+          }
+        },
+        {
+          "text": {
+            "ms": "Soalan susulan • Apakah batasan yang masih ada?",
+            "en": "Follow-up • What limitation remains?"
+          },
+          "detail": {
+            "ms": "Simulasi mengandaikan sentiasa ada tempat kosong. Saya akan uji kes bas penuh dan ukur kesannya terhadap masa menunggu.",
+            "en": "The simulation assumes there is always room to board. I would test a full bus and measure the impact on waiting time."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bajet-bengkel",
+      "name": {
+        "ms": "Bengkel kampus untuk 30 peserta",
+        "en": "A campus workshop for 30"
+      },
+      "goal": {
+        "ms": "Jawatankuasa mempunyai RM600 untuk bengkel cetakan blok selama sehari. Tetapkan had itu dan uji dua pilihan penjimatan yang masih membolehkan semua 30 peserta mencetak.",
+        "en": "The committee has RM600 for a one-day block printing workshop. Set this limit and test two cost-saving plans that still let all 30 participants print."
+      },
+      "activity": "budget",
+      "items": [
+        {
+          "text": {
+            "ms": "Sewa ruang",
+            "en": "Venue hire"
+          },
+          "detail": {
+            "ms": "Studio seni berharga RM120. Bilik persatuan berharga RM50 jika meja tambahan boleh dipinjam.",
+            "en": "The art studio costs RM120. The society room costs RM50 if extra tables can be borrowed."
+          },
+          "amount": 120
+        },
+        {
+          "text": {
+            "ms": "Beg kain",
+            "en": "Cloth bags"
+          },
+          "detail": {
+            "ms": "Sediakan satu beg untuk setiap peserta pada RM6 seunit. Kekalkan 30 beg untuk kedua-dua percubaan.",
+            "en": "Allow one bag per participant at RM6 each. Keep all 30 bags in both trials."
+          },
+          "amount": 180
+        },
+        {
+          "text": {
+            "ms": "Dakwat cetakan",
+            "en": "Printing ink"
+          },
+          "detail": {
+            "ms": "Empat warna pada RM25 setiap satu. Palet tiga warna berharga RM75 untuk saiz kumpulan yang sama.",
+            "en": "Four colours cost RM25 each. A three-colour palette costs RM75 for the same group size."
+          },
+          "amount": 100
+        },
+        {
+          "text": {
+            "ms": "Set blok",
+            "en": "Block sets"
+          },
+          "detail": {
+            "ms": "Enam kumpulan memerlukan enam set bernilai RM15 setiap satu. Jika dua set dipinjam, empat set lagi berharga RM60.",
+            "en": "Six groups need six sets at RM15 each. Borrow two and the remaining four cost RM60."
+          },
+          "amount": 90
+        },
+        {
+          "text": {
+            "ms": "Jamuan ringan",
+            "en": "Refreshments"
+          },
+          "detail": {
+            "ms": "Satu set berharga RM5 seorang. Gunakan angka yang sama jika bilangan peserta kekal 30.",
+            "en": "Allow RM5 per person. Keep this amount if attendance stays at 30."
+          },
+          "amount": 150
+        },
+        {
+          "text": {
+            "ms": "Poster dan bahan digital",
+            "en": "Posters and digital materials"
+          },
+          "detail": {
+            "ms": "Cetakan lima poster berjumlah RM25. Versi digital sahaja menggunakan saluran persatuan tanpa kos tambahan.",
+            "en": "Five printed posters cost RM25. A digital version can use the society's channels at no extra cost."
+          },
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "viva-prototaip",
+      "name": {
+        "ms": "Latihan viva prototaip kampus",
+        "en": "Campus prototype viva practice"
+      },
+      "goal": {
+        "ms": "Pertahankan prototaip penunjuk meja kosong di perpustakaan. Jawab sebelum membuka contoh. Semua data ujian ialah simulasi.",
+        "en": "Defend a prototype that shows vacant desks in a library. Answer each question before revealing the example. All test data is simulated."
+      },
+      "activity": "cards",
+      "items": [
+        {
+          "text": {
+            "ms": "Bagaimana anda mentakrifkan kejayaan prototaip?",
+            "en": "How did you define success for the prototype?"
+          },
+          "detail": {
+            "ms": "Saya ukur sama ada pengguna dapat memilih meja kosong yang betul pada peta dalam masa 30 saat tanpa bantuan.",
+            "en": "I measured whether users could identify a vacant desk on the map within 30 seconds without help."
+          }
+        },
+        {
+          "text": {
+            "ms": "Mengapa anda memilih pelan lantai?",
+            "en": "Why use a floor plan?"
+          },
+          "detail": {
+            "ms": "Senarai nombor meja menunjukkan kekosongan. Pelan lantai juga menunjukkan kedudukan meja berbanding pintu masuk.",
+            "en": "A list of desk numbers shows availability. A floor plan also shows where the desks are relative to the entrance."
+          }
+        },
+        {
+          "text": {
+            "ms": "Bagaimana anda menguji reka bentuk pertama?",
+            "en": "How did you test the first design?"
+          },
+          "detail": {
+            "ms": "Saya beri sepuluh pengguna rekaan tugasan yang sama dengan peta yang sama dan rekodkan kejayaan setiap percubaan.",
+            "en": "I gave ten simulated users the same task and map and recorded the outcome of each attempt."
+          }
+        },
+        {
+          "text": {
+            "ms": "Apakah hasil ujian pertama?",
+            "en": "What did the first test show?"
+          },
+          "detail": {
+            "ms": "Tujuh daripada sepuluh percubaan berjaya. Dalam tiga percubaan lain, pengguna tersalah tafsir petunjuk warna.",
+            "en": "Seven of ten attempts succeeded. In the other three, users misread the colour key."
+          }
+        },
+        {
+          "text": {
+            "ms": "Apakah perubahan anda selepas ujian?",
+            "en": "What did you change after testing?"
+          },
+          "detail": {
+            "ms": "Saya tambah label teks “Kosong” dan “Digunakan” pada setiap meja. Versi ini masih perlu diuji dengan pengguna baharu.",
+            "en": "I added “Vacant” and “In use” labels to each desk. This version still needs testing with new users."
+          }
+        },
+        {
+          "text": {
+            "ms": "Apakah yang belum dapat disimpulkan?",
+            "en": "What remains unknown?"
+          },
+          "detail": {
+            "ms": "Percubaan kecil ini tidak mengukur ketepatan data masa nyata atau masa sebenar untuk berjalan ke meja.",
+            "en": "This small trial doesn't measure the accuracy of live occupancy data or the time needed to walk to a desk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "data-koperasi",
+      "name": {
+        "ms": "Baca data koperasi kampus",
+        "en": "Read the campus co-op data"
+      },
+      "goal": {
+        "ms": "Dalam tinjauan rekaan, 36 daripada 60 pelanggan koperasi memilih bekas guna semula. Minggu berikutnya, 42 daripada 60 memilihnya. Tafsir angka dan batasan tinjauan.",
+        "en": "In a fictional poll, 36 of 60 co-op customers chose reusable containers. The next week, 42 of 60 chose them. Interpret the results and limits of the poll."
+      },
+      "activity": "quiz",
+      "items": [
+        {
+          "text": {
+            "ms": "Berapa peratus responden minggu pertama memilih bekas guna semula?",
+            "en": "What percentage chose reusable containers in week one?"
+          },
+          "detail": {
+            "ms": "36 dibahagi 60 ialah 0.6. Darab dengan 100 untuk mendapatkan 60%.",
+            "en": "36 divided by 60 is 0.6. Multiply by 100 to get 60%."
+          },
+          "choices": [
+            {
+              "ms": "36%",
+              "en": "36%"
+            },
+            {
+              "ms": "60%",
+              "en": "60%"
+            },
+            {
+              "ms": "64%",
+              "en": "64%"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Berapa orang lagi memilih bekas guna semula pada minggu kedua berbanding minggu pertama?",
+            "en": "How many more people chose reusable containers in week two than in week one?"
+          },
+          "detail": {
+            "ms": "Bezanya ialah 42 ditolak 36, iaitu enam respons.",
+            "en": "The difference is 42 minus 36, or six responses."
+          },
+          "choices": [
+            {
+              "ms": "6",
+              "en": "6"
+            },
+            {
+              "ms": "10",
+              "en": "10"
+            },
+            {
+              "ms": "18",
+              "en": "18"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": {
+            "ms": "Bahagian responden yang memilih bekas itu naik daripada 60% kepada 70%. Berapakah perubahan dalam mata peratusan?",
+            "en": "The share rose from 60% to 70%. What was the change in percentage points?"
+          },
+          "detail": {
+            "ms": "Tolak peratusan pertama daripada peratusan kedua untuk mendapatkan 10 mata peratusan.",
+            "en": "Subtract the first percentage from the second to get 10 percentage points."
+          },
+          "choices": [
+            {
+              "ms": "6",
+              "en": "6"
+            },
+            {
+              "ms": "16.7",
+              "en": "16.7"
+            },
+            {
+              "ms": "10",
+              "en": "10"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Berapakah jumlah respons bagi kedua-dua minggu jika setiap soal selidik lengkap dikira sekali?",
+            "en": "How many responses were recorded across the two weeks if each completed questionnaire counts once?"
+          },
+          "detail": {
+            "ms": "Jumlahnya 60 tambah 60. Orang yang sama mungkin menjawab pada kedua-dua minggu.",
+            "en": "There are 60 plus 60 responses. The same person might have responded in both weeks."
+          },
+          "choices": [
+            {
+              "ms": "60",
+              "en": "60"
+            },
+            {
+              "ms": "120",
+              "en": "120"
+            },
+            {
+              "ms": "78",
+              "en": "78"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Tinjauan dibuat di satu kaunter waktu tengah hari. Apakah kesimpulan yang paling tepat?",
+            "en": "The poll took place at one counter at lunchtime. Which conclusion is best supported?"
+          },
+          "detail": {
+            "ms": "Data hanya menunjukkan perubahan dalam respons yang dikumpul. Punca perubahan dan pilihan seluruh kampus masih belum diketahui.",
+            "en": "The results show a shift in the responses collected. The cause and the preferences of the wider campus remain unknown."
+          },
+          "choices": [
+            {
+              "ms": "Bahagian yang memilihnya meningkat dalam sampel",
+              "en": "The share increased in the sample"
+            },
+            {
+              "ms": "Poster baharu menjadi puncanya",
+              "en": "New posters caused the increase"
+            },
+            {
+              "ms": "Semua pelajar setuju",
+              "en": "All students agree"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "bengkel-abstrak",
+      "name": {
+        "ms": "Daripada nota kepada abstrak",
+        "en": "From notes to an abstract"
+      },
+      "goal": {
+        "ms": "Susun lima ayat abstrak rekaan mengenai barisan di kafe mengikut urutan masalah, objektif, kaedah, hasil dan batasan.",
+        "en": "Arrange five sentences about café queues into an abstract. Start with the problem, then the objective, method, result and limitation."
+      },
+      "activity": "sequence",
+      "items": [
+        {
+          "text": {
+            "ms": "Barisan panjang di kafe kolej menyukarkan pelajar menganggarkan masa untuk membeli makanan antara kuliah.",
+            "en": "Long queues at the college café make it difficult to judge whether there is time to buy food between lectures."
+          },
+          "detail": {
+            "ms": "Kenalkan masalah yang mendorong kajian.",
+            "en": "Introduce the problem that motivated the study."
+          }
+        },
+        {
+          "text": {
+            "ms": "Kajian ini membandingkan masa menunggu di dua kaunter kafe pada waktu tengah hari.",
+            "en": "This study compared waits at two café counters at lunchtime."
+          },
+          "detail": {
+            "ms": "Nyatakan ukuran, tempat dan tempoh yang hendak dibandingkan.",
+            "en": "Identify the measure, location and time window for comparison."
+          }
+        },
+        {
+          "text": {
+            "ms": "Tempoh dari mula beratur hingga bayaran selesai dicatat bagi 20 transaksi di setiap kaunter pada hari yang sama.",
+            "en": "The time from joining the queue to completing payment was recorded for 20 transactions at each counter on the same day."
+          },
+          "detail": {
+            "ms": "Kaedah menjelaskan permulaan dan pengakhiran pengukuran.",
+            "en": "The method defines when timing begins and ends."
+          }
+        },
+        {
+          "text": {
+            "ms": "Median tempoh menunggu ialah empat minit di kaunter A dan tujuh minit di kaunter B.",
+            "en": "The median wait was four minutes at counter A and seven minutes at counter B."
+          },
+          "detail": {
+            "ms": "Laporkan angka dengan unit yang sama untuk kedua-dua kumpulan.",
+            "en": "Report both figures in the same unit."
+          }
+        },
+        {
+          "text": {
+            "ms": "Perbezaan tiga minit ini terhad kepada satu hari pemerhatian dan perlu diuji pada hari lain.",
+            "en": "The three-minute gap reflects a single day of observation and needs testing on other days."
+          },
+          "detail": {
+            "ms": "Hadkan kesimpulan kepada tempoh yang benar-benar diperhatikan.",
+            "en": "Keep the conclusion within the observed period."
+          }
+        }
+      ]
+    },
+    {
+      "id": "portfolio-kampus",
+      "name": {
+        "ms": "Satu projek, satu halaman portfolio",
+        "en": "One project, one portfolio page"
+      },
+      "goal": {
+        "ms": "Tukar satu tugasan berkumpulan kepada bukti kemahiran peribadi. Siapkan satu halaman portfolio yang boleh difahami dalam seminit.",
+        "en": "Turn a group assignment into evidence of your own skills. Produce a portfolio page that a reader can understand in a minute."
+      },
+      "activity": "checklist",
+      "items": [
+        {
+          "text": {
+            "ms": "Pilih pembaca sasaran",
+            "en": "Choose a reader"
+          },
+          "detail": {
+            "ms": "Pilih satu peranan latihan industri dan satu kemahiran yang relevan. Contohnya, analisis data untuk pasukan operasi.",
+            "en": "Choose an internship role and one relevant skill, such as data analysis for an operations team."
+          }
+        },
+        {
+          "text": {
+            "ms": "Nyatakan masalah",
+            "en": "State the problem"
+          },
+          "detail": {
+            "ms": "Terangkan pengguna, halangan dan skop dalam dua ayat. Gunakan istilah yang boleh difahami di luar kursus anda.",
+            "en": "Describe the user, obstacle and scope in two sentences. Use terms a reader outside your course would understand."
+          }
+        },
+        {
+          "text": {
+            "ms": "Asingkan sumbangan sendiri",
+            "en": "Identify your contribution"
+          },
+          "detail": {
+            "ms": "Nyatakan hasil pasukan dan satu keputusan yang anda buat sendiri. Huraikan sebab anda memilih pendekatan itu.",
+            "en": "Name the team's output and one decision you made yourself. Explain why you took that approach."
+          }
+        },
+        {
+          "text": {
+            "ms": "Pilih bukti visual",
+            "en": "Choose visual evidence"
+          },
+          "detail": {
+            "ms": "Sertakan satu lakaran atau graf berlabel. Gunakan data contoh dan keluarkan nama, nombor matrik serta maklumat peribadi.",
+            "en": "Include one labelled sketch or chart. Use sample data and remove names, student numbers and personal details."
+          }
+        },
+        {
+          "text": {
+            "ms": "Terangkan hasil dan batasan",
+            "en": "Explain results and limits"
+          },
+          "detail": {
+            "ms": "Berikan satu ukuran yang boleh disemak. Labelkan simulasi dengan jelas dan nyatakan perkara yang masih perlu diuji.",
+            "en": "Give one verifiable measure. Label simulations clearly and say what still needs testing."
+          }
+        },
+        {
+          "text": {
+            "ms": "Jalankan ujian seminit",
+            "en": "Run a one-minute review"
+          },
+          "detail": {
+            "ms": "Beri rakan seminit untuk membaca. Minta mereka menyebut masalah, tindakan anda dan hasilnya. Baiki bahagian yang kurang jelas.",
+            "en": "Give a friend a minute to read the page. Ask them to name the problem, your action and the outcome. Revise anything unclear."
+          }
+        }
+      ]
+    }
+  ]
+}

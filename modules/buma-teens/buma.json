@@ -1,0 +1,829 @@
+{
+  "schema": 1,
+  "id": "buma-teens",
+  "version": "1.0.0",
+  "name": "Buma Teens",
+  "summary": {
+    "ms": "Rakam filem 30 saat, semak khabar yang tular di sekolah dan urus gerai kelab dengan rakan sekelas.",
+    "en": "Film a 30-second short, investigate a school rumour and run a club stall with your classmates."
+  },
+  "theme": "violet",
+  "workspace": "teens",
+  "templates": [
+    {
+      "id": "rentak-rehat",
+      "name": {
+        "ms": "Filem 30 saat • Rentak waktu rehat",
+        "en": "30-second film • The rhythm of recess"
+      },
+      "goal": {
+        "ms": "Hasilkan filem pendek tanpa dialog menggunakan tiga bunyi asli di sekolah. Fokus pada objek dan tangan sendiri. Tonton semula dan uji sama ada ceritanya jelas.",
+        "en": "Make a wordless short with three original school sounds. Film objects and your own hands. Play it back to see whether the story comes through."
+      },
+      "activity": "board",
+      "items": [
+        {
+          "text": {
+            "ms": "Pilih cerita satu ayat",
+            "en": "Pitch a one-line story"
+          },
+          "detail": {
+            "ms": "Contohnya, seorang pelajar mahu menghabiskan lukisan sebelum waktu rehat tamat. Pilih satu objek yang muncul dalam setiap babak.",
+            "en": "A student wants to finish a sketch before recess ends. Pick one object to appear in every scene."
+          }
+        },
+        {
+          "text": {
+            "ms": "Uji tiga bunyi",
+            "en": "Test three sounds"
+          },
+          "detail": {
+            "ms": "Rakam bunyi zip dibuka, pensel menggores kertas dan buku ditutup. Dengar semula. Bunyi mana paling jelas?",
+            "en": "Record a zip opening, a pencil scratching and a book snapping shut. Listen back. Which sound is clearest?"
+          }
+        },
+        {
+          "text": {
+            "ms": "Buka dengan persoalan",
+            "en": "Open with a question"
+          },
+          "detail": {
+            "ms": "Gunakan 5 saat pertama untuk menunjukkan halaman kosong dan zip bekas pensel yang tersekat.",
+            "en": "Use the first 5 seconds to show a blank page and a pencil case with a stuck zip."
+          }
+        },
+        {
+          "text": {
+            "ms": "Bina debaran",
+            "en": "Build tension"
+          },
+          "detail": {
+            "ms": "Gunakan 20 saat untuk menunjukkan zip terbuka dan proses melukis. Selang-selikan rakaman dekat dengan pandangan dari atas.",
+            "en": "Spend 20 seconds on the zip opening and the drawing taking shape. Alternate close-ups with overhead shots."
+          }
+        },
+        {
+          "text": {
+            "ms": "Dedahkan penamat",
+            "en": "Reveal the ending"
+          },
+          "detail": {
+            "ms": "Dalam 5 saat terakhir, tunjukkan lukisan siap atau pensel patah. Tutup buku tepat pada bunyi terakhir.",
+            "en": "In the last 5 seconds, reveal the finished drawing or a broken pencil. Snap the book shut on the last beat."
+          }
+        },
+        {
+          "text": {
+            "ms": "Uji dengan seorang penonton",
+            "en": "Test with one viewer"
+          },
+          "detail": {
+            "ms": "Cantumkan tiga babak. Minta rakan ceritakan semula apa yang berlaku. Sunting bahagian yang mengelirukan.",
+            "en": "Join the three scenes. Ask a friend to retell the story and recut any confusing moments."
+          }
+        }
+      ]
+    },
+    {
+      "id": "semak-dulu",
+      "name": {
+        "ms": "Betulkah karnival dibatalkan?",
+        "en": "Is the carnival really off?"
+      },
+      "goal": {
+        "ms": "Kumpulan kelas menerima pelbagai mesej tentang karnival sekolah. Pilih bukti yang boleh membantu sidang redaksi majalah sekolah menyemak berita.",
+        "en": "Class chats are buzzing about the school carnival. Help the school magazine team decide what evidence to use before publishing."
+      },
+      "activity": "quiz",
+      "items": [
+        {
+          "text": {
+            "ms": "Tangkap layar bertulis “Karnival batal!” tiada tarikh. Apakah langkah pertama?",
+            "en": "An undated screenshot reads “Carnival cancelled!” What should you do first?"
+          },
+          "detail": {
+            "ms": "Cari pengumuman penuh supaya tarikh, penganjur dan acara dapat dipadankan.",
+            "en": "Check the full announcement so you can match the date, organiser and event."
+          },
+          "choices": [
+            {
+              "ms": "Kira bilangan perkongsian",
+              "en": "Count the shares"
+            },
+            {
+              "ms": "Cari pengumuman asal",
+              "en": "Find the original notice"
+            },
+            {
+              "ms": "Tanya siapa paling terkejut",
+              "en": "Ask who was most surprised"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Tiga kumpulan berkongsi tangkap layar yang sama. Berapa sumber berbeza yang kamu nampak?",
+            "en": "Three groups share the same screenshot. How many distinct sources have you seen?"
+          },
+          "detail": {
+            "ms": "Ketiga-tiga salinan berpunca daripada bahan yang sama. Masih perlu semak kesahihannya.",
+            "en": "All three copies trace back to one item. Its authenticity still needs checking."
+          },
+          "choices": [
+            {
+              "ms": "1",
+              "en": "1"
+            },
+            {
+              "ms": "2",
+              "en": "2"
+            },
+            {
+              "ms": "3",
+              "en": "3"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": {
+            "ms": "Poster asal bertarikh tahun lalu. Apakah kesimpulan yang wajar tentang karnival tahun ini?",
+            "en": "The original poster is from last year. What does that tell you about this year's carnival?"
+          },
+          "detail": {
+            "ms": "Poster lama menerangkan acara yang lalu. Dapatkan maklumat untuk tahun ini.",
+            "en": "The old poster concerns a past event. You still need evidence about this year."
+          },
+          "choices": [
+            {
+              "ms": "Pasti dibatalkan",
+              "en": "Definitely cancelled"
+            },
+            {
+              "ms": "Pasti diteruskan",
+              "en": "Definitely going ahead"
+            },
+            {
+              "ms": "Belum dapat dipastikan",
+              "en": "Still unconfirmed"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Guru penyelaras berkata, “Hanya acara padang ditunda.” Tajuk mana paling tepat?",
+            "en": "The coordinator says, “Only field events are postponed.” Which headline is accurate?"
+          },
+          "detail": {
+            "ms": "Tajuk perlu mengekalkan skop dan maksud kenyataan guru.",
+            "en": "The headline should preserve both the scope and meaning of the statement."
+          },
+          "choices": [
+            {
+              "ms": "Semua gerai ditutup",
+              "en": "All stalls closed"
+            },
+            {
+              "ms": "Acara padang ditunda",
+              "en": "Field events postponed"
+            },
+            {
+              "ms": "Karnival ditunda",
+              "en": "Carnival postponed"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Kamu sudah berkongsi tajuk yang silap dalam kumpulan kelas. Apa tindakan paling membantu?",
+            "en": "You already sent the wrong headline to the class chat. What's the most useful response?"
+          },
+          "detail": {
+            "ms": "Pembetulan di tempat yang sama membantu pembaca asal melihat maklumat baharu dan sumbernya.",
+            "en": "A correction in the same chat helps the original readers find the update and its source."
+          },
+          "choices": [
+            {
+              "ms": "Padam tanpa penjelasan",
+              "en": "Delete it quietly"
+            },
+            {
+              "ms": "Beritahu seorang kawan",
+              "en": "Tell one friend"
+            },
+            {
+              "ms": "Betulkan dalam kumpulan dan sertakan sumber",
+              "en": "Post a correction and source in the chat"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "gerai-kelab",
+      "name": {
+        "ms": "40 penanda buku untuk hari kantin",
+        "en": "40 bookmarks for canteen day"
+      },
+      "goal": {
+        "ms": "Tetapkan had RM80 untuk gerai kelab. Kekalkan 40 penanda buku. Cuba dua cara mengurangkan kos dan bandingkan jumlah baki.",
+        "en": "Set an RM80 stall limit. Keep all 40 bookmarks. Test two ways to cut costs and compare how much money remains."
+      },
+      "activity": "budget",
+      "items": [
+        {
+          "text": {
+            "ms": "Cetakan 40 keping",
+            "en": "Printing 40 bookmarks"
+          },
+          "detail": {
+            "ms": "Cetakan berwarna berharga RM1 sekeping. Pilihan dua warna untuk 40 keping berjumlah RM32.",
+            "en": "Full colour costs RM1 each. A two-colour run of 40 costs RM32 in total."
+          },
+          "amount": 40
+        },
+        {
+          "text": {
+            "ms": "Reben",
+            "en": "Ribbon"
+          },
+          "detail": {
+            "ms": "Dua gulung berharga RM8 setiap satu. Satu gulung cukup jika panjang setiap reben dikurangkan separuh.",
+            "en": "Two rolls cost RM8 each. One roll works if you halve each ribbon's length."
+          },
+          "amount": 16
+        },
+        {
+          "text": {
+            "ms": "Sampul",
+            "en": "Sleeves"
+          },
+          "detail": {
+            "ms": "Sampul siap berharga RM12 untuk 40 keping. Lipat sendiri menggunakan lebihan kertas kelab dengan kos RM0.",
+            "en": "Ready-made sleeves cost RM12 for 40. Fold leftover club paper into sleeves for RM0."
+          },
+          "amount": 12
+        },
+        {
+          "text": {
+            "ms": "Hiasan meja",
+            "en": "Table display"
+          },
+          "detail": {
+            "ms": "Kain dan papan tanda baharu berharga RM14. Pinjam kain dan guna papan tanda RM4 sahaja.",
+            "en": "New fabric and a sign cost RM14. Borrow the fabric and spend just RM4 on a sign."
+          },
+          "amount": 14
+        },
+        {
+          "text": {
+            "ms": "Bayaran tapak",
+            "en": "Stall fee"
+          },
+          "detail": {
+            "ms": "Bayaran tetap dalam simulasi hari kantin ini. Kekalkan RM10 untuk kedua-dua rancangan.",
+            "en": "This simulated canteen day has a fixed stall fee. Keep RM10 in both plans."
+          },
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "tunjuk-rasa",
+      "name": {
+        "ms": "Biar aksi bercerita",
+        "en": "Let actions tell the story"
+      },
+      "goal": {
+        "ms": "Tukar setiap ayat kepada aksi yang menunjukkan emosi tanpa menyebut namanya. Balikkan kad untuk baca satu contoh, kemudian cuba versi sendiri.",
+        "en": "Rewrite each line as an action that conveys the emotion without naming it. Flip for one possible answer, then try a different version."
+      },
+      "activity": "cards",
+      "items": [
+        {
+          "text": {
+            "ms": "Aini gementar sebelum pertandingan bahas.",
+            "en": "Aini was nervous before the debate."
+          },
+          "detail": {
+            "ms": "Aini melipat dan meluruskan sudut kad catatannya sehingga kertas itu koyak.",
+            "en": "Aini folded and unfolded the corner of her cue card until the paper tore."
+          }
+        },
+        {
+          "text": {
+            "ms": "Ravi teruja menerima jersi pasukan.",
+            "en": "Ravi was thrilled to get his team jersey."
+          },
+          "detail": {
+            "ms": "Ravi menyarung jersi itu di luar baju sekolah dan mencari namanya pada pantulan cermin kantin.",
+            "en": "Ravi pulled the jersey over his uniform and twisted to see his name in the canteen window."
+          }
+        },
+        {
+          "text": {
+            "ms": "Mei kecewa bas sudah beredar.",
+            "en": "Mei was disappointed to miss the bus."
+          },
+          "detail": {
+            "ms": "Mei berhenti berlari. Dia memandang lampu belakang bas yang semakin kecil lalu duduk semula di bangku.",
+            "en": "Mei stopped running. She watched the red lights shrink in the distance, then sank back onto the bench."
+          }
+        },
+        {
+          "text": {
+            "ms": "Hakim bangga dengan hasil kumpulannya.",
+            "en": "Hakim was proud of his team's work."
+          },
+          "detail": {
+            "ms": "Setiap kali pelawat melintas, Hakim memusingkan model jambatan supaya mereka nampak ukiran nama ahli kumpulannya.",
+            "en": "Whenever visitors passed, Hakim turned the model bridge so they could see his teammates' names engraved on it."
+          }
+        },
+        {
+          "text": {
+            "ms": "Lina rindu kampung.",
+            "en": "Lina missed her village."
+          },
+          "detail": {
+            "ms": "Lina memainkan rakaman bunyi hujan di atas bumbung zink rumah Nenek untuk kali kelima malam itu.",
+            "en": "For the fifth time that night, Lina played a recording of rain on Grandma's zinc roof."
+          }
+        }
+      ]
+    },
+    {
+      "id": "batik-hujan",
+      "name": {
+        "ms": "Poster batik hujan",
+        "en": "Rain batik poster"
+      },
+      "goal": {
+        "ms": "Bina corak berulang daripada satu motif titisan hujan. Gunakan kertas petak atau aplikasi lukisan dan bandingkan dua versi poster untuk portfolio kamu.",
+        "en": "Make a repeating pattern from one raindrop motif. Use squared paper or a drawing app and compare two poster designs for your portfolio."
+      },
+      "activity": "checklist",
+      "items": [
+        {
+          "text": {
+            "ms": "Lakar titisan pertama",
+            "en": "Sketch the first drop"
+          },
+          "detail": {
+            "ms": "Lukis grid 8 × 8. Warnakan petak di tengah untuk membentuk titisan. Tinggalkan ruang kosong di sekelilingnya.",
+            "en": "Draw an 8 × 8 grid. Fill cells in the middle to make a drop. Leave space around its edges."
+          }
+        },
+        {
+          "text": {
+            "ms": "Ulang motif",
+            "en": "Repeat the motif"
+          },
+          "detail": {
+            "ms": "Salin motif dalam dua baris dengan dua titisan setiap baris. Perhatikan bentuk yang terhasil di antara empat titisan.",
+            "en": "Copy the motif into two rows of two drops each. Look at the shape between the four drops."
+          }
+        },
+        {
+          "text": {
+            "ms": "Cuba pantulan",
+            "en": "Try a reflection"
+          },
+          "detail": {
+            "ms": "Untuk versi kedua, terbalikkan kedua-dua titisan dalam baris bawah supaya hujungnya menghala ke bawah.",
+            "en": "For the second version, flip both drops in the lower row so their tips point down."
+          }
+        },
+        {
+          "text": {
+            "ms": "Uji dua warna",
+            "en": "Test two colours"
+          },
+          "detail": {
+            "ms": "Pilih warna biru tua dan kuning kunyit. Tukar warna latar dengan warna motif. Versi mana lebih jelas dari jauh?",
+            "en": "Choose deep blue and turmeric yellow. Swap the background and motif colours. Which stands out from a distance?"
+          }
+        },
+        {
+          "text": {
+            "ms": "Siapkan muka depan portfolio",
+            "en": "Finish your portfolio cover"
+          },
+          "detail": {
+            "ms": "Beri tajuk pada corak pilihan. Letakkan versi awal di sebelah hasil akhir dan terangkan satu perubahan yang paling berkesan.",
+            "en": "Title your favourite pattern. Place your first sketch beside the final design and explain which change made the biggest difference."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tangki-pintar",
+      "name": {
+        "ms": "Pepijat tangki pintar",
+        "en": "The smart tank bug"
+      },
+      "goal": {
+        "ms": "Paparan tangki maya patut menyala “Penuh” mulai 20 liter. Kod asal hanya menyala apabila isi melebihi 20 liter. Cari ralat dan uji pembaikan.",
+        "en": "A virtual tank should show “Full” from 20 litres onwards. Its code only lights up above 20 litres. Find the bug and test your fix."
+      },
+      "activity": "quiz",
+      "items": [
+        {
+          "text": {
+            "ms": "Pada isi berapa kod asal mula tersilap jika diuji dengan 19, 20 dan 21 liter?",
+            "en": "At which of the test values 19, 20 and 21 litres does the original code fail?"
+          },
+          "detail": {
+            "ms": "Pada 20 liter, paparan sepatutnya menyala tetapi syarat “melebihi 20” masih belum dipenuhi.",
+            "en": "At 20 litres, the light should come on but the condition “above 20” is still false."
+          },
+          "choices": [
+            {
+              "ms": "19 L",
+              "en": "19 L"
+            },
+            {
+              "ms": "20 L",
+              "en": "20 L"
+            },
+            {
+              "ms": "21 L",
+              "en": "21 L"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": {
+            "ms": "Syarat manakah yang betul untuk semua bacaan termasuk perpuluhan?",
+            "en": "Which condition is correct for all readings, including decimals?"
+          },
+          "detail": {
+            "ms": "“Sekurang-kurangnya” merangkumi nilai 20 dan semua nilai lebih tinggi.",
+            "en": "“At least” covers 20 itself and every larger reading."
+          },
+          "choices": [
+            {
+              "ms": "Isi tepat 20 L",
+              "en": "Exactly 20 L"
+            },
+            {
+              "ms": "Isi melebihi 19 L",
+              "en": "More than 19 L"
+            },
+            {
+              "ms": "Isi sekurang-kurangnya 20 L",
+              "en": "At least 20 L"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Selepas dibaiki, apakah paparan untuk 19.9 liter?",
+            "en": "After the fix, what should the display show at 19.9 litres?"
+          },
+          "detail": {
+            "ms": "Bacaan 19.9 masih kurang daripada 20. Bandingkan bacaan asal sebelum pembundaran.",
+            "en": "19.9 is still below 20. Compare the original value before rounding."
+          },
+          "choices": [
+            {
+              "ms": "Belum penuh",
+              "en": "Not full"
+            },
+            {
+              "ms": "Penuh",
+              "en": "Full"
+            },
+            {
+              "ms": "Tiada bacaan",
+              "en": "No reading"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": {
+            "ms": "Apakah turutan paparan yang betul untuk 19, 20 dan 21 liter?",
+            "en": "What is the correct sequence of indicators for 19, 20 and 21 litres?"
+          },
+          "detail": {
+            "ms": "Nilai pertama di bawah had. Nilai kedua tepat pada had dan yang ketiga melebihinya.",
+            "en": "The first value is below the threshold. The second meets it and the third exceeds it."
+          },
+          "choices": [
+            {
+              "ms": "Padam, padam, nyala",
+              "en": "Off, off, on"
+            },
+            {
+              "ms": "Padam, nyala, padam",
+              "en": "Off, on, off"
+            },
+            {
+              "ms": "Padam, nyala, nyala",
+              "en": "Off, on, on"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": {
+            "ms": "Rakan mencadangkan syarat “melebihi 19 liter”. Bacaan manakah membuktikan syarat itu silap?",
+            "en": "A friend suggests using “above 19 litres”. Which reading proves that rule is wrong?"
+          },
+          "detail": {
+            "ms": "Pada 19.5 liter, syarat itu menyalakan lampu terlalu awal.",
+            "en": "At 19.5 litres the proposed rule switches the light on too soon."
+          },
+          "choices": [
+            {
+              "ms": "19 L",
+              "en": "19 L"
+            },
+            {
+              "ms": "19.5 L",
+              "en": "19.5 L"
+            },
+            {
+              "ms": "21 L",
+              "en": "21 L"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "detektif-ai",
+      "name": {
+        "ms": "Detektif AI • Angka hujan",
+        "en": "AI detective • Rainfall figures"
+      },
+      "goal": {
+        "ms": "Jawapan AI rekaan mendakwa tadahan 2 m² mengumpul 200 liter semasa hujan 10 mm. Susun semakan pengiraan dengan andaian tiada air hilang.",
+        "en": "A fictional AI answer says a 2 m² collector catches 200 litres in 10 mm of rain. Reconstruct the calculation, assuming no water is lost."
+      },
+      "activity": "sequence",
+      "items": [
+        {
+          "text": {
+            "ms": "Asingkan dua ukuran asal daripada dakwaan dan kenal pasti unit yang perlu ditukar.",
+            "en": "Extract the two input measurements from the claim and identify the unit to convert."
+          },
+          "detail": {
+            "ms": "Luas ialah 2 m² dan kedalaman hujan ialah 10 mm. Samakan unit panjang dahulu.",
+            "en": "Area is 2 m² and rain depth is 10 mm. Put the lengths in matching units first."
+          }
+        },
+        {
+          "text": {
+            "ms": "Tukar kedalaman 10 mm kepada 0.01 m.",
+            "en": "Convert the depth of 10 mm into 0.01 m."
+          },
+          "detail": {
+            "ms": "Bahagikan bilangan milimeter dengan 1,000 untuk memperoleh meter.",
+            "en": "Divide millimetres by 1,000 to get metres."
+          }
+        },
+        {
+          "text": {
+            "ms": "Darab 0.01 m dengan luas 2 m² untuk mendapatkan isi padu dalam meter padu.",
+            "en": "Multiply 0.01 m by 2 m² to get the volume in cubic metres."
+          },
+          "detail": {
+            "ms": "Hasil darab ialah 0.02 m³ bagi model ini.",
+            "en": "The model gives a volume of 0.02 m³."
+          }
+        },
+        {
+          "text": {
+            "ms": "Tukar isi padu 0.02 m³ kepada liter.",
+            "en": "Convert the volume of 0.02 m³ into litres."
+          },
+          "detail": {
+            "ms": "Satu meter padu bersamaan 1,000 liter. Maka 0.02 m³ bersamaan 20 liter.",
+            "en": "One cubic metre is 1,000 litres, so 0.02 m³ equals 20 litres."
+          }
+        },
+        {
+          "text": {
+            "ms": "Bandingkan jumlah dalam liter dengan dakwaan AI dan tulis pembetulan.",
+            "en": "Compare the result in litres with the AI claim and write a correction."
+          },
+          "detail": {
+            "ms": "Model memberi 20 liter. Dakwaan 200 liter ialah sepuluh kali hasil pengiraan.",
+            "en": "The model gives 20 litres. The claim of 200 litres is ten times the calculated amount."
+          }
+        }
+      ]
+    },
+    {
+      "id": "reka-meja",
+      "name": {
+        "ms": "Cabaran meja belajar kecil",
+        "en": "The tiny desk design challenge"
+      },
+      "goal": {
+        "ms": "Bina pengatur meja daripada kotak terpakai. Uji sama ada rakan dapat mencari tiga alat tulis dalam sepuluh saat.",
+        "en": "Make a desk organiser from used boxes. Test whether a friend can find three stationery items in ten seconds."
+      },
+      "activity": "checklist",
+      "items": [
+        {
+          "text": {
+            "ms": "Perhatikan masalah",
+            "en": "Observe the problem"
+          },
+          "detail": {
+            "ms": "Minta rakan mencari pensel, pemadam dan pembaris. Catat masa dan perhatikan benda yang sukar dicari.",
+            "en": "Ask a friend to find a pencil, eraser and ruler. Time the search and note what gets lost."
+          }
+        },
+        {
+          "text": {
+            "ms": "Lakar dua pilihan",
+            "en": "Sketch two options"
+          },
+          "detail": {
+            "ms": "Cuba susunan menegak dan mendatar. Pastikan buku latihan masih boleh dibuka di atas meja.",
+            "en": "Try one upright and one horizontal layout. Leave room for an open exercise book."
+          }
+        },
+        {
+          "text": {
+            "ms": "Bina satu model",
+            "en": "Build one model"
+          },
+          "detail": {
+            "ms": "Pilih satu lakaran. Susun kotak kecil dan lekatkan label supaya setiap alat ada tempatnya.",
+            "en": "Pick one sketch. Arrange small boxes and add labels so each item has a home."
+          }
+        },
+        {
+          "text": {
+            "ms": "Uji tanpa petunjuk",
+            "en": "Test without hints"
+          },
+          "detail": {
+            "ms": "Letakkan tiga alat tadi dalam model. Minta rakan mencarinya semula dan catat masa kedua.",
+            "en": "Put the same three items in the organiser. Ask your friend to retrieve them and record the new time."
+          }
+        },
+        {
+          "text": {
+            "ms": "Baiki satu bahagian",
+            "en": "Refine one feature"
+          },
+          "detail": {
+            "ms": "Tanya bahagian mana yang mengelirukan. Ubah satu label atau kedudukan kotak dan cuba lagi. Berjaya dalam sepuluh saat?",
+            "en": "Ask what was confusing. Change one label or box position and repeat the test. Did it take ten seconds or less?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "permainan-pulau",
+      "name": {
+        "ms": "Cipta permainan Pulau Pasang Surut",
+        "en": "Design a game called Tidal Island"
+      },
+      "goal": {
+        "ms": "Cipta permainan papan dua pemain dengan sehelai kertas dan dua pemadam. Uji sama ada kedua-duanya boleh sampai ke jeti sebelum air pasang.",
+        "en": "Invent a two-player board game using a sheet of paper and two erasers. Can both players reach the jetty before high tide?"
+      },
+      "activity": "board",
+      "items": [
+        {
+          "text": {
+            "ms": "Peta pulau",
+            "en": "Island map"
+          },
+          "detail": {
+            "ms": "Lukis grid 5 × 5. Tandakan dua petak mula di dua penjuru bawah dan satu jeti di tengah baris atas.",
+            "en": "Draw a 5 × 5 grid. Mark starting spaces in the two bottom corners and a jetty in the middle of the top row."
+          }
+        },
+        {
+          "text": {
+            "ms": "Peraturan gerakan",
+            "en": "Movement rules"
+          },
+          "detail": {
+            "ms": "Setiap pusingan, setiap pemain boleh bergerak satu petak ke atas, bawah, kiri atau kanan. Kedua-duanya boleh berkongsi petak.",
+            "en": "Each round, each player may move one space up, down, left or right. Both players can share a space."
+          }
+        },
+        {
+          "text": {
+            "ms": "Air pasang",
+            "en": "Rising tide"
+          },
+          "detail": {
+            "ms": "Pangkah baris paling bawah yang masih kering selepas setiap dua pusingan. Pemain di petak yang ditenggelami air perlu memulakan permainan semula.",
+            "en": "Cross out the lowest remaining dry row every two rounds. Restart if a player's space floods."
+          }
+        },
+        {
+          "text": {
+            "ms": "Halangan baharu",
+            "en": "New obstacles"
+          },
+          "detail": {
+            "ms": "Tandakan tiga batu yang tidak boleh dilalui di antara pantai dan jeti. Semak sama ada kedua-dua pemain masih ada laluan.",
+            "en": "Mark three impassable rocks between the beach and jetty. Check that both players still have a route."
+          }
+        },
+        {
+          "text": {
+            "ms": "Ujian permainan",
+            "en": "Playtest"
+          },
+          "detail": {
+            "ms": "Main dua kali dan tukar tempat mula. Catat masa tiba di jeti mengikut pusingan. Jika terlalu mudah, alihkan satu batu dan cuba lagi.",
+            "en": "Play twice, swapping starting points. Record the round each player reaches the jetty. If it's too easy, move one rock and try again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pitch-kelab",
+      "name": {
+        "ms": "Bentang idea dalam seminit",
+        "en": "Pitch your idea in one minute"
+      },
+      "goal": {
+        "ms": "Bayangkan kelab kamu mahu membuka sudut tukar buku. Beri jawapan sendiri selama 10 saat bagi setiap kad sebelum melihat contoh. Gabungkan keenam-enam jawapan.",
+        "en": "Imagine your club wants a book swap corner. Give a ten-second answer to each card before reading the example, then combine all six answers."
+      },
+      "activity": "cards",
+      "items": [
+        {
+          "text": {
+            "ms": "Apakah masalah yang mahu diselesaikan?",
+            "en": "What problem are you solving?"
+          },
+          "detail": {
+            "ms": "Komik yang sudah habis dibaca memenuhi rak di rumah. Pada masa yang sama, kami mencari cerita baharu.",
+            "en": "Finished comics fill our shelves at home. Meanwhile, we're looking for new stories."
+          }
+        },
+        {
+          "text": {
+            "ms": "Siapa akan menggunakannya?",
+            "en": "Who would use it?"
+          },
+          "detail": {
+            "ms": "Kami mahu mulakan dengan dua kelas yang berkongsi waktu rehat supaya mereka boleh bertukar buku bersama-sama.",
+            "en": "We'll start with two classes that share a recess so they can swap books together."
+          }
+        },
+        {
+          "text": {
+            "ms": "Bagaimana pertukaran berlaku?",
+            "en": "How would a swap work?"
+          },
+          "detail": {
+            "ms": "Bawa satu buku, dapatkan satu token dan tukar token itu dengan satu judul pilihan.",
+            "en": "Bring a book, collect a token and exchange it for a title of your choice."
+          }
+        },
+        {
+          "text": {
+            "ms": "Apakah bahan yang diperlukan?",
+            "en": "What materials would you need?"
+          },
+          "detail": {
+            "ms": "Kami perlukan satu rak kosong, token kertas dan dua kotak berlabel untuk buku masuk dan buku pilihan.",
+            "en": "We need a spare shelf, paper tokens and two labelled boxes for incoming books and available titles."
+          }
+        },
+        {
+          "text": {
+            "ms": "Bagaimana kamu mahu menguji idea ini?",
+            "en": "How would you test the idea?"
+          },
+          "detail": {
+            "ms": "Kami akan cuba pada satu waktu rehat dan kira jumlah buku yang bertukar tangan.",
+            "en": "We'll try it for one recess and count how many books change hands."
+          }
+        },
+        {
+          "text": {
+            "ms": "Apakah permintaan kamu kepada guru penasihat?",
+            "en": "What are you asking the club adviser for?"
+          },
+          "detail": {
+            "ms": "Bolehkah kami menggunakan satu rak di bilik kelab pada hari Rabu dan berkongsi hasil ujian pada minggu depan?",
+            "en": "Could we use a shelf in the club room on Wednesday and share the results next week?"
+          }
+        }
+      ]
+    }
+  ]
+}
