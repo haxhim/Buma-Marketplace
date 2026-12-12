@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "id": "buma-business",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Buma Business",
   "summary": {
-    "ms": "Urus kedai kuih dalam talian. Semak jualan selepas pulangan, uji bajet belanja dan rancang tujuh hari kandungan untuk menarik tempahan.",
-    "en": "Run an online kuih shop. Check sales after returns, test a spending plan and schedule seven days of content to attract orders."
+    "ms": "Bina kedai, sistem stok dan invois dengan AI. Semak jualan, uji harga baharu dan susun kempen pemasaran untuk perniagaan anda.",
+    "en": "Build a shop, inventory system and invoice tool with AI. Review sales, test new prices and plan a campaign for your business."
   },
   "theme": "jade",
   "workspace": "business",
@@ -172,7 +172,11 @@
           ],
           "answer": 1
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Selepas kuiz, tambah papan jualan kuih yang mengira semula kedudukan produk apabila saya memasukkan pulangan. Gunakan contoh RM240 dan RM210. Uji pulangan tart RM40 dan tunjuk perubahan kedudukan serta jumlah jualan bersih.",
+        "en": "After the quiz, add a kuih dashboard that reranks products when I enter a return. Use the RM240 and RM210 example. Test a tart return of RM40 and show the new ranking and total net sales."
+      }
     },
     {
       "id": "belanja-kedai",
@@ -252,7 +256,11 @@
           },
           "amount": 18
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Bina buku belanja mingguan daripada bajet ini. Biar saya tambah tarikh, kategori dan amaun RM pada setiap rekod. Paparkan jumlah mengikut kategori serta beza daripada rancangan. Uji perubahan kos kotak RM12 kepada RM15.",
+        "en": "Build a weekly expense ledger from this budget. Let me enter a date, category and RM amount per record. Show totals by category and variance from plan. Test a box cost change from RM12 to RM15."
+      }
     },
     {
       "id": "kalendar-kandungan",
@@ -336,7 +344,11 @@
             "en": "Internal note, 8 pm. Compare enquiries and unique orders by channel. Pick one change to test next week."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Jadikan papan ini kalendar seminggu yang boleh disunting. Biar saya pilih saluran dan masa Malaysia, ubah kapsyen dan alihkan hantaran ke hari lain. Tambah pratonton serta butang salin untuk penerbitan manual.",
+        "en": "Turn the board into an editable weekly calendar. Let me choose a channel and Malaysian time, revise a caption and move a post between days. Add a preview and copy button so I can publish manually."
+      }
     },
     {
       "id": "halaman-produk",
@@ -400,7 +412,11 @@
             "en": "Match flavour, quantity, unit price and delivery fee to the earlier choices. Return to the basket and change quantity once more."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Letakkan pratonton kedai telefon di sebelah senarai semak. Biar saya tukar perisa, kuantiti dan pilihan penghantaran dalam pratonton. Tandakan semakan yang perlu diulang apabila butiran produk berubah. Gunakan pesanan contoh tanpa bayaran sebenar.",
+        "en": "Place a phone shop preview beside the checklist. Let me change flavour, quantity and delivery in the preview. Flag checks to repeat after product edits. Use a sample order with no real payment."
+      }
     },
     {
       "id": "pesanan-k17",
@@ -474,7 +490,11 @@
             "en": "The sample order is complete once the box is handed over and its status updated."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Jadikan latihan K17 simulasi pembungkusan tiga pesanan. Beri setiap pesanan kod, senarai barang dan nombor rak. Kesan balang yang salah atau kurang sebelum membenarkan saya melabel kotak dan mengesahkan serahan.",
+        "en": "Turn K17 into a packing simulation for three orders. Give each one a code, picking list and shelf number. Catch missing or incorrect jars before letting me label the box and confirm collection."
+      }
     },
     {
       "id": "meja-khidmat",
@@ -538,7 +558,11 @@
             "en": "“I'm sorry a jar is missing. Could you send the order code in a private message? I'll check the packing list and follow up with the next step.”"
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Kembangkan kad ini menjadi pustaka balasan pelanggan. Biar saya menapis mengikut topik, mengubah nada dan mengisi butiran produk dalam draf. Tandakan ruang kosong sebelum saya menyalin balasan. Kekalkan semua contoh rekaan.",
+        "en": "Turn these cards into a customer reply library. Let me filter by topic, change tone and fill in product details. Flag blank fields before I copy a draft. Keep all examples fictional."
+      }
     },
     {
       "id": "stok-dua-saluran",
@@ -677,7 +701,11 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah simulasi stok bersama dengan butang tempah, batal dan bungkus bagi setiap kod pesanan. Catat pergerakan dari laman web dan gerai. Halang penolakan dua kali apabila pesanan yang telah ditempah dibungkus.",
+        "en": "Add a shared stock simulator with reserve, cancel and pack buttons per order code. Log movements from the website and stall. Prevent a second deduction when an already reserved order is packed."
+      }
     },
     {
       "id": "gerai-hujung-minggu",
@@ -746,7 +774,11 @@
           },
           "amount": 30
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Jadikan bajet gerai ini perbandingan dua lokasi. Biar saya masukkan sewa, tambang dan kos peralatan setiap lokasi serta hari operasi. Paparkan kos sehari dan bezanya daripada had RM350. Simpan andaian asal untuk tetapan semula.",
+        "en": "Compare two locations in this stall budget. Let me enter rent, transport, equipment costs and operating days for each. Show daily costs and the difference from RM350. Keep the original assumptions available for reset."
+      }
     },
     {
       "id": "uji-kapsyen",
@@ -820,7 +852,11 @@
             "en": "B has the higher click rate in this example. Repeat the test before drawing conclusions. Track orders separately."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Kembangkan papan eksperimen ini menjadi perbandingan kapsyen A dan B. Biar saya masukkan paparan, klik dan pesanan secara berasingan. Kira klik bagi setiap 100 paparan dan tandakan data yang belum mencukupi tanpa mengisytiharkan pemenang automatik.",
+        "en": "Turn the experiment board into an A and B caption comparison. Let me enter views, clicks and orders separately. Calculate clicks per 100 views and flag missing data without automatically declaring a winner."
+      }
     },
     {
       "id": "tutup-hari",
@@ -883,6 +919,262 @@
             "ms": "Kiraan contoh ialah RM190. Catat kekurangan RM5, kira semula wang dan semak catatan sebelum menutup syif.",
             "en": "The sample count is RM190. Record the RM5 shortfall, recount the cash and review the entries before closing the shift."
           }
+        }
+      ],
+      "prompt": {
+        "ms": "Tambah borang kiraan tunai bagi setiap nilai wang kertas dan syiling. Bandingkan jumlah dengan baki jangkaan daripada rekod contoh, asingkan bayaran digital dan benarkan saya mencatat sebab perbezaan sebelum mencetak ringkasan syif.",
+        "en": "Add a cash count form by note and coin denomination. Compare the total with the expected balance from sample records, separate digital payments and let me explain differences before printing a shift summary."
+      }
+    }
+  ],
+  "builders": [
+    {
+      "kind": "sales",
+      "name": {
+        "ms": "Ringkasan jualan kedai",
+        "en": "Shop sales summary"
+      },
+      "goal": {
+        "ms": "Bandingkan produk dan saluran jualan kedai kuih selepas diskaun serta pulangan.",
+        "en": "Compare products and channels in a kuih shop after discounts and returns."
+      },
+      "prompt": {
+        "ms": "Kembangkan ringkasan jualan saya supaya saya boleh menapis transaksi mengikut minggu, produk dan saluran. Asingkan jualan kasar, diskaun, pulangan dan jualan bersih. Biar saya pilih satu bar pada graf untuk menyemak pesanan yang membentuk jumlah itu.",
+        "en": "Extend my sales summary with week, product and channel filters. Separate gross sales, discounts, returns and net sales. Let me select a chart bar to inspect the orders behind its total."
+      },
+      "ideas": [
+        {
+          "ms": "Kira pesanan unik menggunakan kod pesanan walaupun satu pesanan mempunyai beberapa produk.",
+          "en": "Count unique order codes even when one order contains several products."
+        },
+        {
+          "ms": "Tambah perbandingan minggu semasa dengan minggu sebelumnya serta eksport CSV.",
+          "en": "Compare this week with last week and add a CSV export."
+        }
+      ]
+    },
+    {
+      "kind": "pricing",
+      "name": {
+        "ms": "Harga seunit dan margin",
+        "en": "Unit pricing and margin"
+      },
+      "goal": {
+        "ms": "Uji harga contoh bagi setiap balang dan lihat kesan kos bahan serta pembungkusan pada margin.",
+        "en": "Test sample prices per jar and see how ingredients and packaging affect the margin."
+      },
+      "prompt": {
+        "ms": "Kembangkan kalkulator ini supaya saya boleh membandingkan tiga harga jualan untuk satu adunan kuih. Bahagikan kos adunan mengikut bilangan balang dan tambah kos pembungkusan seunit. Paparkan beza harga dengan kos dalam RM dan margin sebagai peratus harga jualan. Tunjukkan formula serta kendalikan nilai sifar.",
+        "en": "Extend this calculator to compare three selling prices for one batch of biscuits. Divide the batch cost by the jar count and add packaging per jar. Show the price minus cost in RM and the margin as a share of selling price. Display the formulas and handle zero values."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah pilihan diskaun set dua balang dan bandingkan hasil seunit dengan harga biasa.",
+          "en": "Add a two-jar bundle discount and compare the amount per jar with the regular price."
+        },
+        {
+          "ms": "Biar saya menggandakan resipi dan melaraskan jumlah balang yang sebenarnya dapat diisi.",
+          "en": "Let me double a recipe and adjust how many jars it actually fills."
+        }
+      ]
+    },
+    {
+      "kind": "campaign",
+      "name": {
+        "ms": "Kempen jualan tujuh hari",
+        "en": "Seven-day sales campaign"
+      },
+      "goal": {
+        "ms": "Rancang seminggu hantaran produk daripada pengenalan hingga semakan hasil kempen.",
+        "en": "Plan a week of product posts from the first introduction to a campaign review."
+      },
+      "prompt": {
+        "ms": "Saya mahu mengubah kempen seminggu ini menjadi kalendar kempen semperit. Biar saya memilih tarikh mula dan mengisi objektif, saluran, kapsyen dan visual setiap hari. Apabila saya mengubah tarikh mula, alihkan ketujuh-tujuh hantaran bersama. Sediakan pratonton dan salinan teks untuk diterbitkan sendiri.",
+        "en": "Turn this week plan into my semperit campaign calendar. Let me pick a start date and fill in the objective, channel, caption and visual for each day. When I move the start date, shift all seven posts together. Preview each draft and let me copy it for manual publishing."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah penapis draf, sedia disemak dan selesai.",
+          "en": "Add filters for draft, ready to review and finished."
+        },
+        {
+          "ms": "Catat jumlah pertanyaan serta pesanan setiap hari dan paparkan ringkasan mingguan.",
+          "en": "Record enquiries and orders per day and display a weekly summary."
+        }
+      ]
+    },
+    {
+      "kind": "invoice",
+      "name": {
+        "ms": "Sebut harga boleh cetak",
+        "en": "Printable quotation"
+      },
+      "goal": {
+        "ms": "Susun item, kuantiti dan harga dalam sebut harga ringkas yang boleh dicetak.",
+        "en": "Arrange line items, quantities and prices in a simple printable quotation."
+      },
+      "prompt": {
+        "ms": "Kembangkan penyunting sebut harga ini dengan nombor rujukan, tarikh dan tempoh sah yang boleh saya pilih. Tambah baris produk, kira jumlah setiap baris dan bundarkan jumlah kepada sen. Bina pratonton A4 dengan butang cetak yang menyembunyikan alat suntingan.",
+        "en": "Extend this quotation editor with an editable reference number, date and validity period. Add product rows, calculate each line total and round totals to sen. Make an A4 print preview that hides editing tools."
+      },
+      "ideas": [
+        {
+          "ms": "Biar saya simpan dua versi tawaran untuk dibandingkan sebelum mencetak.",
+          "en": "Let me compare two versions of an offer before printing."
+        },
+        {
+          "ms": "Tambah ruang catatan tempahan dan pilihan ambil sendiri atau penghantaran.",
+          "en": "Add order notes and pickup or delivery choices."
+        }
+      ]
+    },
+    {
+      "kind": "stock",
+      "name": {
+        "ms": "Inventori kedai",
+        "en": "Shop inventory"
+      },
+      "goal": {
+        "ms": "Jejaki stok masuk dan keluar serta kenal pasti produk yang hampir habis.",
+        "en": "Track incoming and outgoing stock and spot products running low."
+      },
+      "prompt": {
+        "ms": "Saya mahu melihat sejarah pergerakan setiap produk dalam inventori ini. Tambah kod item, kuantiti masuk, keluar dan sebab pelarasan. Apabila stok tersedia jatuh di bawah had yang saya tetapkan, masukkan produk ke senarai semakan dan halang stok negatif.",
+        "en": "Show a movement history for each product in my inventory. Add item codes, quantities in and out and adjustment reasons. When available stock falls below my threshold, put the product on a review list and prevent negative stock."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah tapisan mengikut kategori dan pembekal contoh.",
+          "en": "Add category and sample supplier filters."
+        },
+        {
+          "ms": "Bina helaian kiraan fizikal yang boleh dicetak dengan ruang catatan perbezaan.",
+          "en": "Make a printable stock count sheet with space to note differences."
+        }
+      ]
+    },
+    {
+      "kind": "store",
+      "name": {
+        "ms": "Kedai mini dan troli",
+        "en": "Mini shop and cart"
+      },
+      "goal": {
+        "ms": "Pamerkan produk, uji pilihan kuantiti dan semak ringkasan troli tanpa pembayaran sebenar.",
+        "en": "Show products, test quantity controls and check cart totals without a real payment."
+      },
+      "prompt": {
+        "ms": "Kembangkan kedai mini ini dengan perisa dan saiz balang. Kira stok secara berasingan bagi setiap pilihan, kemas kini jumlah troli selepas perubahan dan biar pembeli mencuba pengambilan atau penghantaran. Tamatkan aliran dengan pengesahan pesanan simulasi.",
+        "en": "Extend this mini shop with flavours and jar sizes. Track stock per option, update the cart total after changes and let shoppers try pickup or delivery. Finish with a simulated order confirmation."
+      },
+      "ideas": [
+        {
+          "ms": "Beri pilihan membatalkan penghapusan terakhir daripada troli.",
+          "en": "Let me undo the last item removal from the cart."
+        },
+        {
+          "ms": "Tambah carian nama produk dan tapisan untuk item yang masih tersedia.",
+          "en": "Add product search and a filter for available items."
+        }
+      ]
+    },
+    {
+      "kind": "crm",
+      "name": {
+        "ms": "Papan prospek jualan",
+        "en": "Sales lead pipeline"
+      },
+      "goal": {
+        "ms": "Susun pertanyaan mengikut peringkat dan rancang tindakan susulan untuk prospek rekaan.",
+        "en": "Organise enquiries by stage and plan follow-ups for fictional leads."
+      },
+      "prompt": {
+        "ms": "Kembangkan papan prospek ini dengan kod pelanggan rekaan, produk diminati, nota dan tarikh tindakan susulan. Biar saya alihkan kad antara peringkat dan lihat senarai untuk hari ini. Paparkan sejarah pergerakan tanpa menghantar mesej kepada sesiapa.",
+        "en": "Extend this lead board with fictional customer codes, product interests, notes and next action dates. Let me move cards between stages and see today's queue. Show the movement history without sending messages to anyone."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah penapis bagi tindakan tertunggak dan prospek yang menunggu sebut harga.",
+          "en": "Filter overdue tasks and leads waiting for a quotation."
+        },
+        {
+          "ms": "Bina ringkasan bilangan prospek mengikut peringkat dan saluran asal.",
+          "en": "Summarise lead counts by stage and original channel."
+        }
+      ]
+    },
+    {
+      "kind": "cashflow",
+      "name": {
+        "ms": "Unjuran aliran tunai",
+        "en": "Cash flow scenarios"
+      },
+      "goal": {
+        "ms": "Bandingkan baki tunai contoh berdasarkan tarikh penerimaan dan bayaran yang berbeza.",
+        "en": "Compare illustrative cash balances under different receipt and payment dates."
+      },
+      "prompt": {
+        "ms": "Kembangkan simulasi aliran tunai ini kepada empat minggu. Gunakan baki awal, tarikh terimaan dan tarikh bayaran yang saya isi. Bawa baki akhir ke minggu berikutnya. Biar saya tunda satu terimaan tujuh hari dan bandingkan graf dengan senario asal. Labelkan semua unjuran sebagai contoh.",
+        "en": "Extend this cash flow simulation to four weeks. Use my opening balance and dated receipts and payments. Carry each closing balance into the next week. Let me delay one receipt by seven days and compare the chart with the original scenario. Label projections as illustrative."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah jadual yang menerangkan setiap perubahan baki pada graf.",
+          "en": "Add a table explaining each balance change on the chart."
+        },
+        {
+          "ms": "Sediakan butang pulihkan andaian asal tanpa mengubah senario lain.",
+          "en": "Restore the original assumptions without changing other scenarios."
+        }
+      ]
+    },
+    {
+      "kind": "brief",
+      "name": {
+        "ms": "Ringkasan kempen dan kapsyen",
+        "en": "Marketing brief and captions"
+      },
+      "goal": {
+        "ms": "Tentukan khalayak, tawaran serta nada dan bandingkan beberapa versi kapsyen produk.",
+        "en": "Define an audience, offer and tone, then compare product caption variants."
+      },
+      "prompt": {
+        "ms": "Bantu saya membina ringkasan kempen untuk set hadiah. Gunakan butiran produk yang saya beri untuk menyusun tiga gaya kapsyen dengan pembuka berbeza. Biar saya sunting, kira aksara dan salin kapsyen pilihan. Jangan reka harga, ulasan pelanggan atau dakwaan produk.",
+        "en": "Help me build a campaign brief for gift boxes. Use my product details to assemble three captions with different opening styles. Let me edit, count characters and copy my preferred version. Never invent prices, customer reviews or product claims."
+      },
+      "ideas": [
+        {
+          "ms": "Tandakan butiran tawaran yang belum diisi sebelum menyediakan pratonton.",
+          "en": "Flag missing offer details before preparing the preview."
+        },
+        {
+          "ms": "Tambah ruang untuk membandingkan dua seruan tindakan pada kapsyen sama.",
+          "en": "Let me compare two calls to action on the same caption."
+        }
+      ]
+    },
+    {
+      "kind": "booking",
+      "name": {
+        "ms": "Jadual janji temu",
+        "en": "Appointment calendar"
+      },
+      "goal": {
+        "ms": "Susun slot masa, semak pertindihan dan rancang tempahan contoh untuk perniagaan kecil.",
+        "en": "Arrange time slots, check overlaps and plan sample bookings for a small business."
+      },
+      "prompt": {
+        "ms": "Jadikan perancang ini jadual tempahan mingguan untuk studio kraftangan. Biar saya tetapkan waktu operasi, tempoh sesi dan masa persediaan. Cegah tempahan bertindih, tunjuk slot kosong dalam waktu Malaysia dan buka semula slot apabila tempahan contoh dibatalkan.",
+        "en": "Turn this planner into a weekly booking calendar for a craft studio. Let me set opening hours, session length and preparation time. Prevent overlaps, show available slots in Malaysian time and reopen slots when a sample booking is cancelled."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah paparan senarai harian dengan kod tempahan rekaan.",
+          "en": "Add a daily list view with fictional booking codes."
+        },
+        {
+          "ms": "Benarkan pertukaran masa dengan pratonton slot baharu sebelum pengesahan.",
+          "en": "Let me preview a new time slot before confirming a reschedule."
         }
       ]
     }

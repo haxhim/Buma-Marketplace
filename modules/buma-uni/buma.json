@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "id": "buma-uni",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Buma Uni",
   "summary": {
-    "ms": "Uji dua jadual bas kampus, susun tugasan projek tahun akhir dan berlatih menjawab soalan temu duga latihan industri.",
-    "en": "Test two campus shuttle schedules, organise a final-year project and rehearse an internship interview."
+    "ms": "Bina alat kajian dengan AI untuk menyusun bukti, membandingkan data dan menjejak projek tahun akhir. Berlatih untuk viva atau rancang ulang kaji.",
+    "en": "Build research tools with AI to organise evidence, analyse data and track your final-year project. Rehearse a viva or plan your revision."
   },
   "theme": "ocean",
   "workspace": "uni",
@@ -147,7 +147,11 @@
           ],
           "answer": 1
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Kembangkan kuiz bas ini menjadi simulator. Biar saya ubah waktu tiba penumpang dan dua waktu bertolak. Kira masa setiap orang serta purata kedua-dua jadual. Jika penumpang terlepas bas, minta waktu bas seterusnya dan elakkan masa menunggu negatif.",
+        "en": "Expand this quiz into a shuttle simulator. Let me edit arrivals and two departure times. Show individual and mean waits for both schedules. If anyone misses a bus, ask for the next departure and prevent negative waits."
+      }
     },
     {
       "id": "pelan-kajian",
@@ -221,7 +225,11 @@
             "en": "Distinguish the simulation findings from actual campus observations."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Jadikan urutan kajian ini perancang yang memadankan soalan, pemboleh ubah dan kaedah. Apabila saya menambah objektif, sorot ukuran yang belum ditetapkan. Hasilkan jadual ujian rintis kosong dengan unit yang saya pilih.",
+        "en": "Turn these research steps into a planner linking questions, variables and methods. Highlight missing measures when I add an objective. Generate a blank pilot observation table with my chosen units."
+      }
     },
     {
       "id": "log-tahun-akhir",
@@ -285,7 +293,11 @@
             "en": "Summarise the decision reached with your supervisor. Set one action, an owner and a review date."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah catatan mengikut minggu pada senarai semak ini. Biar saya merekod keputusan penyelia, pautan bukti dan tarikh susulan. Bawa tugasan tertangguh ke minggu baharu tanpa menduakan rekod dan bina ringkasan kemajuan untuk dicetak.",
+        "en": "Add weekly entries to this checklist. Let me record supervisor decisions, evidence links and follow-up dates. Carry unfinished actions forward without duplicating them and generate a printable progress summary."
+      }
     },
     {
       "id": "pasukan-poster",
@@ -349,7 +361,11 @@
             "en": "Explain one finding and one limitation in 45 seconds. Have the team verify the numbers on the poster."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah peranan, tarikh siap dan prasyarat pada setiap kad poster. Tandakan graf sebagai menunggu sehingga pengiraan disemak. Apabila data berubah, minta semakan semula dan paparkan tugas yang terjejas.",
+        "en": "Give every poster card a role, deadline and prerequisites. Mark the chart as waiting until the calculations are reviewed. If data changes, request a fresh review and highlight affected tasks."
+      }
     },
     {
       "id": "latihan-industri",
@@ -413,7 +429,11 @@
             "en": "The simulation assumes there is always room to board. I would test a full bus and measure the impact on waiting time."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Bina mod temu duga pada kad STAR. Biar saya pilih peranan latihan industri, tulis pengalaman sendiri dan jawab satu soalan susulan secara rawak. Paparkan empat bahagian jawapan saya dan tandakan hasil yang belum mempunyai bukti.",
+        "en": "Build interview mode into the STAR cards. Let me choose an internship role, write from my experience and answer a random follow-up. Show all four parts of my answer and flag outcomes that still need evidence."
+      }
     },
     {
       "id": "bajet-bengkel",
@@ -493,7 +513,11 @@
           },
           "amount": 25
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah perbandingan dua senario bengkel pada bajet ini. Asingkan kos tetap dan kos setiap peserta. Apabila bilangan peserta berubah, kira semula jumlah, kos seorang dan baki had RM600. Kendalikan bilangan peserta sifar dengan jelas.",
+        "en": "Add a two-scenario workshop comparison to this budget. Separate fixed and per-person costs. Recalculate the total, cost per attendee and remaining RM600 allowance as the group size changes. Handle zero attendees clearly."
+      }
     },
     {
       "id": "viva-prototaip",
@@ -567,7 +591,11 @@
             "en": "This small trial doesn't measure the accuracy of live occupancy data or the time needed to walk to a desk."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Kembangkan kad viva ini dengan mod panel penilai. Biar saya sembunyikan contoh, jawab soalan mengikut pemasa dan catat bukti ujian sendiri. Hasilkan senarai jawapan yang masih memerlukan data tanpa mereka-reka hasil.",
+        "en": "Extend these viva cards with examiner mode. Let me hide examples, answer against a timer and record my own test evidence. List responses that still need data without inventing results."
+      }
     },
     {
       "id": "data-koperasi",
@@ -706,7 +734,11 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Sediakan ruang analisis selepas kuiz. Biar saya ubah bilangan responden dan pilihan bagi dua minggu. Paparkan graf dengan pembilang dan penyebut, beza mata peratusan dan perubahan relatif. Semak input sifar atau melebihi jumlah.",
+        "en": "Add an analysis view after the quiz. Let me edit survey totals and selections for two weeks. Chart counts and denominators, percentage-point differences and relative changes. Check for zero totals or counts that exceed the sample."
+      }
     },
     {
       "id": "bengkel-abstrak",
@@ -770,7 +802,11 @@
             "en": "Keep the conclusion within the observed period."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Selepas ayat disusun, buka penyunting abstrak lima bahagian. Biar saya mengganti contoh dengan kajian sendiri, melihat kiraan perkataan dan menyalin perenggan gabungan. Sorot bahagian kosong sebelum eksport.",
+        "en": "After the sentences are ordered, open a five-part abstract editor. Let me replace the example with my own study, see a word count and copy the combined paragraph. Highlight empty sections before export."
+      }
     },
     {
       "id": "portfolio-kampus",
@@ -843,6 +879,262 @@
             "ms": "Beri rakan seminit untuk membaca. Minta mereka menyebut masalah, tindakan anda dan hasilnya. Baiki bahagian yang kurang jelas.",
             "en": "Give a friend a minute to read the page. Ask them to name the problem, your action and the outcome. Revise anything unclear."
           }
+        }
+      ],
+      "prompt": {
+        "ms": "Jadikan senarai semak ini pembina portfolio satu halaman. Tambah ruang untuk hasil pasukan, keputusan peribadi, bukti dan batasan. Simpan label simulasi pada data contoh. Bina pratonton cetakan yang menyembunyikan nota penyunting.",
+        "en": "Turn this checklist into a one-page portfolio builder with team results, personal decisions, evidence and limitations. Keep simulated examples labelled. Add a print preview that hides editing notes."
+      }
+    }
+  ],
+  "builders": [
+    {
+      "kind": "research",
+      "name": {
+        "ms": "Matriks bukti kajian",
+        "en": "Research evidence matrix"
+      },
+      "goal": {
+        "ms": "Padankan dakwaan dengan sumber dan tandakan bukti yang masih perlu disemak.",
+        "en": "Link claims to sources and flag evidence that still needs checking."
+      },
+      "prompt": {
+        "ms": "Kembangkan matriks bukti bas kampus ini supaya satu dakwaan boleh dipautkan kepada beberapa sumber. Biar saya catat halaman, petikan pendek dan sebab sumber menyokong atau mencabar dakwaan. Asingkan contoh simulasi. Gunakan hanya rujukan yang saya beri dan tandakan maklumat yang belum disahkan.",
+        "en": "Extend this campus bus evidence matrix so one claim can link to several sources. Let me record pages, short extracts and why a source supports or challenges the claim. Separate simulated examples. Use only references I supply and flag unverified details."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah penapis untuk dakwaan tanpa bukti atau dengan sumber yang bercanggah.",
+          "en": "Add filters for unsupported claims and conflicting sources."
+        },
+        {
+          "ms": "Eksport matriks sebagai CSV dengan ID sumber dan status semakan.",
+          "en": "Export the matrix to CSV with source IDs and review status."
+        }
+      ]
+    },
+    {
+      "kind": "study",
+      "name": {
+        "ms": "Kad ulang kaji aktif",
+        "en": "Active recall cards"
+      },
+      "goal": {
+        "ms": "Uji ingatan sebelum membuka jawapan dan ulang konsep yang memerlukan latihan.",
+        "en": "Test your memory before revealing answers and revisit concepts that need work."
+      },
+      "prompt": {
+        "ms": "Bantu saya menjadikan kad ini rutin ulang kaji aktif. Biar saya mencipta set mengikut kursus dan menaip jawapan sebelum membuka nota. Susun sesi seterusnya mengikut penilaian kendiri dan tunjuk sebab sesuatu kad perlu diulang.",
+        "en": "Turn these cards into my active recall routine. Let me create decks by course and type an answer before uncovering the notes. Plan the next session from my self-ratings and explain why each card is due."
+      },
+      "ideas": [
+        {
+          "ms": "Beri saya sesi pantas lima kad daripada topik yang paling sukar.",
+          "en": "Give me a five-card sprint from the topics I find hardest."
+        },
+        {
+          "ms": "Paparkan sejarah penilaian kendiri setiap kad bersama tarikh latihan.",
+          "en": "Show each card's self-rating history alongside practice dates."
+        }
+      ]
+    },
+    {
+      "kind": "viva",
+      "name": {
+        "ms": "Simulasi viva berjangka",
+        "en": "Timed viva rehearsal"
+      },
+      "goal": {
+        "ms": "Latih jawapan ringkas kepada soalan panel dan nilai penggunaan masa bagi setiap pusingan.",
+        "en": "Rehearse concise answers to panel questions and review timing by round."
+      },
+      "prompt": {
+        "ms": "Kembangkan pemasa viva ini kepada tiga pusingan untuk objektif, kaedah dan batasan. Biar saya tetapkan tempoh setiap jawapan dan tambah soalan panel sendiri. Selepas latihan, bandingkan masa sebenar dengan sasaran dan senaraikan bahagian yang perlu saya ulang.",
+        "en": "Turn this viva timer into three rounds on objectives, methods and limitations. Let me choose answer lengths and add my own panel questions. After rehearsal, compare actual and target times and list the parts I should revisit."
+      },
+      "ideas": [
+        {
+          "ms": "Sediakan mod panel yang menyembunyikan nota calon ketika soalan dipaparkan.",
+          "en": "Add a panel mode that hides candidate notes while showing questions."
+        },
+        {
+          "ms": "Tambah ruang refleksi untuk mencatat satu bukti yang perlu saya bawa bagi setiap jawapan.",
+          "en": "Add a reflection field for one piece of evidence to bring for each answer."
+        }
+      ]
+    },
+    {
+      "kind": "citations",
+      "name": {
+        "ms": "Bengkel senarai rujukan",
+        "en": "Reference list workshop"
+      },
+      "goal": {
+        "ms": "Sunting butiran sumber dan semak format senarai rujukan menggunakan bahan yang anda bekalkan.",
+        "en": "Edit source details and inspect a formatted reference list using material you supply."
+      },
+      "prompt": {
+        "ms": "Tambah borang berasingan untuk buku, artikel dan laman web. Benarkan beberapa pengarang mengikut susunan asal. Bina pratonton rujukan daripada medan yang saya isi, tandakan butiran yang hilang dan elakkan menjana DOI, tarikh atau nama rekaan.",
+        "en": "Add separate forms for books, articles and web pages. Allow multiple authors in the original order. Preview formatted references from my entries, flag missing details and never invent DOIs, dates or names."
+      },
+      "ideas": [
+        {
+          "ms": "Kesan kemungkinan pendua berdasarkan DOI atau padanan tajuk dan tahun.",
+          "en": "Flag possible duplicates by DOI or matching title and year."
+        },
+        {
+          "ms": "Biar saya susun mengikut nama pengarang dan salin senarai lengkap.",
+          "en": "Let me sort by author name and copy the finished list."
+        }
+      ]
+    },
+    {
+      "kind": "survey",
+      "name": {
+        "ms": "Pereka borang tinjauan",
+        "en": "Survey form designer"
+      },
+      "goal": {
+        "ms": "Susun soalan, cuba aliran borang dan uji respons rekaan sebelum kajian rintis.",
+        "en": "Arrange questions, preview the flow and test fictional responses before a pilot."
+      },
+      "prompt": {
+        "ms": "Kembangkan pereka tinjauan ini dengan cabang soalan bersyarat. Biar saya tetapkan soalan susulan mengikut pilihan responden, uji setiap laluan dengan jawapan rekaan dan kesan gelung yang menghalang borang daripada tamat.",
+        "en": "Extend this survey designer with conditional branches. Let me assign follow-ups to response choices, test each path with fictional replies and flag loops that prevent completion."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah penunjuk kemajuan yang mengambil kira soalan tersembunyi.",
+          "en": "Add a progress indicator that accounts for hidden questions."
+        },
+        {
+          "ms": "Sediakan paparan cetak dengan nombor soalan dan kod pemboleh ubah.",
+          "en": "Create a print view with question numbers and variable codes."
+        }
+      ]
+    },
+    {
+      "kind": "lab",
+      "name": {
+        "ms": "Makmal graf dan statistik",
+        "en": "Statistics and graph lab"
+      },
+      "goal": {
+        "ms": "Masukkan bacaan eksperimen, periksa statistik ringkas dan bandingkan graf berlabel.",
+        "en": "Enter measurements, inspect summary statistics and compare labelled plots."
+      },
+      "prompt": {
+        "ms": "Jadikan makmal ini alat perbandingan dua kumpulan eksperimen. Biar saya menampal bacaan, menyemak nilai tidak sah dan menetapkan unit. Tunjukkan min, median, julat dan bilangan bacaan bersama graf titik pada skala yang sama.",
+        "en": "Turn this lab into a tool for comparing two experiment groups. Let me paste readings, inspect invalid values and set units. Show mean, median, range and sample size beside dot plots on the same scale."
+      },
+      "ideas": [
+        {
+          "ms": "Biar saya pilih satu bacaan untuk melihat kesannya pada min tanpa memadam data asal.",
+          "en": "Let me toggle a reading to see its effect on the mean without deleting the original."
+        },
+        {
+          "ms": "Tambah eksport graf bersama tajuk, unit dan bilangan sampel.",
+          "en": "Export the chart with its title, units and sample sizes."
+        }
+      ]
+    },
+    {
+      "kind": "fyp",
+      "name": {
+        "ms": "Carta Gantt projek tahun akhir",
+        "en": "Final-year project Gantt chart"
+      },
+      "goal": {
+        "ms": "Rancang fasa projek, tetapkan pencapaian utama dan semak tarikh yang bertindih.",
+        "en": "Plan project phases, set milestones and check overlapping dates."
+      },
+      "prompt": {
+        "ms": "Tambah hubungan antara tugasan dalam carta Gantt saya. Apabila ujian tertunda, tunjukkan kesan pada analisis dan pembentangan. Beri saya pratonton tarikh baharu sebelum mengalih jadual serta amaran jika tarikh akhir terlepas.",
+        "en": "Add task dependencies to my Gantt chart. When testing slips, show the impact on analysis and presentation. Preview revised dates before moving the schedule and flag missed deadlines."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah penanda pertemuan penyelia dan nota keputusan mingguan.",
+          "en": "Add supervisor meeting markers and weekly decision notes."
+        },
+        {
+          "ms": "Bandingkan garis masa asal dengan jadual semasa pada satu carta.",
+          "en": "Compare the original and current schedules on one chart."
+        }
+      ]
+    },
+    {
+      "kind": "campus",
+      "name": {
+        "ms": "Bajet bulanan kampus",
+        "en": "Monthly campus budget"
+      },
+      "goal": {
+        "ms": "Agihkan peruntukan contoh untuk sewa, makanan dan perjalanan sepanjang bulan.",
+        "en": "Allocate a sample allowance to rent, food and travel across a month."
+      },
+      "prompt": {
+        "ms": "Kembangkan bajet ini supaya saya boleh membandingkan hidup di kolej kediaman dengan berulang-alik. Bezakan perbelanjaan tetap dan harian, gunakan bilangan hari kuliah yang saya masukkan dan tunjuk baki setiap senario dalam RM.",
+        "en": "Extend this budget so I can compare living on campus with commuting. Separate fixed and daily costs, use the class days I enter and show each scenario's remaining balance in RM."
+      },
+      "ideas": [
+        {
+          "ms": "Biar saya menukar satu kos tanpa mengubah senario asal.",
+          "en": "Let me vary one expense while keeping the original scenario intact."
+        },
+        {
+          "ms": "Tambah carta kategori dengan jadual angka yang boleh dibaca tanpa warna.",
+          "en": "Add a category chart with a table that can be read without colour cues."
+        }
+      ]
+    },
+    {
+      "kind": "revision",
+      "name": {
+        "ms": "Perancang musim peperiksaan",
+        "en": "Exam revision planner"
+      },
+      "goal": {
+        "ms": "Atur subjek, tarikh peperiksaan dan masa belajar yang ada dalam satu jadual.",
+        "en": "Arrange subjects, exam dates and available study time in one schedule."
+      },
+      "prompt": {
+        "ms": "Kembangkan perancang ini dengan pilihan sesi belajar mengikut kesukaran topik dan tarikh peperiksaan. Hormati waktu rehat yang saya tetapkan. Jika masa tidak cukup, senaraikan topik yang belum dijadualkan dan biar saya ubah keutamaan.",
+        "en": "Extend this planner with study sessions based on topic difficulty and exam dates. Keep my chosen breaks free. If time runs out, list unscheduled topics and let me adjust their priorities."
+      },
+      "ideas": [
+        {
+          "ms": "Biar saya memindahkan sesi tertinggal ke ruang kosong sebelum peperiksaan.",
+          "en": "Let me move a missed session into a free slot before the exam."
+        },
+        {
+          "ms": "Tambah paparan hari ini dengan pemasa fokus untuk setiap sesi.",
+          "en": "Add a today view with a focus timer for each session."
+        }
+      ]
+    },
+    {
+      "kind": "internship",
+      "name": {
+        "ms": "Portfolio STAR latihan industri",
+        "en": "Internship STAR portfolio"
+      },
+      "goal": {
+        "ms": "Bina koleksi pengalaman menggunakan situasi, tugas, tindakan dan hasil sebagai panduan.",
+        "en": "Collect experience stories using situation, task, action and result as a guide."
+      },
+      "prompt": {
+        "ms": "Bantu saya menyusun portfolio STAR mengikut kemahiran yang diperlukan oleh jawatan pilihan. Tambah ruang bukti dan sumbangan sendiri bagi setiap pengalaman. Sorot hasil yang belum lengkap dan bina ringkasan menggunakan catatan saya sahaja.",
+        "en": "Help me organise my STAR portfolio around skills for a chosen role. Add evidence and individual contribution fields for each experience. Highlight unfinished outcomes and build a summary using only my notes."
+      },
+      "ideas": [
+        {
+          "ms": "Bina mod latihan yang memilih pengalaman secara rawak untuk diceritakan dalam 90 saat.",
+          "en": "Add practice mode with a random experience to retell in 90 seconds."
+        },
+        {
+          "ms": "Biar saya memilih dua pengalaman untuk helaian persediaan temu duga.",
+          "en": "Let me select two experiences for an interview prep sheet."
         }
       ]
     }

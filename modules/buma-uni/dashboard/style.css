@@ -14,7 +14,6 @@
   --uni-warn: #a34317;
   --uni-print: "IBM Plex Mono", ui-monospace, monospace;
   --uni-book: Georgia, "Times New Roman", serif;
-  --uni-pad: clamp(16px, 2.2cqi, 28px);
   width: 100%;
   min-width: 0;
   container: bm-uni / inline-size;
@@ -109,7 +108,6 @@
   border-radius: 17px; box-shadow: 0 3px 8px #012b4610; overflow: clip;
   --uni-pad: clamp(16px, 2.2cqi, 28px);
 }
-.bm-uni .bm-uni-experiment { container: bm-trial / inline-size; }
 .bm-uni .bm-uni-cover {
   background-color: #073e60;
   background-image: linear-gradient(90deg,#053859 4%,#073e60b0 53%,#12648566),
@@ -125,7 +123,7 @@
   max-width: 230px; color: #5da8bb; z-index: -1;
 }
 .bm-uni .bm-uni-cover h2, .bm-uni .bm-uni-log h2 {
-  font: 500 clamp(23px, 5.5cqi, 29px)/1.17 var(--uni-book); letter-spacing: -.03em;
+  font: 500 clamp(23px, 2.65cqi, 29px)/1.17 var(--uni-book); letter-spacing: -.03em;
 }
 .bm-uni .bm-uni-cover h2 { margin: 8px 0 15px; }
 .bm-uni .bm-uni-metric-label, .bm-uni .bm-uni-cover p { font-size: 13px; color: #c8e5f1; }
@@ -181,7 +179,7 @@
 .bm-uni .bm-uni-stepper button { min-width: 36px; padding: 7px; }
 .bm-uni .bm-uni-stepper b { font: 16px var(--uni-print); color: var(--uni-accent); }
 .bm-uni input[type="range"] {
-  display: block; appearance: none; margin: 4px 0 0; min-height: 32px; width: 100%;
+  display: block; appearance: none; margin: 6px 0; min-height: 32px; width: 100%;
   padding: 0; border: 0; border-radius: 6px; accent-color: var(--uni-bar);
   background: linear-gradient(to right, var(--uni-bar) 0 var(--bm-uni-fill), var(--uni-rule) var(--bm-uni-fill)) 50% / 100% 6px no-repeat;
 }
@@ -200,7 +198,6 @@
   border-radius: 7px; border-left: 3px solid var(--uni-line);
 }
 .bm-uni .bm-uni-record { width: 100%; }
-.bm-uni .bm-uni-log { container: bm-log / inline-size; }
 .bm-uni .bm-uni-loghead { padding: 21px var(--uni-pad) 16px; }
 .bm-uni .bm-uni-log h2,
 .bm-uni .bm-uni-date span,
@@ -298,7 +295,7 @@
   .bm-uni .bm-uni-paper { --uni-pad: 15px; }
   .bm-uni .bm-uni-bottom span { flex: 1; }
 }
-@container bm-trial (max-width: 400px) {
+@container bm-uni (max-width: 402px) {
   .bm-uni .bm-uni-campus { width: 34%; right: 1%; bottom: 23%; }
   .bm-uni .bm-uni-chart-row { gap: 8px; grid-template-columns: 42px minmax(0, 1fr) 48px; }
   .bm-uni .bm-uni-cover h2 { font-size: 22px; }
@@ -306,7 +303,7 @@
   .bm-uni .bm-uni-stepper { font-size: 13px; gap: 5px; }
   .bm-uni .bm-uni-metric strong { font-size: 44px; }
 }
-@container bm-trial (max-width: 340px) {
+@container bm-uni (max-width: 342px) {
   .bm-uni .bm-uni-stepper .bm-uni-tools { width: 100%; }
   .bm-uni .bm-uni-campus { width: 28%; }
   .bm-uni .bm-uni-metric { gap: 4px; }
@@ -314,7 +311,7 @@
   .bm-uni .bm-uni-metric-label, .bm-uni .bm-uni-cover p { font-size: 12px; }
   .bm-uni .bm-uni-bus-pin { font-size: 10px; gap: 3px; padding: 5px; }
 }
-@container bm-log (max-width: 446px) {
+@container bm-uni (max-width: 448px) {
   .bm-uni .bm-uni-question textarea { min-height: 72px; }
   .bm-uni .bm-uni-entry { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 14px 0; }
   .bm-uni .bm-uni-status { justify-self: start; margin-left: 44px; }
@@ -323,7 +320,7 @@
   .bm-uni .bm-uni-log h2 { font-size: 22px; }
   .bm-uni .bm-uni-add { padding: 6px 8px; gap: 4px; }
 }
-@container bm-log (max-width: 315px) {
+@container bm-uni (max-width: 317px) {
   .bm-uni .bm-uni-log h2 { font-size: 20px; gap: 5px; }
   .bm-uni .bm-uni-log h2 svg { width: 17px; }
   .bm-uni .bm-uni-add { font-size: 12px; }

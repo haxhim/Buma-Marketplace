@@ -1,24 +1,34 @@
 # Buma-Marketplace
 
-Katalog rasmi modul untuk [Buma AI Studio](https://github.com/haxhim/BuatanMalaysia-AI). Empat modul menyediakan 40 templat projek dalam bahasa Melayu dan bahasa Inggeris. Pilih satu aktiviti untuk dicuba atau jadikan templat itu projek yang boleh disunting dalam Studio.
+Katalog rasmi modul untuk [Buma AI Studio](https://github.com/haxhim/BuatanMalaysia-AI). Versi 1.1.0 menghimpunkan **40 projek AI dan 40 aktiviti** dalam bahasa Melayu dan bahasa Inggeris. Setiap modul mempunyai 10 projek interaktif untuk dikembangkan dengan AI dan 10 aktiviti dengan draf arahan tersendiri.
 
-| Modul | Cuba pada papan pemuka | Contoh templat projek |
+| Modul | Contoh dalam Bina dengan AI | Contoh dalam Aktiviti |
 | --- | --- | --- |
-| [Buma Kids](./modules/buma-kids/) | Hias sayap wau bulan dan hasilkan poskad | Posmen Tapir, Gema kompang, Jambatan kertas |
-| [Buma Teens](./modules/buma-teens/) | Cipta poster bercorak batik | Filem 30 saat, Pepijat tangki pintar, Detektif AI |
-| [Buma Uni](./modules/buma-uni/) | Bandingkan masa menunggu bas kampus dan catat hasil kajian | Log projek tahun akhir, Latihan viva, Temu duga latihan industri |
-| [Buma Business](./modules/buma-business/) | Cuba kedai kuih, rekod jualan dan belanja, kemudian rancang hantaran | Stok dua saluran, Kalendar kandungan, Semakan tunai akhir hari |
+| [Buma Kids](./modules/buma-kids/) | Permainan wau, komik Tapir dan animasi perahu | Posmen Tapir, Gema kompang, Jambatan kertas |
+| [Buma Teens](./modules/buma-teens/) | Penyunting poster, sembang kelab dan galeri karya | Filem 30 saat, Pepijat tangki pintar, Detektif AI |
+| [Buma Uni](./modules/buma-uni/) | Matriks bukti, carta Gantt dan simulasi viva | Log projek tahun akhir, Latihan viva, Temu duga latihan industri |
+| [Buma Business](./modules/buma-business/) | Ringkasan jualan, kalkulator margin dan jadual tempahan | Stok dua saluran, Kalendar kandungan, Semakan tunai akhir hari |
 
 ## Pasang dan cuba modul
 
 1. Dalam Studio, buka **Sumber → Integrasi → Marketplace**. Studio memuatkan katalog rasmi daripada GitHub secara automatik.
 2. Pilih **Tambah modul**. Semak sumber, versi dan senarai templat, kemudian pilih **Pasang modul**.
-3. Buka modul melalui bar sisi. Cuba alat pada papan pemuka atau buka **Templat projek** untuk memilih aktiviti.
-4. Pilih **Cipta projek**, beri nama dan pilih **Buka pembina**. Studio menghasilkan salinan projek mengikut bahasa semasa. Anda boleh menyunting teks, gaya dan interaksinya.
+3. Jika versi lama sudah dipasang melalui sumber yang sama, pilih **Semak kemas kini** dan periksa senarai projek sebelum mengemas kini modul.
+4. Buka modul melalui bar sisi. Gunakan **Bina dengan AI** untuk mencuba projek, **Papan pemuka** untuk membuka alat modul atau **Aktiviti** untuk meneroka templat latihan.
 
 Untuk menggunakan fail tempatan, muat turun `buma.json` daripada folder modul yang dikehendaki. Dalam **Integrasi**, pilih **Tambah daripada GitHub atau fail**. Buka fail tersebut dan semak kandungannya sebelum memasang. Anda juga boleh memasukkan URL repositori GitHub awam. Bagi repositori satu modul, letakkan `buma.json` di direktori utama.
 
 Jika anda mahu mengekalkan data papan pemuka, nyahaktifkan modul buat sementara waktu. Membuang modul turut memadamkan data papan pemuka tersebut. Projek yang sudah dicipta kekal dalam pustaka anda.
+
+## Bina dengan AI
+
+1. Buka tab **Bina dengan AI** (*Build with AI*). Pilih projek seperti **Wau Kejar Bintang**. Cuba kawalan dalam pratonton interaktif. Perubahan dalam pratonton bersifat sementara.
+2. Pilih **Bina fungsi** untuk meminta perubahan kod atau **Tanya Buma** untuk berbincang tanpa menyunting fail.
+3. Isi **Nama projek** dan sunting **Mesej pertama anda**. Dalam mod Bina fungsi, buka **Cuba idea lain** untuk memilih cadangan. Setiap projek mempunyai satu draf permulaan dan dua idea tambahan.
+4. Pilih **Buka ruang AI** untuk mencipta projek baharu bersama draf mesej. Gunakan sambungan AI yang dikonfigurasi dalam Studio atau sambungkan kunci AI dalam editor.
+5. Semak draf dan tekan **Hantar arahan** apabila anda bersedia untuk menghubungi penyedia AI. Semak perubahan yang dicadangkan dan luluskan suntingan yang anda mahu gunakan.
+
+Anda juga boleh membuka tab **Aktiviti**, mencuba templat dan memilih **Bina dengan AI** pada kad aktiviti. Sunting draf yang disediakan sebelum menghantar mesej. Gunakan nama rekaan dan elakkan butiran peribadi.
 
 ## Cara katalog dan kemas kini berfungsi
 
@@ -26,15 +36,16 @@ Studio menyenaraikan folder `modules/` di [haxhim/Buma-Marketplace](https://gith
 
 Semasa pemasangan daripada GitHub, Studio membaca semula manifes dan membandingkan nilai SHA-256 kandungan yang disahkan dengan versi yang baru disemak. Jika kandungan berubah, semak versi baharu sebelum meneruskan.
 
-Studio hanya mengimport data dalam `buma.json`. Ia tidak menjalankan JavaScript daripada repositori modul. Kod aktiviti dan papan pemuka yang diluluskan dibina bersama Studio. Perubahan pada papan pemuka memerlukan binaan Studio yang baharu.
+Studio hanya mengimport data dalam `buma.json`. Ia tidak menjalankan JavaScript daripada repositori modul. Kod projek interaktif, aktiviti dan papan pemuka dibina bersama Studio. Nilai `kind` memilih projek yang sudah tersedia dalam binaan itu. Penambahan jenis projek baharu atau perubahan kod papan pemuka memerlukan binaan Studio yang baharu.
 
 ## Kandungan setiap modul rasmi
 
 | Laluan | Kegunaan |
 | --- | --- |
-| `buma.json` | Manifes deklaratif yang menyenaraikan templat, teks dan data aktiviti. |
+| `buma.json` | Manifes deklaratif dengan senarai projek AI, cadangan arahan dan data aktiviti. |
 | `README.md` | Panduan ringkas dan senarai aktiviti dalam kedua-dua bahasa. |
 | `KAJIAN.md` | Dapatan kajian, sumber dan cadangan reka bentuk. |
+| `makers/` | Salinan sumber projek interaktif untuk semakan pembangun. |
 | `dashboard/` | Salinan kod papan pemuka untuk semakan bersama sumber Studio. |
 | `labels.json` | Pemetaan kunci bahasa Inggeris kepada teks bahasa Melayu bagi papan pemuka. |
 
@@ -42,10 +53,12 @@ Studio hanya mengimport data dalam `buma.json`. Ia tidak menjalankan JavaScript 
 
 Gunakan [manifes Buma Kids](./modules/buma-kids/buma.json) sebagai contoh untuk keenam-enam jenis aktiviti. Simpan fail dalam UTF-8 dengan saiz maksimum **64 KiB** termasuk ruang dan baris baharu. Gunakan teks biasa tanpa penanda HTML. Medan tambahan yang tidak dikenali akan ditolak.
 
-- Pada peringkat modul, tetapkan `schema` kepada `1`. Isi `id`, `version` seperti `1.0.0`, `name`, `summary`, `workspace`, `theme` dan `templates`.
+- Pada peringkat modul, tetapkan `schema` kepada `1`. Isi `id`, `version` seperti `1.1.0`, `name`, `summary`, `workspace`, `theme`, `builders` dan `templates`.
 - Gunakan 2 hingga 50 aksara untuk ID modul dan templat. Mulakan dengan huruf kecil, kemudian gunakan huruf kecil, angka atau tanda sempang. Setiap templat dalam modul yang sama perlu mempunyai ID tersendiri.
 - Pilih `workspace` daripada `kids`, `teens`, `uni`, `business`, `learn`, `accounting` atau `marketing`. Pilihan `theme` ialah `sun`, `violet`, `ocean`, `jade`, `rose` dan `amber`.
-- Sediakan 10 hingga 20 templat bagi setiap modul rasmi. Format Studio turut menyokong modul lain dengan 1 hingga 20 templat. Setiap templat mempunyai `id`, `name`, `goal`, `activity` dan 2 hingga 12 entri dalam `items`.
+- Dalam modul rasmi, `builders` menyenaraikan 10 projek AI. Setiap entri mempunyai lima medan sahaja. Gunakan `kind` yang unik, `name` sepanjang 2 hingga 55 aksara, `goal` sepanjang 3 hingga 160 aksara, `prompt` sepanjang 30 hingga 500 aksara dan `ideas` yang mengandungi dua cadangan sepanjang 5 hingga 200 aksara setiap satu. Semua medan kecuali `kind` menggunakan teks dwibahasa. Lihat jadual dalam panduan setiap modul untuk senarai `kind` yang disokong.
+- Modul pihak ketiga boleh menyertakan 1 hingga 12 projek dalam `builders` atau meninggalkan medan itu jika hanya menawarkan aktiviti.
+- Sediakan 10 hingga 20 templat bagi setiap modul rasmi. Format Studio turut menyokong modul lain dengan 1 hingga 20 templat. Setiap templat mempunyai `id`, `name`, `goal`, `activity` dan 2 hingga 12 entri dalam `items`. Semua templat rasmi juga menyertakan `prompt` dwibahasa sepanjang 30 hingga 420 aksara bagi setiap bahasa.
 - Setiap entri mengandungi `text` dan `detail`. Gunakan pasangan seperti `{"ms":"Pilih motif","en":"Choose a motif"}` untuk kedua-dua medan ini, ringkasan modul, nama dan matlamat templat serta setiap pilihan kuiz. Nama modul menggunakan satu rentetan teks.
 
 | Nilai `activity` | Cara menyediakan entri |
@@ -63,6 +76,23 @@ Untuk berkongsi satu modul, edarkan fail `buma.json` atau letakkannya di direkto
 
 Apabila menerbitkan kemas kini, kekalkan ID modul dan templat sedia ada serta naikkan nombor versi. Pengguna boleh menyemak perubahan melalui sumber asal sebelum mengemas kini modul.
 
+## Cuba satu projek secara tempatan
+
+Dalam Studio 0.2.0 atau lebih baharu, pilih **Sambungan AI** untuk menggunakan kunci Buma atau penyedia AI anda. Lihat cadangan di sebelah pratonton dan pilih **Terapkan perubahan** selepas menyemaknya. Hanya arahan yang anda hantar akan memanggil penyedia AI. Anda juga boleh menukar kod secara manual dan menerbitkan projek pada hos Studio.
+
+Untuk pembangun dengan Node.js 24, arahan ini menghasilkan tiga fail boleh sunting tanpa memasang pakej tambahan. Gunakan salinan sumber yang sudah disemak. Pilih direktori baharu. Arahan ini tidak menulis ganti direktori sedia ada.
+
+```sh
+git clone https://github.com/haxhim/Buma-Marketplace.git
+cd Buma-Marketplace
+node tools/export.mjs kids game ms ./wau
+node tools/export.mjs teens poster en ./poster
+node tools/export.mjs uni research ms ./kajian
+node tools/export.mjs business stock ms ./stok
+```
+
+Buka `index.html` dalam folder yang baru dicipta. Pilih nama modul dan nilai `kind` daripada jadual modul masing-masing. Setiap folder `makers/` mengandungi semua sumber yang diperlukan oleh modul tersebut. Gunakan Studio untuk menyambungkan pembantu AI, menyimpan perubahan fail dan membuat deployment.
+
 ## Semak sebelum mengedar
 
 Jalankan arahan berikut dari direktori utama Buma-Marketplace menggunakan Node.js 24. Pemeriksa berfungsi di luar talian tanpa pakej tambahan.
@@ -71,7 +101,7 @@ Jalankan arahan berikut dari direktori utama Buma-Marketplace menggunakan Node.j
 node tools/check.mjs
 ```
 
-Pemeriksa menyemak folder modul rasmi, padanan ID, had saiz, bilangan templat, kedua-dua bahasa dan data setiap aktiviti. Untuk membandingkan kod papan pemuka serta terjemahan, tetapkan `STUDIO_PATH` kepada direktori repositori Studio yang mengandungi `studio/client/`.
+Pemeriksa menyemak folder modul rasmi, padanan ID, had saiz, jenis projek AI, cadangan arahan, bilangan templat, kedua-dua bahasa dan data setiap aktiviti. Untuk membandingkan kod papan pemuka serta terjemahan, tetapkan `STUDIO_PATH` kepada direktori repositori Studio yang mengandungi `studio/client/`.
 
 ```sh
 STUDIO_PATH="../BuatanMalaysia-AI" node tools/check.mjs

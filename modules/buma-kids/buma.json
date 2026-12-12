@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "id": "buma-kids",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Buma Kids",
   "summary": {
-    "ms": "Cuti sekolah di rumah pun seronok! Selesaikan misteri wau bulan, buka panggung stoking dan rancang piknik keluarga.",
-    "en": "Turn the school holidays into an adventure at home. Solve a missing kite mystery, put on a sock puppet show and plan a family picnic."
+    "ms": "Bina permainan wau, arahkan kartun dan hidupkan cerita Si Kancil dengan AI. Cuba juga studio animasi, muzik kompang dan lukisan batik.",
+    "en": "Code a kite game, direct a cartoon or bring a mouse-deer story to life with AI. Try animation, a kompang sequencer and digital batik."
   },
   "theme": "sun",
   "workspace": "kids",
@@ -172,7 +172,11 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Jadikan kuiz Hana sebuah pasar pagi mini. Saya mahu memilih kuih pada tiga gerai, membayar dengan wang mainan RM10 dan mengira baki. Paparkan dulang kuih yang boleh saya kira semula sebelum mencuba jawapan lain.",
+        "en": "Turn Hana's quiz into a tiny morning market. Let me choose treats from three stalls, pay with a pretend RM10 note and work out my change. Show a tray I can count again before retrying an answer."
+      }
     },
     {
       "id": "teka-haiwan",
@@ -246,7 +250,11 @@
             "en": "A squirrel! Hold your hands close to your cheeks and pretend to nibble a tiny guava."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambahkan peta kebun Nenek pada kad teka-teki ini. Selepas saya meneka, biar saya letak haiwan pada pokok, daun atau kolam. Beri petunjuk kedua apabila saya tersilap dan buka buku skrap selepas enam haiwan ditemui.",
+        "en": "Add a map of Grandma's garden to the riddle cards. After each guess, let me place the animal in a tree, on a leaf or by the pond. Give a second clue on mistakes and reveal a scrapbook once I find all six."
+      }
     },
     {
       "id": "misteri-wau",
@@ -320,7 +328,11 @@
             "en": "Mystery solved! How do you think the kite got there?"
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Selepas saya menyusun cerita wau, buka buku detektif dengan gambar benang, reben dan tapak kaki. Biar saya pilih dua petunjuk untuk menulis penamat sendiri. Sediakan halaman cerita yang boleh dicetak.",
+        "en": "Once I put the kite story in order, open a detective notebook with pictures of the string, ribbon and paw prints. Let me choose two clues to write my own ending and print the finished story."
+      }
     },
     {
       "id": "panggung-stoking",
@@ -394,7 +406,11 @@
             "en": "Invite your family, act out the scene and follow the audience vote. End with both socks taking a bow."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah pentas latihan pada papan tugas ini. Saya mahu menulis dialog untuk durian dan peniaga, menekan butang untuk bertukar watak dan memainkan babak mengikut giliran. Biar penonton pilih satu daripada dua penamat.",
+        "en": "Add a rehearsal stage to the task board. Let me write lines for the durian and fruit seller, switch puppets with a button and play the lines in order. Let the audience vote between two endings."
+      }
     },
     {
       "id": "piknik-keluarga",
@@ -463,7 +479,11 @@
           },
           "amount": 6
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Jadikan bajet piknik ini permainan mengisi bakul untuk empat orang. Tunjukkan jumlah makanan dan baki RM30 setiap kali saya menukar pilihan. Bezakan barang pinjaman dan belian. Biar saya bandingkan dua bakul sebelah menyebelah.",
+        "en": "Turn this picnic budget into a basket game for four people. Update the food count and remaining RM30 budget after each choice. Show borrowed items separately and let me compare two baskets side by side."
+      }
     },
     {
       "id": "muzium-rumah",
@@ -537,7 +557,11 @@
             "en": "Ask which exhibit was the most interesting and why. Return each object to its home."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Buka galeri mini apabila senarai semak selesai. Biar saya lukis tiga objek, tulis label tersembunyi dan pilih tiket untuk pelawat. Dalam mod lawatan, dedahkan satu label setiap kali pelawat meneka.",
+        "en": "Open a tiny gallery when the checklist is done. Let me draw three objects, write hidden labels and design a visitor ticket. In tour mode, uncover one label each time a visitor guesses."
+      }
     },
     {
       "id": "posmen-tapir",
@@ -601,7 +625,11 @@
             "en": "The card has arrived! Can you trace a path from Grandpa's house back to the post office?"
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah peta petak untuk menguji arahan saya. Gerakkan Tapir satu petak pada setiap ketukan dan warnakan jejaknya. Jika salah simpang, tandakan arahan yang perlu diubah dan biar saya cuba lagi dari situ.",
+        "en": "Add a grid map to test my directions. Move Tapir one square per tap and colour the trail. If Tapir takes a wrong turn, highlight the instruction I should change and let me retry from there."
+      }
     },
     {
       "id": "rentak-kompang",
@@ -675,7 +703,11 @@
             "en": "Try “Pak rest dum dum • Pak rest pak dum”. Invent another pattern for your family to copy."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tukar setiap kad kepada lapan petak bunyi. Biar saya pilih dum, pak atau diam lalu tekan Main untuk mendengar rentak. Nyalakan petak yang sedang dimainkan, tambah kawalan kelajuan dan benarkan saya merakam corak ketukan tanpa mikrofon.",
+        "en": "Turn each card into eight sound pads. Let me choose dum, pak or rest and press Play to hear the beat. Light up the current pad, add a tempo control and record my taps without using a microphone."
+      }
     },
     {
       "id": "jambatan-kertas",
@@ -749,7 +781,11 @@
             "en": "Change only the size of the folds. See if your results change and tell someone what you noticed."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah buku uji kaji untuk merekod tekaan dan bilangan pemadam bagi tiga percubaan setiap jambatan. Lukis graf daripada catatan saya dan tanya apa yang berubah apabila saiz lipatan ditukar. Biarkan keputusan kosong sehingga saya mengisinya.",
+        "en": "Add an experiment journal for my predictions and three eraser counts per bridge. Plot my results and ask what changed when I varied the fold size. Leave the results blank until I enter them."
+      }
     },
     {
       "id": "sayap-wau",
@@ -887,6 +923,262 @@
             }
           ],
           "answer": 0
+        }
+      ],
+      "prompt": {
+        "ms": "Selepas setiap soalan, biar saya meletakkan bunga atau bintang pada sayap kiri wau di grid. Minta saya teka petak cermin di kanan, tunjuk garis simetri dan beri peluang membetulkan corak sebelum mencetaknya.",
+        "en": "After each question, let me stamp flowers or stars on the kite's left wing on a grid. Ask me to guess the matching square on the right, show the mirror line and let me fix the pattern before printing."
+      }
+    }
+  ],
+  "builders": [
+    {
+      "kind": "game",
+      "name": {
+        "ms": "Wau Kejar Bintang",
+        "en": "Star Chaser Kite"
+      },
+      "goal": {
+        "ms": "Kawal wau bulan di langit sawah. Kumpulkan tujuh bintang dalam 45 saat dan cipta cabaran baharu.",
+        "en": "Fly a moon kite above the rice fields. Catch seven stars in 45 seconds and design your own challenge."
+      },
+      "prompt": {
+        "ms": "Saya mahu mengembangkan permainan wau ini dengan angin yang bertukar arah. Tunjukkan arah angin melalui ekor wau. Selepas saya mengumpul tujuh bintang, buka peta senja dengan laluan bintang baharu. Kekalkan kawalan sentuh dan kekunci anak panah. Beri saya pilihan bermain tanpa pemasa.",
+        "en": "I'd like to extend this kite game with shifting wind. Show its direction through the kite's tail. When I collect seven stars, unlock a dusk map with a new trail of stars. Keep touch and arrow controls and let me play without a timer."
+      },
+      "ideas": [
+        {
+          "ms": "Biar saya pilih warna serta motif wau dan melihatnya semasa terbang.",
+          "en": "Let me pick my kite's colours and patterns and see them in flight."
+        },
+        {
+          "ms": "Tambah mod bergilir untuk dua pemain dan paparkan bintang yang dikumpul oleh setiap pemain.",
+          "en": "Add a two-player turn-taking mode and show the stars each player caught."
+        }
+      ]
+    },
+    {
+      "kind": "cartoon",
+      "name": {
+        "ms": "Si Tapir dan Kelip",
+        "en": "Tapir and Twinkle"
+      },
+      "goal": {
+        "ms": "Jadikan Tapir dan seekor kelip-kelip bintang komik tiga panel. Pilih latar dan tulis dialog sendiri.",
+        "en": "Create a three-panel comic starring Tapir and a firefly. Choose a setting and write your own dialogue."
+      },
+      "prompt": {
+        "ms": "Saya mahu melukis kisah Tapir mencari cahaya Kelip di tepi sungai. Tambah pilihan riak wajah dan gelembung dialog yang boleh saya alih dalam setiap panel. Biar saya susun semula panel, pratonton cerita dan cetak satu halaman komik lengkap dengan tajuk saya.",
+        "en": "I'd like to tell a story about Tapir finding Twinkle's light by the river. Add expressions and speech bubbles I can move around each panel. Let me rearrange panels, preview the story and print a full comic page with my own title."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah dua penamat yang boleh dipilih pembaca selepas panel kedua.",
+          "en": "Let readers choose between two endings after the second panel."
+        },
+        {
+          "ms": "Bina koleksi kesan bunyi bergambar seperti “Plup!” dan “Krik!” yang boleh saya letak di mana-mana.",
+          "en": "Make a tray of illustrated sound effects like “Plop!” and “Chirp!” that I can place anywhere."
+        }
+      ]
+    },
+    {
+      "kind": "animation",
+      "name": {
+        "ms": "Perahu Senja",
+        "en": "The Sunset Boat"
+      },
+      "goal": {
+        "ms": "Mainkan babak perahu di sungai ketika matahari terbenam. Laraskan tempoh dan perhatikan perubahan langit.",
+        "en": "Play a boat scene on a river at sunset. Adjust its duration and watch the sky change."
+      },
+      "prompt": {
+        "ms": "Kembangkan animasi perahu ini menjadi cerita perjalanan pulang. Saya mahu memilih tempat perahu bermula dan berhenti. Tambah riak air pada haluan, awan yang bergerak perlahan dan lampu jeti yang menyala ketika senja. Pastikan saya boleh menjeda dan mengundur ke mana-mana detik.",
+        "en": "Turn this boat animation into a journey home. Let me choose where the boat starts and stops. Add ripples at the bow, slow-moving clouds and jetty lights that switch on at dusk. Let me pause and scrub back to any moment."
+      },
+      "ideas": [
+        {
+          "ms": "Biar saya menulis tiga kapsyen yang muncul pada waktu pilihan saya semasa animasi dimainkan.",
+          "en": "Let me write three captions and choose when each one appears during playback."
+        },
+        {
+          "ms": "Tambah pilihan langit selepas hujan dengan pelangi dan pantulan warna pada sungai.",
+          "en": "Add an after-rain sky option with a rainbow and a colour reflection on the river."
+        }
+      ]
+    },
+    {
+      "kind": "music",
+      "name": {
+        "ms": "Rentak kompang saya",
+        "en": "My kompang groove"
+      },
+      "goal": {
+        "ms": "Susun bunyi kompang dan ruang senyap, kemudian dengar corak ketukan berulang.",
+        "en": "Arrange drum sounds and rests, then listen to a repeating kompang pattern."
+      },
+      "prompt": {
+        "ms": "Saya mahu menambah permainan ikut rentak pada alat kompang ini. Mainkan satu corak pendek dahulu dan biar saya menirunya dengan ketukan jari atau kekunci. Nyalakan petak yang sepadan. Jika saya tersasar, ulang bahagian itu dengan lebih perlahan.",
+        "en": "Add an echo game to my kompang sequencer. Play a short pattern, then let me tap it back with fingers or keys. Light up matching beats. If I miss one, repeat that part more slowly."
+      },
+      "ideas": [
+        {
+          "ms": "Biar dua pemain mencipta rentak berselang-seli dan mendengar gabungannya.",
+          "en": "Let two players take turns composing rhythms and hear them combined."
+        },
+        {
+          "ms": "Wujudkan pilihan senyap yang menunjukkan setiap ketukan dengan bentuk berwarna.",
+          "en": "Make a silent mode that shows each beat as a coloured shape."
+        }
+      ]
+    },
+    {
+      "kind": "puzzle",
+      "name": {
+        "ms": "Pasangan penghuni hutan",
+        "en": "Forest friends memory game"
+      },
+      "goal": {
+        "ms": "Cari pasangan haiwan yang tersembunyi dan cuba ingat petak yang pernah dibuka.",
+        "en": "Match hidden animals and remember where each one appeared."
+      },
+      "prompt": {
+        "ms": "Jadikan teka-teki haiwan ini ekspedisi hutan. Saya mahu bermula dengan tiga pasangan dan membuka peta lebih besar selepas setiap pusingan. Apabila dua haiwan sepadan, masukkan gambarnya ke dalam album penjelajah saya.",
+        "en": "Turn my animal matching puzzle into a forest expedition. Start me with three pairs and unlock a larger map after each round. When I make a match, add the animal picture to my explorer album."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah petunjuk yang menunjukkan semula satu pasangan selama dua saat.",
+          "en": "Add a hint that reveals one pair for two seconds."
+        },
+        {
+          "ms": "Biar saya pilih antara bermain sendiri atau bergilir-gilir dengan rakan.",
+          "en": "Let me play alone or take turns with a friend."
+        }
+      ]
+    },
+    {
+      "kind": "storybook",
+      "name": {
+        "ms": "Pengembaraan si kancil",
+        "en": "A mouse deer's adventure"
+      },
+      "goal": {
+        "ms": "Pilih laluan si kancil dan lihat bagaimana pilihan kamu mengubah penamat cerita.",
+        "en": "Choose a mouse deer's path and see how your decisions change the ending."
+      },
+      "prompt": {
+        "ms": "Kembangkan buku cerita ini dengan dua laluan baharu untuk seekor kancil kecil mencari buah mangga yang hanyut. Biar saya memilih antara bertanya kepada memerang dan mengikut jejak daun. Lukis peta perjalanan yang membolehkan saya kembali ke mana-mana pilihan.",
+        "en": "Extend my storybook with two new routes for a little mouse deer searching for a drifting mango. Let me ask an otter for help or follow a trail of leaves. Draw a journey map where I can return to any choice."
+      },
+      "ideas": [
+        {
+          "ms": "Biar saya menulis penamat sendiri dan membacanya sebagai halaman terakhir.",
+          "en": "Let me write my own ending and read it as the last page."
+        },
+        {
+          "ms": "Tambah satu teka-teki bergambar sebelum kancil menemui buah mangga.",
+          "en": "Add a picture puzzle before the mouse deer finds the mango."
+        }
+      ]
+    },
+    {
+      "kind": "paint",
+      "name": {
+        "ms": "Batik cermin ajaib",
+        "en": "Magic mirror batik"
+      },
+      "goal": {
+        "ms": "Lukis satu corak dan lihat pantulannya membentuk kain batik yang simetri.",
+        "en": "Draw one pattern and see its reflection form a symmetrical batik design."
+      },
+      "prompt": {
+        "ms": "Saya mahu melukis bunga raya pada kanvas batik ini. Tambah pilihan pantulan kiri kanan dan empat penjuru, berus titik serta pemadam. Paparkan corak berulang pada selendang kecil dan biar saya simpan gambarnya.",
+        "en": "I want to draw hibiscus flowers on this batik canvas. Add horizontal and four-way mirroring, a dot brush and an eraser. Preview my repeating pattern on a little scarf and let me save the picture."
+      },
+      "ideas": [
+        {
+          "ms": "Bina palet warna daripada buah manggis, mangga dan daun pandan.",
+          "en": "Make a palette inspired by mangosteens, mangoes and pandan leaves."
+        },
+        {
+          "ms": "Tambah cabaran melengkapkan separuh lagi corak sebelum cermin dibuka.",
+          "en": "Let me complete the other half of a pattern before revealing the mirror."
+        }
+      ]
+    },
+    {
+      "kind": "space",
+      "name": {
+        "ms": "Jelajah sistem suria",
+        "en": "Solar system explorer"
+      },
+      "goal": {
+        "ms": "Mainkan model pergerakan planet dan berhenti seketika untuk melihat setiap orbit.",
+        "en": "Play a model of planets in motion and pause to inspect each orbit."
+      },
+      "prompt": {
+        "ms": "Saya mahu meneroka animasi sistem suria ini sebagai juruterbang kecil. Biar saya pilih planet untuk diikuti, laraskan kelajuan dan hidupkan jejak orbit. Labelkan model sebagai ilustrasi yang tidak mengikut skala sebenar dan sediakan butang kembali ke pandangan penuh.",
+        "en": "I'd like to explore this solar system animation as a young pilot. Let me follow a planet, change speed and turn on orbit trails. Label the model as an illustration that isn't to scale and add a button to return to the full view."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah permainan mencari planet berdasarkan kedudukannya dari Matahari.",
+          "en": "Add a planet hunt based on the order of planets from the Sun."
+        },
+        {
+          "ms": "Biar saya ambil gambar pemandangan angkasa dan tulis nota perjalanan.",
+          "en": "Let me capture a space scene and add a travel note."
+        }
+      ]
+    },
+    {
+      "kind": "garden",
+      "name": {
+        "ms": "Kebun kecil saya",
+        "en": "My little garden"
+      },
+      "goal": {
+        "ms": "Jaga tanaman maya, lihat perubahannya dan cuba pilihan penjagaan yang berbeza.",
+        "en": "Care for virtual plants, watch them grow and try different care choices."
+      },
+      "prompt": {
+        "ms": "Saya mahu kebun maya ini mempunyai cabaran tujuh hari. Tunjukkan cuaca setiap pagi dan biar saya memilih bila hendak menyiram atau meneduhkan tanaman. Pada penghujung minggu, buka diari bergambar perubahan yang berlaku dalam permainan.",
+        "en": "Give my virtual garden a seven-day challenge. Show the weather each morning and let me choose when to water or shade each plant. At the end of the week, open an illustrated diary of what changed in the game."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah dua pasu bersebelahan supaya saya boleh mencuba dua rutin serentak.",
+          "en": "Add two pots side by side so I can try two routines at once."
+        },
+        {
+          "ms": "Beri saya pelekat rama-rama untuk menghias diari apabila bunga berkembang.",
+          "en": "Give me butterfly stickers for my diary when flowers bloom."
+        }
+      ]
+    },
+    {
+      "kind": "puppet",
+      "name": {
+        "ms": "Panggung haiwan kampung",
+        "en": "Village animal theatre"
+      },
+      "goal": {
+        "ms": "Gerakkan boneka haiwan, tukar latar dan pentaskan babak pendek bersama keluarga.",
+        "en": "Move animal puppets, change the backdrop and perform a short family scene."
+      },
+      "prompt": {
+        "ms": "Saya mahu merakam persembahan boneka tanpa kamera. Simpan gerakan haiwan dan dialog yang saya taip mengikut masa. Biar saya mainkan semula cerita di pentas, jeda pada sesuatu babak dan ubah satu dialog tanpa perlu mengulang semuanya.",
+        "en": "Let me record a puppet show without a camera. Capture the timing of my animal movements and typed lines. Let me replay the story on stage, pause at a scene and edit a line without starting all over."
+      },
+      "ideas": [
+        {
+          "ms": "Buka dan tutup tirai untuk menandakan pertukaran babak.",
+          "en": "Open and close the curtain to mark scene changes."
+        },
+        {
+          "ms": "Tambah mod dua pemain dengan kekunci berasingan bagi dua boneka.",
+          "en": "Add a two-player mode with separate keys for each puppet."
         }
       ]
     }

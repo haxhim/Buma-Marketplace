@@ -72,9 +72,9 @@ export default function Panel({ value, save, busy, lang, t }) {
     focusField(trial === null ? ".bm-uni-editor input" : ".bm-uni-editor textarea");
   }
 
-  const saveButton = (
+  const saveButton = (label) => (
     <button type="button" className="bm-uni-action bm-uni-save" disabled={blocked} onClick={persist}>
-      <Save size={16} />{locked ? t("Saving…") : t("Save")}
+      <Save size={16} />{label}
     </button>
   );
 
@@ -92,7 +92,7 @@ export default function Panel({ value, save, busy, lang, t }) {
             <span role="status" className="bm-uni-state">
               {!locked && (dirty ? t("Unsaved changes") : sample ? t("Sample") : <><Check size={14} />{t("Saved")}</>)}
             </span>
-            {saveButton}
+            {saveButton(locked ? t("Saving…") : t("Save"))}
           </div>
         </div>
         {(invalid || tooLarge) && <div className="bm-uni-warning" role="alert">
@@ -114,7 +114,7 @@ export default function Panel({ value, save, busy, lang, t }) {
         </div>
         {dirty && <div className="bm-uni-bottom">
           <span>{invalid ? t("Fill in all titles and dates before saving.") : t("Unsaved changes")}</span>
-          {saveButton}
+          {saveButton(t("Save changes"))}
         </div>}
       </fieldset>
     </div>

@@ -5,6 +5,12 @@ import { fileURLToPath } from "node:url";
 
 const modules = fileURLToPath(new URL("../modules/", import.meta.url));
 const official = new Map(["kids", "teens", "uni", "business"].map((id) => ["buma-" + id, id]));
+const builderKinds = {
+  kids: ["game", "cartoon", "animation", "music", "puzzle", "storybook", "paint", "space", "garden", "puppet"],
+  teens: ["poster", "chat", "portfolio", "beat", "film", "fashion", "arcade", "zine", "podcast", "club"],
+  uni: ["research", "study", "viva", "citations", "survey", "lab", "fyp", "campus", "revision", "internship"],
+  business: ["sales", "pricing", "campaign", "invoice", "stock", "store", "crm", "cashflow", "brief", "booking"],
+};
 const activities = ["quiz", "cards", "checklist", "budget", "board", "sequence"];
 const workspaces = ["learn", ...official.values(), "accounting", "marketing"];
 const themes = ["sun", "violet", "ocean", "jade", "rose", "amber"];
@@ -35,7 +41,7 @@ function object(value, path, fields) {
 
 function list(value, path, min, max) {
   check(Array.isArray(value) && value.length >= min && value.length <= max,
-    path, "bilangan entri mestilah " + min + "–" + max);
+    path, "bilangan entri mestilah " + (min === max ? min : min + "–" + max));
 }
 
 function text(value, path, min, max) {
@@ -68,10 +74,31 @@ function checkItem(item, path, activity) {
   }
 }
 
+function checkBuilders(builders, dir, workspace) {
+  const kinds = workspace ? builderKinds[workspace] : Object.values(builderKinds).flat();
+  list(builders, dir + ".builders", workspace ? kinds.length : 1, workspace ? kinds.length : 12);
+  const seen = new Set();
+  for (const [index, builder] of builders.entries()) {
+    const path = dir + ".builders[" + index + "]";
+    object(builder, path, ["kind", "name", "goal", "prompt", "ideas"]);
+    check(kinds.includes(builder.kind) && !seen.has(builder.kind),
+      path + ".kind", "jenis projek AI tidak sah untuk modul ini atau berulang");
+    seen.add(builder.kind);
+    bilingual(builder.name, path + ".name", 2, 55);
+    bilingual(builder.goal, path + ".goal", 3, 160);
+    bilingual(builder.prompt, path + ".prompt", 30, 500);
+    list(builder.ideas, path + ".ideas", 2, 2);
+    builder.ideas.forEach((idea, i) => bilingual(idea, path + ".ideas[" + i + "]", 5, 200));
+  }
+}
+
 function checkManifest(dir, ids) {
   const file = join(modules, dir, "buma.json");
   const data = readJson(file, 64 * 1024);
-  object(data, dir, ["schema", "id", "version", "name", "summary", "workspace", "theme", "templates"]);
+  const workspace = official.get(dir);
+  const fields = ["schema", "id", "version", "name", "summary", "workspace", "theme", "templates"];
+  if (workspace || data?.builders !== undefined) fields.push("builders");
+  object(data, dir, fields);
   check(data.schema === 1, dir, "hanya schema 1 disokong");
   check(typeof data.id === "string" && slug.test(data.id) && dir === data.id,
     dir, "ID modul mesti sah dan sama dengan nama folder");
@@ -83,13 +110,16 @@ function checkManifest(dir, ids) {
   bilingual(data.summary, dir + ".summary", 3, 240);
   check(themes.includes(data.theme), dir, "tema tidak dikenali");
   check(workspaces.includes(data.workspace), dir, "ruang kerja tidak dikenali");
-  const workspace = official.get(dir);
+  if (data.builders !== undefined) checkBuilders(data.builders, dir, workspace);
   if (workspace) check(data.workspace === workspace, dir, "ruang kerja mesti " + workspace);
   list(data.templates, dir + ".templates", workspace ? 10 : 1, 20);
   const templates = new Set();
   for (const [index, template] of data.templates.entries()) {
     const path = dir + ".templates[" + index + "]";
-    object(template, path, ["id", "name", "goal", "activity", "items"]);
+    const fields = ["id", "name", "goal", "activity", "items"];
+    if (workspace || template?.prompt !== undefined) fields.push("prompt");
+    object(template, path, fields);
+    if (Object.hasOwn(template, "prompt")) bilingual(template.prompt, path + ".prompt", 30, 420);
     check(typeof template.id === "string" && slug.test(template.id) && !templates.has(template.id),
       path + ".id", "ID templat tidak sah atau berulang");
     templates.add(template.id);
@@ -99,7 +129,7 @@ function checkManifest(dir, ids) {
     list(template.items, path + ".items", 2, 12);
     template.items.forEach((item, i) => checkItem(item, path + ".items[" + i + "]", template.activity));
   }
-  return templates.size;
+  return { templates: templates.size, builders: data.builders?.length ?? 0 };
 }
 
 // Bandingkan senarai fail dan kandungan asal, termasuk subfolder.
@@ -123,6 +153,20 @@ function checkStudio(client) {
   const ms = readJson(join(client, "locales", "ms.json"));
   for (const [id, workspace] of official) {
     const dir = join(modules, id);
+    const makerSourceRoot = resolve(client, "..", "shared", "makers");
+    const expected = new Map([
+      ["primary.js", readFileSync(join(makerSourceRoot, workspace + ".js"))],
+      ["styles.js", readFileSync(join(makerSourceRoot, "styles.js"))],
+      ["render.js", readFileSync(join(makerSourceRoot, "render.js"))],
+    ]);
+    for (const [path, bytes] of sourceFiles(join(makerSourceRoot, workspace))) expected.set("extra/" + path, bytes);
+    const actual = sourceFiles(join(dir, "makers"));
+    check(actual.size === expected.size + 1 && actual.has("index.js"), id, "senarai sumber tidak sepadan");
+    for (const [path, bytes] of expected) check(actual.get(path)?.equals(bytes), id + "/makers/" + path, "sumber berbeza daripada Studio");
+    for (const kind of builderKinds[workspace]) {
+      const jpg = readFileSync(join(dir, "gallery", kind + ".jpg"));
+      check(jpg.equals(readFileSync(resolve(client, "..", "public", "makers", kind + "-ms.jpg"))), id, "pratonton berbeza daripada Studio");
+    }
     const dashboard = sourceFiles(join(dir, "dashboard"));
     const source = sourceFiles(join(client, "modules", workspace));
     check(source.size > 0, id, "sumber papan pemuka kosong");
@@ -153,18 +197,21 @@ function checkStudio(client) {
 
 function main() {
   const ids = new Set();
-  let count = 0;
+  let templates = 0, builders = 0;
   for (const entry of readdirSync(modules, { withFileTypes: true })) {
     if (entry.name === ".DS_Store") continue;
     check(entry.isDirectory(), entry.name, "setiap entri modules/ mesti berupa folder modul");
-    count += checkManifest(entry.name, ids);
+    const counts = checkManifest(entry.name, ids);
+    templates += counts.templates;
+    builders += counts.builders;
   }
   for (const id of official.keys()) check(ids.has(id), id, "folder modul rasmi tiada");
   if (process.env.STUDIO_PATH) {
     checkStudio(resolve(process.env.STUDIO_PATH, "studio", "client"));
     console.log("Kod papan pemuka dan terjemahan sepadan dengan Studio.");
   }
-  console.log("Lulus — " + ids.size + " modul, " + count + " templat dalam bahasa Melayu dan Inggeris.");
+  console.log("Lulus — " + ids.size + " modul, " + builders + " projek AI dan " +
+    templates + " templat dalam bahasa Melayu dan Inggeris.");
 }
 
 try {

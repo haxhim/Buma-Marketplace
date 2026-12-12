@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "id": "buma-teens",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Buma Teens",
   "summary": {
-    "ms": "Rakam filem 30 saat, semak khabar yang tular di sekolah dan urus gerai kelab dengan rakan sekelas.",
-    "en": "Film a 30-second short, investigate a school rumour and run a club stall with your classmates."
+    "ms": "Ubah idea menjadi poster, aplikasi sembang atau permainan arked dengan AI. Reka jersi kelab, susun babak filem dan bina portfolio.",
+    "en": "Turn ideas into a poster, a chat prototype or an arcade game with AI. Design a team jersey, storyboard a film and build your portfolio."
   },
   "theme": "violet",
   "workspace": "teens",
@@ -82,7 +82,11 @@
             "en": "Join the three scenes. Ask a friend to retell the story and recut any confusing moments."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Jadikan papan tugas ini penyunting papan cerita untuk filem 30 saat. Biar saya lakar setiap syot, catat bunyi, ubah tempoh dan susun semula babak. Mainkan pratonton mengikut masa sebenar dan tandakan jika jumlahnya melebihi 30 saat.",
+        "en": "Turn this board into a storyboard editor for a 30-second short. Let me sketch each shot, note the sounds, adjust durations and rearrange scenes. Play a timed preview and flag any cut longer than 30 seconds."
+      }
     },
     {
       "id": "semak-dulu",
@@ -221,7 +225,11 @@
           ],
           "answer": 2
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Bina meja berita kelas daripada kuiz ini. Beri saya tiga mesej rekaan dengan tarikh dan sumber berbeza. Biar saya tandakan bukti, baiki tajuk berita dan lihat sebab pembetulan saya tepat atau masih mengelirukan.",
+        "en": "Build a classroom newsroom around this quiz. Give me three fictional messages with different dates and sources. Let me mark evidence, rewrite the headline and see why my correction is accurate or still misleading."
+      }
     },
     {
       "id": "gerai-kelab",
@@ -290,7 +298,11 @@
           },
           "amount": 10
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah simulasi jualan pada bajet 40 penanda buku. Biar saya ubah harga seunit dan bilangan terjual, kemudian kira hasil, baki stok dan beza hasil dengan belanja. Hadkan jualan kepada stok yang ada dan bandingkan dua harga.",
+        "en": "Add a sales simulation to the 40-bookmark budget. Let me change the unit price and quantity sold, then show revenue, remaining stock and revenue minus expenses. Cap sales at available stock and compare two prices."
+      }
     },
     {
       "id": "tunjuk-rasa",
@@ -354,7 +366,11 @@
             "en": "For the fifth time that night, Lina played a recording of rain on Grandma's zinc roof."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah ruang menulis pada setiap kad. Simpan ayat pertama saya semasa saya membaca contoh, kemudian letakkan versi baharu di sebelahnya. Bina mod pembaca yang menyembunyikan emosi asal supaya rakan boleh meneka melalui aksi.",
+        "en": "Add a writing space to each card. Keep my first draft visible while I read the example and place my revision beside it. Make a reader mode that hides the original emotion so a friend can guess it from the action."
+      }
     },
     {
       "id": "batik-hujan",
@@ -418,7 +434,11 @@
             "en": "Title your favourite pattern. Place your first sketch beside the final design and explain which change made the biggest difference."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Bina kanvas batik 8 × 8 yang mengulang motif saya pada 16 jubin secara langsung. Tambah alat pantulan, pilihan dua warna dan butang buat asal. Biar saya muat turun poster dengan tajuk dan nama corak pilihan sendiri.",
+        "en": "Build an 8 × 8 batik canvas that repeats my motif across 16 tiles as I draw. Add reflection tools, two colour choices and undo. Let me download the poster with my own title and pattern name."
+      }
     },
     {
       "id": "tangki-pintar",
@@ -557,7 +577,11 @@
           ],
           "answer": 1
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Sediakan makmal ujian tangki maya selepas kuiz. Biar saya pilih syarat lampu, ubah had dan masukkan bacaan perpuluhan. Bandingkan paparan sebenar dengan jangkaan bagi nilai bawah, tepat pada dan melebihi had. Sorot ujian yang gagal.",
+        "en": "Add a virtual tank lab after the quiz. Let me choose the light condition, change the threshold and enter decimal readings. Compare actual and expected output below, at and above the threshold. Highlight failed tests."
+      }
     },
     {
       "id": "detektif-ai",
@@ -621,7 +645,11 @@
             "en": "The model gives 20 litres. The claim of 200 litres is ten times the calculated amount."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Selepas saya menyusun pengiraan, tambah simulator tadahan dengan peluncur luas dan hujan. Lukis paras air mengikut isi padu, tunjuk setiap pertukaran unit dan bandingkan hasil dengan dakwaan rekaan yang saya masukkan.",
+        "en": "Once I order the calculation, add a collector simulator with area and rainfall sliders. Draw the water level to scale, show each unit conversion and compare the result with a fictional claim I enter."
+      }
     },
     {
       "id": "reka-meja",
@@ -685,7 +713,11 @@
             "en": "Ask what was confusing. Change one label or box position and repeat the test. Did it take ten seconds or less?"
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Tambah pelan meja yang boleh disusun semula dengan sentuhan atau papan kekunci. Biar saya alihkan tiga kotak, jalankan jam randik dan catat masa mencari alat tulis. Bandingkan masa sebelum dan selepas saya mengubah susun atur.",
+        "en": "Add a desk plan I can rearrange by touch or keyboard. Let me move three boxes, run a stopwatch and record how long it takes to find the stationery. Compare times before and after my layout change."
+      }
     },
     {
       "id": "permainan-pulau",
@@ -749,7 +781,11 @@
             "en": "Play twice, swapping starting points. Record the round each player reaches the jetty. If it's too easy, move one rock and try again."
           }
         }
-      ]
+      ],
+      "prompt": {
+        "ms": "Jadikan Pulau Pasang Surut permainan dua pemain pada satu skrin. Gunakan grid 5 × 5, tiga batu dan jeti. Naikkan air selepas dua pusingan lengkap. Tunjuk giliran, warnakan petak yang bakal tenggelam dan sediakan butang mula semula.",
+        "en": "Make Tidal Island a two-player game on one screen. Use a 5 × 5 grid, three rocks and a jetty. Raise the tide every two full rounds. Show whose turn it is, mark the next row to flood and include a restart button."
+      }
     },
     {
       "id": "pitch-kelab",
@@ -822,6 +858,262 @@
             "ms": "Bolehkah kami menggunakan satu rak di bilik kelab pada hari Rabu dan berkongsi hasil ujian pada minggu depan?",
             "en": "Could we use a shelf in the club room on Wednesday and share the results next week?"
           }
+        }
+      ],
+      "prompt": {
+        "ms": "Tambah mod latihan pembentangan satu minit pada kad kelab. Biar saya tulis enam jawapan ringkas, susun semula kad dan berlatih dengan pemasa sepuluh saat setiap kad. Tamatkan sesi dengan satu helaian nota yang boleh dicetak.",
+        "en": "Add a one-minute pitch rehearsal mode to the club cards. Let me draft six short answers, reorder the cards and practise with a ten-second timer per card. End with a printable sheet of cue notes."
+      }
+    }
+  ],
+  "builders": [
+    {
+      "kind": "poster",
+      "name": {
+        "ms": "Poster Festival Irama",
+        "en": "Festival Irama poster"
+      },
+      "goal": {
+        "ms": "Reka poster festival muzik sekolah. Padankan tajuk, warna dan maklumat acara dalam satu pratonton.",
+        "en": "Design a school music festival poster. Combine a headline, colours and event details in a live preview."
+      },
+      "prompt": {
+        "ms": "Kembangkan penyunting poster Festival Irama ini supaya saya boleh mengalihkan tajuk, menukar saiz huruf dan melukis corak gelombang mengikut rentak. Sediakan format poster A4 dan hantaran segi empat sama. Tandakan teks yang terpotong dan benarkan saya memuat turun hasil akhir sebagai PNG.",
+        "en": "Extend my Festival Irama poster editor so I can move the headline, resize type and draw sound-wave patterns. Give me A4 and square post layouts. Flag clipped text and let me download the finished design as a PNG."
+      },
+      "ideas": [
+        {
+          "ms": "Sediakan tiga palet warna berinspirasikan pentas malam, matahari terbenam dan batik.",
+          "en": "Add three palettes inspired by a night stage, sunset and batik."
+        },
+        {
+          "ms": "Tambah butang buat asal dan buat semula serta pratonton dua reka bentuk sebelah menyebelah.",
+          "en": "Add undo and redo plus a side-by-side preview of two designs."
+        }
+      ]
+    },
+    {
+      "kind": "chat",
+      "name": {
+        "ms": "Ruang sembang kelab seni",
+        "en": "Art club chat lab"
+      },
+      "goal": {
+        "ms": "Uji prototaip sembang luar talian yang membalas mengikut kata kunci. Cipta dan uji respons kelab sendiri.",
+        "en": "Try an offline chat prototype that replies to keywords. Create and test your own club responses."
+      },
+      "prompt": {
+        "ms": "Saya mahu membina pembantu kelab seni yang berfungsi di luar talian. Tambah penyunting supaya saya boleh mencipta, mengubah dan memadam kata kunci serta jawapan sendiri. Dalam ruang ujian, sorot peraturan yang sepadan dan tawarkan topik jika soalan tidak dikenali. Pastikan semua mesej kekal pada peranti ini.",
+        "en": "I want to build an offline art club assistant. Add an editor where I can create, change and delete my own keyword and reply pairs. In the test chat, highlight the matching rule and suggest topics when a question isn't recognised. Keep all messages on this device."
+      },
+      "ideas": [
+        {
+          "ms": "Beri amaran jika dua peraturan berkongsi kata kunci. Biar saya tentukan aturan yang perlu diutamakan.",
+          "en": "Flag rules that share a keyword and let me choose which rule takes priority."
+        },
+        {
+          "ms": "Tambah butang soalan pantas untuk jadual, bahan seni dan cara menyertai kelab.",
+          "en": "Add quick question buttons for the timetable, art supplies and joining the club."
+        }
+      ]
+    },
+    {
+      "kind": "portfolio",
+      "name": {
+        "ms": "Galeri karya saya",
+        "en": "My art portfolio"
+      },
+      "goal": {
+        "ms": "Susun hasil seni dalam galeri, pamerkan proses di sebalik satu karya dan sediakan pratonton untuk penonton.",
+        "en": "Arrange artwork in a gallery, show how one piece was made and preview the collection for an audience."
+      },
+      "prompt": {
+        "ms": "Saya mahu mengembangkan galeri ini menjadi portfolio seni sekolah. Biar saya memilih gambar daripada peranti, menambah tajuk dan teks alternatif, kemudian menyusun kad mengikut projek. Buka setiap karya dalam paparan besar dengan nota proses. Tambah mod pameran yang menyembunyikan alat suntingan.",
+        "en": "I'd like to grow this gallery into a school art portfolio. Let me choose images from my device, add titles and alt text, then arrange cards by project. Open each piece in a large view with process notes. Add an exhibition mode that hides editing controls."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah peluncur perbandingan untuk menunjukkan lakaran awal dan karya siap.",
+          "en": "Add a comparison slider for the first sketch and final artwork."
+        },
+        {
+          "ms": "Biar saya pilih tiga karya terbaik untuk satu halaman sorotan yang boleh dicetak.",
+          "en": "Let me choose three favourite pieces for a printable highlights page."
+        }
+      ]
+    },
+    {
+      "kind": "beat",
+      "name": {
+        "ms": "Makmal rentak berlapis",
+        "en": "Layered beat lab"
+      },
+      "goal": {
+        "ms": "Gabungkan beberapa trek ketukan, uji tempo dan hasilkan gelung muzik asli kamu.",
+        "en": "Layer percussion tracks, test the tempo and make your own original music loop."
+      },
+      "prompt": {
+        "ms": "Kembangkan pembina rentak ini supaya saya boleh menyimpan empat corak berlainan dan menyusunnya sebagai pembuka, rangkap dan korus. Tambah kawalan kelantangan bagi setiap trek dan penunjuk rentak yang seiring dengan bunyi.",
+        "en": "Extend this beat maker so I can keep four patterns and arrange them as an intro, verse and chorus. Add volume controls per track and a beat indicator that stays in time with the sound."
+      },
+      "ideas": [
+        {
+          "ms": "Biar saya senyapkan semua trek kecuali satu untuk mendengar lapisan bunyinya.",
+          "en": "Let me solo a track to hear its part in the mix."
+        },
+        {
+          "ms": "Tambah cabaran mencipta dua gelung dengan tempo sama tetapi suasana berbeza.",
+          "en": "Challenge me to create two loops at the same tempo with different moods."
+        }
+      ]
+    },
+    {
+      "kind": "film",
+      "name": {
+        "ms": "Garis masa filem pendek",
+        "en": "Short film timeline"
+      },
+      "goal": {
+        "ms": "Susun lakaran syot mengikut masa dan uji rentak cerita sebelum merakam filem pendek.",
+        "en": "Arrange storyboard shots on a timeline and test the pacing before filming."
+      },
+      "prompt": {
+        "ms": "Ubah papan cerita ini menjadi alat raptai filem pendek kelab. Biar saya melakar babak, menulis dialog dan menyeret hujung setiap syot untuk mengubah tempohnya. Mainkan lakaran bersama sari kata dan tunjukkan jumlah masa selepas setiap suntingan.",
+        "en": "Turn this storyboard into a film rehearsal tool for my club. Let me sketch scenes, write dialogue and drag the edge of a shot to change its duration. Play the sketches with subtitles and update the running time after every edit."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah ruang nota sudut kamera dan bunyi untuk setiap syot.",
+          "en": "Add notes for camera angle and sound on every shot."
+        },
+        {
+          "ms": "Hasilkan senarai rakaman yang boleh dicetak mengikut lokasi.",
+          "en": "Make a printable shot list grouped by location."
+        }
+      ]
+    },
+    {
+      "kind": "fashion",
+      "name": {
+        "ms": "Studio jersi kelab",
+        "en": "Club jersey studio"
+      },
+      "goal": {
+        "ms": "Cipta jersi pasukan dengan gabungan warna, nombor dan identiti kelab sendiri.",
+        "en": "Design a team jersey with your own colour combinations, number and club identity."
+      },
+      "prompt": {
+        "ms": "Saya mahu mereka jersi kelab robotik. Tambah paparan depan dan belakang yang berkongsi warna asas. Biar saya letak lambang rekaan sendiri, pilih nombor dan cuba tiga gaya jalur. Beri amaran apabila nombor sukar dibaca pada warna latar.",
+        "en": "I'd like to design a robotics club jersey. Add front and back views that share a base colour. Let me place an original crest, choose a number and try three stripe styles. Flag numbers that are hard to read against the background."
+      },
+      "ideas": [
+        {
+          "ms": "Sediakan paparan dua rekaan bersebelahan untuk undian ahli kelab.",
+          "en": "Show two designs side by side for a club vote."
+        },
+        {
+          "ms": "Tambah pilihan corak geometri pada lengan dan simpan reka bentuk sebagai gambar.",
+          "en": "Add geometric sleeve patterns and let me save the design as an image."
+        }
+      ]
+    },
+    {
+      "kind": "arcade",
+      "name": {
+        "ms": "Larian neon",
+        "en": "Neon dash"
+      },
+      "goal": {
+        "ms": "Uji ketangkasan dalam permainan larian neon dan bina cabaran baharu dengan AI.",
+        "en": "Test your timing in a neon runner and design a new challenge with AI."
+      },
+      "prompt": {
+        "ms": "Jadikan permainan larian ini perjalanan merentas bandar neon selepas hujan. Tambah tiga rentak kelajuan, laluan bonus dan mod latihan yang membolehkan saya mencuba semula halangan terakhir. Pastikan setiap lompatan boleh dibuat dengan sentuhan atau papan kekunci.",
+        "en": "Turn this runner into a dash through a neon city after rain. Add three speed stages, a bonus route and a practice mode that retries the last obstacle. Make every jump work by touch or keyboard."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah mod gerakan minimum dengan latar pegun dan tanpa cahaya berkelip.",
+          "en": "Offer a reduced-motion mode with a still background and no flashing lights."
+        },
+        {
+          "ms": "Tunjuk graf jarak bagi lima percubaan terakhir dalam sesi ini.",
+          "en": "Graph the distances of my last five attempts this session."
+        }
+      ]
+    },
+    {
+      "kind": "zine",
+      "name": {
+        "ms": "Zin sekolah edisi khas",
+        "en": "School zine special edition"
+      },
+      "goal": {
+        "ms": "Sunting kulit majalah dan halaman dalaman untuk menerbitkan cerita kelab dalam bentuk zin.",
+        "en": "Edit a cover and inside pages to tell your club's story in a mini magazine."
+      },
+      "prompt": {
+        "ms": "Saya mahu menyunting zin empat halaman tentang seni jalanan rekaan pelajar. Tambah templat temu bual, galeri dan ulasan. Biar saya alihkan halaman, tulis kapsyen dan semak teks melimpah sebelum mencetak zin mengikut susunan bacaan.",
+        "en": "Help me edit a four-page zine about student street art designs. Add interview, gallery and review layouts. Let me rearrange pages, write captions and check for overflowing text before printing in reading order."
+      },
+      "ideas": [
+        {
+          "ms": "Bina kandungan automatik menggunakan tajuk dan nombor halaman semasa.",
+          "en": "Build an automatic contents page using current headings and page numbers."
+        },
+        {
+          "ms": "Tambah dua gaya tipografi yang boleh digunakan pada semua halaman sekali gus.",
+          "en": "Add two typography styles I can apply across all pages at once."
+        }
+      ]
+    },
+    {
+      "kind": "podcast",
+      "name": {
+        "ms": "Skrip podcast seminit",
+        "en": "One-minute podcast script"
+      },
+      "goal": {
+        "ms": "Tulis skrip, agihkan dialog antara penyampai dan uji tempoh bacaan menggunakan pemasa.",
+        "en": "Write a script, share lines between hosts and time a practice reading."
+      },
+      "prompt": {
+        "ms": "Bantu saya mengubah penyunting skrip ini menjadi studio latihan podcast dua suara. Warnakan giliran mengikut penyampai dan benarkan saya menetapkan masa untuk intro, perbualan dan penutup. Bandingkan masa latihan sebenar dengan sasaran seminit.",
+        "en": "Turn this script editor into a two-host podcast rehearsal studio. Colour-code each speaker's turns and let me budget time for the intro, conversation and outro. Compare my actual rehearsal time with a one-minute target."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah ruang untuk menandakan jeda dan kesan bunyi tanpa mengira arahan itu sebagai dialog.",
+          "en": "Let me mark pauses and sound cues without counting those notes as dialogue."
+        },
+        {
+          "ms": "Bina paparan pembaca dengan saiz teks dan kelajuan tatal yang boleh dilaras.",
+          "en": "Build a reading view with adjustable text size and scrolling speed."
+        }
+      ]
+    },
+    {
+      "kind": "club",
+      "name": {
+        "ms": "Pusat acara kelab",
+        "en": "Club events hub"
+      },
+      "goal": {
+        "ms": "Rancang acara sekolah, semak jadual dan bahagikan tugasan mengikut peranan.",
+        "en": "Plan school events, check schedules and share tasks by role."
+      },
+      "prompt": {
+        "ms": "Kembangkan perancang acara ini untuk minggu kelab sekolah. Biar saya masukkan tempat, waktu dan peranan petugas. Kesan pertindihan bilik atau jadual petugas dan cadangkan ruang masa yang masih kosong. Sediakan paparan ringkas untuk hari acara.",
+        "en": "Extend this event planner for school clubs week. Let me enter venues, times and team roles. Flag room and duty clashes and suggest open slots. Make a compact view for the day of the event."
+      },
+      "ideas": [
+        {
+          "ms": "Tambah kiraan tempat berbaki berdasarkan kapasiti dan jumlah pendaftaran contoh.",
+          "en": "Show remaining places from capacity and sample registration counts."
+        },
+        {
+          "ms": "Beri setiap acara senarai semak peralatan yang boleh diguna semula.",
+          "en": "Give each event a reusable equipment checklist."
         }
       ]
     }
