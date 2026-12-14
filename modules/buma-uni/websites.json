@@ -1,0 +1,112 @@
+[
+  {
+    "id": "uni-astronomy-society",
+    "name": {
+      "en": "Campus astronomy society",
+      "ms": "Persatuan astronomi kampus"
+    },
+    "goal": {
+      "en": "Meet the astronomy club and plan a night of stargazing on campus.",
+      "ms": "Kenali kelab astronomi dan rancang sesi cerapan bintang di kampus."
+    }
+  },
+  {
+    "id": "uni-event-guide",
+    "name": {
+      "en": "Campus weekend guide",
+      "ms": "Panduan hujung minggu kampus"
+    },
+    "goal": {
+      "en": "Explore student events, filter by interest and save a personal weekend itinerary.",
+      "ms": "Terokai acara pelajar, tapis mengikut minat dan susun jadual hujung minggu sendiri."
+    }
+  },
+  {
+    "id": "uni-hostel-exchange",
+    "name": {
+      "en": "Residence hall exchange",
+      "ms": "Pertukaran barang kolej kediaman"
+    },
+    "goal": {
+      "en": "Browse pre-loved room essentials and arrange a swap with another resident.",
+      "ms": "Cari kelengkapan bilik terpakai dan rancang pertukaran dengan penghuni lain."
+    }
+  },
+  {
+    "id": "uni-night-market",
+    "name": {
+      "en": "Campus night market",
+      "ms": "Pasar malam kampus"
+    },
+    "goal": {
+      "en": "Explore food stalls, adjust portions and plan a pickup with an itemised total in ringgit.",
+      "ms": "Terokai gerai makanan, ubah bilangan hidangan dan rancang pengambilan dengan jumlah terperinci dalam ringgit."
+    }
+  },
+  {
+    "id": "uni-shuttle-map",
+    "name": {
+      "en": "Campus shuttle routes",
+      "ms": "Laluan bas kampus"
+    },
+    "goal": {
+      "en": "Pick two stops on an illustrated route map, compare directions and find the next departure.",
+      "ms": "Pilih dua hentian pada peta bergambar, bandingkan arah dan semak waktu bas seterusnya."
+    }
+  },
+  {
+    "id": "uni-library-rooms",
+    "name": {
+      "en": "Library study rooms",
+      "ms": "Bilik belajar perpustakaan"
+    },
+    "goal": {
+      "en": "Explore study spaces, check available times and try booking a library room.",
+      "ms": "Terokai ruang belajar, semak slot yang tersedia dan cuba tempah bilik perpustakaan."
+    }
+  },
+  {
+    "id": "uni-student-press",
+    "name": {
+      "en": "Student newspaper",
+      "ms": "Akhbar mahasiswa"
+    },
+    "goal": {
+      "en": "Read campus reporting by section and curate a personal reading list.",
+      "ms": "Baca laporan kampus mengikut ruangan dan pilih artikel untuk senarai bacaan sendiri."
+    }
+  },
+  {
+    "id": "uni-art-walk",
+    "name": {
+      "en": "Student art exhibition",
+      "ms": "Pameran seni mahasiswa"
+    },
+    "goal": {
+      "en": "Tour a student exhibition, view original prints up close and explore the stories behind them.",
+      "ms": "Lawati pameran seni mahasiswa, perbesar karya cetakan dan selami kisah di sebaliknya."
+    }
+  },
+  {
+    "id": "uni-volunteer-hub",
+    "name": {
+      "en": "Campus volunteer hub",
+      "ms": "Pusat sukarelawan kampus"
+    },
+    "goal": {
+      "en": "Find community projects, plan volunteer shifts and check for time clashes.",
+      "ms": "Cari projek komuniti, susun syif sukarelawan dan semak pertindihan waktu."
+    }
+  },
+  {
+    "id": "uni-student-theatre",
+    "name": {
+      "en": "Student theatre season",
+      "ms": "Musim teater mahasiswa"
+    },
+    "goal": {
+      "en": "Discover three student productions, choose a performance and build a sample ticket from the seating plan.",
+      "ms": "Terokai tiga pementasan mahasiswa, pilih waktu persembahan dan bina tiket contoh melalui pelan tempat duduk."
+    }
+  }
+]

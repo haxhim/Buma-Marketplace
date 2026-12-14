@@ -27,6 +27,25 @@ Try the preview, choose a suggestion or edit the prompt, and name your project. 
 | <img width="220" alt="revision" src="./gallery/revision.jpg"> | Perancang musim peperiksaan | Exam revision planner | `revision` |
 | <img width="220" alt="internship" src="./gallery/internship.jpg"> | Portfolio STAR latihan industri | Internship STAR portfolio | `internship` |
 
+## Templat laman web / Website templates
+
+Dalam Studio 0.4.0, buka **Templat laman web** untuk mencuba laman. Pilih **Gunakan templat** untuk mencipta projek atau **Simpan ke Templat saya** untuk menyimpan salinan sendiri. Data contoh dan pilihan dalam pratonton bersifat sementara.
+
+In Studio 0.4.0, open **Website templates** to try a site. Select **Use template** to start a project or **Save to My templates** to keep an independent copy. The previews use sample data and reset on reload.
+
+| Pratonton | Bahasa Melayu | English | ID |
+| --- | --- | --- | --- |
+| <img width="220" alt="uni-astronomy-society" src="./gallery/uni-astronomy-society.jpg"> | Persatuan astronomi kampus | Campus astronomy society | `uni-astronomy-society` |
+| <img width="220" alt="uni-event-guide" src="./gallery/uni-event-guide.jpg"> | Panduan hujung minggu kampus | Campus weekend guide | `uni-event-guide` |
+| <img width="220" alt="uni-hostel-exchange" src="./gallery/uni-hostel-exchange.jpg"> | Pertukaran barang kolej kediaman | Residence hall exchange | `uni-hostel-exchange` |
+| <img width="220" alt="uni-night-market" src="./gallery/uni-night-market.jpg"> | Pasar malam kampus | Campus night market | `uni-night-market` |
+| <img width="220" alt="uni-shuttle-map" src="./gallery/uni-shuttle-map.jpg"> | Laluan bas kampus | Campus shuttle routes | `uni-shuttle-map` |
+| <img width="220" alt="uni-library-rooms" src="./gallery/uni-library-rooms.jpg"> | Bilik belajar perpustakaan | Library study rooms | `uni-library-rooms` |
+| <img width="220" alt="uni-student-press" src="./gallery/uni-student-press.jpg"> | Akhbar mahasiswa | Student newspaper | `uni-student-press` |
+| <img width="220" alt="uni-art-walk" src="./gallery/uni-art-walk.jpg"> | Pameran seni mahasiswa | Student art exhibition | `uni-art-walk` |
+| <img width="220" alt="uni-volunteer-hub" src="./gallery/uni-volunteer-hub.jpg"> | Pusat sukarelawan kampus | Campus volunteer hub | `uni-volunteer-hub` |
+| <img width="220" alt="uni-student-theatre" src="./gallery/uni-student-theatre.jpg"> | Musim teater mahasiswa | Student theatre season | `uni-student-theatre` |
+
 ## Aktiviti / Activities
 
 Setiap aktiviti menyediakan draf arahan yang boleh disunting dalam bahasa pilihan anda.
@@ -46,4 +65,4 @@ Each activity includes an editable prompt in your chosen language.
 | Daripada nota kepada abstrak | From notes to an abstract | Susun langkah / Sequence |
 | Satu projek, satu halaman portfolio | One project, one portfolio page | Senarai semak / Checklist |
 
-[buma.json](./buma.json) · v1.1.0
+[buma.json](./buma.json) · v1.2.0

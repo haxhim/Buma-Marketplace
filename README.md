@@ -1,6 +1,6 @@
 # Buma-Marketplace
 
-Katalog rasmi modul untuk [Buma AI Studio](https://github.com/haxhim/BuatanMalaysia-AI). Versi 1.1.0 menghimpunkan **40 projek AI dan 40 aktiviti** dalam bahasa Melayu dan bahasa Inggeris. Setiap modul mempunyai 10 projek interaktif untuk dikembangkan dengan AI dan 10 aktiviti dengan draf arahan tersendiri.
+Katalog rasmi modul untuk [Buma AI Studio](https://github.com/haxhim/BuatanMalaysia-AI). Versi 1.2.0 menghimpunkan **40 projek AI, 40 aktiviti dan 40 templat laman web** dalam bahasa Melayu dan Inggeris. Setiap modul menyediakan sepuluh pilihan bagi setiap kategori.
 
 | Modul | Contoh dalam Bina dengan AI | Contoh dalam Aktiviti |
 | --- | --- | --- |
@@ -19,6 +19,15 @@ Katalog rasmi modul untuk [Buma AI Studio](https://github.com/haxhim/BuatanMalay
 Untuk menggunakan fail tempatan, muat turun `buma.json` daripada folder modul yang dikehendaki. Dalam **Integrasi**, pilih **Tambah daripada GitHub atau fail**. Buka fail tersebut dan semak kandungannya sebelum memasang. Anda juga boleh memasukkan URL repositori GitHub awam. Bagi repositori satu modul, letakkan `buma.json` di direktori utama.
 
 Jika anda mahu mengekalkan data papan pemuka, nyahaktifkan modul buat sementara waktu. Membuang modul turut memadamkan data papan pemuka tersebut. Projek yang sudah dicipta kekal dalam pustaka anda.
+
+## Templat laman web
+
+Dalam Studio 0.4.0 atau lebih baharu, buka **Templat laman web** dalam modul aktif atau pilih **Templat → Templat modul**. Cuba Si Gebu Kesayangan Amir, kejohanan badminton sekolah, peta bas kampus atau laman tempahan baju kurung. Klik gambar untuk mencuba interaksi pada saiz komputer dan telefon.
+
+- **Gunakan templat** membuka borang projek dengan nama dan matlamat yang boleh diubah. Anda juga boleh memilih templat modul terus dalam **Cipta projek**.
+- **Simpan ke Templat saya** menyimpan salinan untuk digunakan kemudian atau dieksport sebagai ZIP. Projek dan salinan kekal selepas modul dibuang. Pratonton menggunakan data contoh dan tidak menghantar permintaan AI.
+
+Katalog `websites.json` dan fail dalam `makers/extra/websites/` disediakan untuk semakan dan eksport tempatan. Studio hanya membaca `buma.json` semasa pemasangan. Padanan ID dan ruang kerja modul memilih templat dalam binaan Studio. Pemasangan terdahulu menerima tab baharu selepas Studio dikemas kini.
 
 ## Bina dengan AI
 
@@ -45,6 +54,7 @@ Studio hanya mengimport data dalam `buma.json`. Ia tidak menjalankan JavaScript 
 | `buma.json` | Manifes deklaratif dengan senarai projek AI, cadangan arahan dan data aktiviti. |
 | `README.md` | Panduan ringkas dan senarai aktiviti dalam kedua-dua bahasa. |
 | `KAJIAN.md` | Dapatan kajian, sumber dan cadangan reka bentuk. |
+| `websites.json` | Sepuluh ID laman web, nama dan matlamat dalam dua bahasa. |
 | `makers/` | Salinan sumber projek interaktif untuk semakan pembangun. |
 | `dashboard/` | Salinan kod papan pemuka untuk semakan bersama sumber Studio. |
 | `labels.json` | Pemetaan kunci bahasa Inggeris kepada teks bahasa Melayu bagi papan pemuka. |
@@ -86,12 +96,14 @@ Untuk pembangun dengan Node.js 24, arahan ini menghasilkan tiga fail boleh sunti
 git clone https://github.com/haxhim/Buma-Marketplace.git
 cd Buma-Marketplace
 node tools/export.mjs kids game ms ./wau
+node tools/export.mjs kids kids-amir-cloud-pet ms ./si-gebu
+node tools/export.mjs uni uni-shuttle-map en ./shuttle
 node tools/export.mjs teens poster en ./poster
 node tools/export.mjs uni research ms ./kajian
 node tools/export.mjs business stock ms ./stok
 ```
 
-Buka `index.html` dalam folder yang baru dicipta. Pilih nama modul dan nilai `kind` daripada jadual modul masing-masing. Setiap folder `makers/` mengandungi semua sumber yang diperlukan oleh modul tersebut. Gunakan Studio untuk menyambungkan pembantu AI, menyimpan perubahan fail dan membuat deployment.
+Buka `index.html` dalam folder yang baru dicipta. Pilih nama modul dan nilai `kind` atau ID laman web daripada jadual modul masing-masing. Setiap folder `makers/` mengandungi semua sumber yang diperlukan oleh modul tersebut. Gunakan Studio untuk menyambungkan pembantu AI, menyimpan perubahan fail dan membuat deployment.
 
 ## Semak sebelum mengedar
 

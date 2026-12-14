@@ -92,6 +92,27 @@ function checkBuilders(builders, dir, workspace) {
   }
 }
 
+function checkWebsites(dir, workspace) {
+  const root = join(modules, dir);
+  const entries = readJson(join(root, "websites.json"), 64 * 1024);
+  list(entries, dir + ".websites", 10, 10);
+  const seen = new Set();
+  const source = join(root, "makers", "extra", "websites", "index.js");
+  check(lstatSync(source).isFile(), source, "sumber laman web tiada");
+  for (const [index, entry] of entries.entries()) {
+    const path = dir + ".websites[" + index + "]";
+    object(entry, path, ["id", "name", "goal"]);
+    check(typeof entry.id === "string" && slug.test(entry.id) && entry.id.length <= 48 &&
+      entry.id.startsWith(workspace + "-") && !seen.has(entry.id), path, "ID laman web tidak sah atau berulang");
+    seen.add(entry.id);
+    bilingual(entry.name, path + ".name", 2, 55);
+    bilingual(entry.goal, path + ".goal", 3, 155);
+    const image = join(root, "gallery", entry.id + ".jpg");
+    check(lstatSync(image).isFile() && readFileSync(image).readUInt16BE(0) === 0xffd8, image, "pratonton JPEG diperlukan");
+  }
+  return seen.size;
+}
+
 function checkManifest(dir, ids) {
   const file = join(modules, dir, "buma.json");
   const data = readJson(file, 64 * 1024);
@@ -129,7 +150,7 @@ function checkManifest(dir, ids) {
     list(template.items, path + ".items", 2, 12);
     template.items.forEach((item, i) => checkItem(item, path + ".items[" + i + "]", template.activity));
   }
-  return { templates: templates.size, builders: data.builders?.length ?? 0 };
+  return { templates: templates.size, builders: data.builders?.length ?? 0, websites: workspace ? checkWebsites(dir, workspace) : 0 };
 }
 
 // Bandingkan senarai fail dan kandungan asal, termasuk subfolder.
@@ -163,7 +184,8 @@ function checkStudio(client) {
     const actual = sourceFiles(join(dir, "makers"));
     check(actual.size === expected.size + 1 && actual.has("index.js"), id, "senarai sumber tidak sepadan");
     for (const [path, bytes] of expected) check(actual.get(path)?.equals(bytes), id + "/makers/" + path, "sumber berbeza daripada Studio");
-    for (const kind of builderKinds[workspace]) {
+    const sites = readJson(join(dir, "websites.json"));
+    for (const kind of [...builderKinds[workspace], ...sites.map((site) => site.id)]) {
       const jpg = readFileSync(join(dir, "gallery", kind + ".jpg"));
       check(jpg.equals(readFileSync(resolve(client, "..", "public", "makers", kind + "-ms.jpg"))), id, "pratonton berbeza daripada Studio");
     }
@@ -197,21 +219,22 @@ function checkStudio(client) {
 
 function main() {
   const ids = new Set();
-  let templates = 0, builders = 0;
+  let templates = 0, builders = 0, websites = 0;
   for (const entry of readdirSync(modules, { withFileTypes: true })) {
     if (entry.name === ".DS_Store") continue;
     check(entry.isDirectory(), entry.name, "setiap entri modules/ mesti berupa folder modul");
     const counts = checkManifest(entry.name, ids);
     templates += counts.templates;
     builders += counts.builders;
+    websites += counts.websites;
   }
   for (const id of official.keys()) check(ids.has(id), id, "folder modul rasmi tiada");
   if (process.env.STUDIO_PATH) {
     checkStudio(resolve(process.env.STUDIO_PATH, "studio", "client"));
     console.log("Kod papan pemuka dan terjemahan sepadan dengan Studio.");
   }
-  console.log("Lulus — " + ids.size + " modul, " + builders + " projek AI dan " +
-    templates + " templat dalam bahasa Melayu dan Inggeris.");
+  console.log("Lulus — " + ids.size + " modul, " + builders + " projek AI, " +
+    templates + " aktiviti dan " + websites + " templat laman web dalam bahasa Melayu dan Inggeris.");
 }
 
 try {

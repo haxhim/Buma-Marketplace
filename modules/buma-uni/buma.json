@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "id": "buma-uni",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Buma Uni",
   "summary": {
-    "ms": "Bina alat kajian dengan AI untuk menyusun bukti, membandingkan data dan menjejak projek tahun akhir. Berlatih untuk viva atau rancang ulang kaji.",
-    "en": "Build research tools with AI to organise evidence, analyse data and track your final-year project. Rehearse a viva or plan your revision."
+    "ms": "Terokai laluan bas, bilik belajar dan teater kampus. Cuba 10 templat laman web dalam Studio 0.4.0, 10 projek AI dan 10 aktiviti.",
+    "en": "Explore shuttle routes, study rooms and student theatre. Try 10 website templates in Studio 0.4.0, 10 AI projects and 10 activities."
   },
   "theme": "ocean",
   "workspace": "uni",

@@ -27,6 +27,25 @@ Try the preview, choose a suggestion or edit the prompt, and name your project. 
 | <img width="220" alt="podcast" src="./gallery/podcast.jpg"> | Skrip podcast seminit | One-minute podcast script | `podcast` |
 | <img width="220" alt="club" src="./gallery/club.jpg"> | Pusat acara kelab | Club events hub | `club` |
 
+## Templat laman web / Website templates
+
+Dalam Studio 0.4.0, buka **Templat laman web** untuk mencuba laman. Pilih **Gunakan templat** untuk mencipta projek atau **Simpan ke Templat saya** untuk menyimpan salinan sendiri. Data contoh dan pilihan dalam pratonton bersifat sementara.
+
+In Studio 0.4.0, open **Website templates** to try a site. Select **Use template** to start a project or **Save to My templates** to keep an independent copy. The previews use sample data and reset on reload.
+
+| Pratonton | Bahasa Melayu | English | ID |
+| --- | --- | --- | --- |
+| <img width="220" alt="teens-shuttle-cup" src="./gallery/teens-shuttle-cup.jpg"> | Gelanggang 15 · Piala Badminton | Court 15 · Badminton Cup | `teens-shuttle-cup` |
+| <img width="220" alt="teens-arts-festival" src="./gallery/teens-arts-festival.jpg"> | GEMA! · Festival Seni Sekolah | GEMA! · School Arts Festival | `teens-arts-festival` |
+| <img width="220" alt="teens-kantin" src="./gallery/teens-kantin.jpg"> | Rehat · Kantin Sekolah | Rehat · School Canteen | `teens-kantin` |
+| <img width="220" alt="teens-debate-floor" src="./gallery/teens-debate-floor.jpg"> | Dewan · Debat Remaja | Dewan · Youth Debate | `teens-debate-floor` |
+| <img width="220" alt="teens-kisah-malam" src="./gallery/teens-kisah-malam.jpg"> | Kisah Malam · Pustaka Cerpen | Kisah Malam · Story Library | `teens-kisah-malam` |
+| <img width="220" alt="teens-art-trail" src="./gallery/teens-art-trail.jpg"> | Jejak Rona · Jejak Seni Bandar | Jejak Rona · Town Art Trail | `teens-art-trail` |
+| <img width="220" alt="teens-book-swap" src="./gallery/teens-book-swap.jpg"> | Buku Balik · Pertukaran Buku | Buku Balik · Book Exchange | `teens-book-swap` |
+| <img width="220" alt="teens-nature-guide" src="./gallery/teens-nature-guide.jpg"> | Rimba · Panduan Hidupan Liar | Rimba · Wildlife Field Guide | `teens-nature-guide` |
+| <img width="220" alt="teens-reuse-lab" src="./gallery/teens-reuse-lab.jpg"> | Lipat Lab · Bengkel Guna Semula | Lipat Lab · Creative Reuse | `teens-reuse-lab` |
+| <img width="220" alt="teens-career-paths" src="./gallery/teens-career-paths.jpg"> | Orbit · Teroka Kerjaya | Orbit · Discover Careers | `teens-career-paths` |
+
 ## Aktiviti / Activities
 
 Setiap aktiviti menyediakan draf arahan yang boleh disunting dalam bahasa pilihan anda.
@@ -46,4 +65,4 @@ Each activity includes an editable prompt in your chosen language.
 | Cipta permainan Pulau Pasang Surut | Design a game called Tidal Island | Papan tugas / Task board |
 | Bentang idea dalam seminit | Pitch your idea in one minute | Kad imbas / Flashcards |
 
-[buma.json](./buma.json) · v1.1.0
+[buma.json](./buma.json) · v1.2.0

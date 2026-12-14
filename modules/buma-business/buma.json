@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "id": "buma-business",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Buma Business",
   "summary": {
-    "ms": "Bina kedai, sistem stok dan invois dengan AI. Semak jualan, uji harga baharu dan susun kempen pemasaran untuk perniagaan anda.",
-    "en": "Build a shop, inventory system and invoice tool with AI. Review sales, test new prices and plan a campaign for your business."
+    "ms": "Bina laman kopitiam, kedai jahit atau studio fotografi. Cuba 10 templat laman web dalam Studio 0.4.0, 10 projek AI dan 10 aktiviti.",
+    "en": "Create a website for a coffee house, tailor or photo studio. Explore 10 website templates in Studio 0.4.0, 10 AI projects and 10 activities."
   },
   "theme": "jade",
   "workspace": "business",

@@ -9,10 +9,14 @@ if (!["kids","teens","uni","business"].includes(pack) || !["ms","en"].includes(l
  throw Error("Usage: node tools/export.mjs kids game ms ./my-kite");
 const folder = new URL("../modules/buma-"+pack+"/",import.meta.url);
 const manifest = JSON.parse(await readFile(new URL("buma.json",folder),"utf8"));
-if(!manifest.builders.some(entry=>entry.kind===kind))
- throw Error("Choose a project kind listed in this module.");
-const { source } = await import(new URL("makers/index.js",folder));
-const {html,css,script} = source(kind,lang);
+const sites = JSON.parse(await readFile(new URL("websites.json",folder),"utf8"));
+const website = sites.some(entry => entry.id === kind);
+if (!website && !manifest.builders.some(entry => entry.kind === kind))
+  throw Error("Choose a project kind or website ID listed in this module.");
+const render = website
+  ? (await import(new URL("makers/extra/websites/index.js",folder))).websiteSource
+  : (await import(new URL("makers/index.js",folder))).source;
+const {html,css,script} = render(kind,lang);
 const target=resolve(out);
 await mkdir(target);
 for(const [name,content] of Object.entries({"index.html":html,"styles.css":css,"app.js":script}))

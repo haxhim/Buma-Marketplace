@@ -27,6 +27,25 @@ Try the preview, choose a suggestion or edit the prompt, and name your project. 
 | <img width="220" alt="garden" src="./gallery/garden.jpg"> | Kebun kecil saya | My little garden | `garden` |
 | <img width="220" alt="puppet" src="./gallery/puppet.jpg"> | Panggung haiwan kampung | Village animal theatre | `puppet` |
 
+## Templat laman web / Website templates
+
+Dalam Studio 0.4.0, buka **Templat laman web** untuk mencuba laman. Pilih **Gunakan templat** untuk mencipta projek atau **Simpan ke Templat saya** untuk menyimpan salinan sendiri. Data contoh dan pilihan dalam pratonton bersifat sementara.
+
+In Studio 0.4.0, open **Website templates** to try a site. Select **Use template** to start a project or **Save to My templates** to keep an independent copy. The previews use sample data and reset on reload.
+
+| Pratonton | Bahasa Melayu | English | ID |
+| --- | --- | --- | --- |
+| <img width="220" alt="kids-amir-cloud-pet" src="./gallery/kids-amir-cloud-pet.jpg"> | Si Gebu Kesayangan Amir | Amir’s Cloud Cub | `kids-amir-cloud-pet` |
+| <img width="220" alt="kids-sunshine-week" src="./gallery/kids-sunshine-week.jpg"> | Minggu Ceria Saya | My Sunshine Week | `kids-sunshine-week` |
+| <img width="220" alt="kids-kuih-market" src="./gallery/kids-kuih-market.jpg"> | Pasar Kuih Mini | Little Kuih Market | `kids-kuih-market` |
+| <img width="220" alt="kids-island-rail" src="./gallery/kids-island-rail.jpg"> | Kelab Rel Pulau | Island Rail Club | `kids-island-rail` |
+| <img width="220" alt="kids-reading-tree" src="./gallery/kids-reading-tree.jpg"> | Pohon Bacaan | The Reading Tree | `kids-reading-tree` |
+| <img width="220" alt="kids-fossil-museum" src="./gallery/kids-fossil-museum.jpg"> | Muzium Fosil Mini | Tiny Fossil Museum | `kids-fossil-museum` |
+| <img width="220" alt="kids-plane-hangar" src="./gallery/kids-plane-hangar.jpg"> | Hangar Kapal Terbang Kertas | Paper Plane Hangar | `kids-plane-hangar` |
+| <img width="220" alt="kids-holiday-post" src="./gallery/kids-holiday-post.jpg"> | Pejabat Pos Cuti | Holiday Post Office | `kids-holiday-post` |
+| <img width="220" alt="kids-village-planner" src="./gallery/kids-village-planner.jpg"> | Bina Kampung | Build a Kampung | `kids-village-planner` |
+| <img width="220" alt="kids-rain-radio" src="./gallery/kids-rain-radio.jpg"> | Radio Hutan Hujan | Rainforest Radio | `kids-rain-radio` |
+
 ## Aktiviti / Activities
 
 Setiap aktiviti menyediakan draf arahan yang boleh disunting dalam bahasa pilihan anda.
@@ -46,4 +65,4 @@ Each activity includes an editable prompt in your chosen language.
 | Cabaran jambatan kertas | The paper bridge challenge | Senarai semak / Checklist |
 | Corak cermin pada wau | Mirror patterns on a kite | Kuiz / Quiz |
 
-[buma.json](./buma.json) · v1.1.0
+[buma.json](./buma.json) · v1.2.0

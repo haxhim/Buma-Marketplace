@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "id": "buma-teens",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Buma Teens",
   "summary": {
-    "ms": "Ubah idea menjadi poster, aplikasi sembang atau permainan arked dengan AI. Reka jersi kelab, susun babak filem dan bina portfolio.",
-    "en": "Turn ideas into a poster, a chat prototype or an arcade game with AI. Design a team jersey, storyboard a film and build your portfolio."
+    "ms": "Urus kejohanan badminton, jelajah festival seni atau reka menu kantin. Cuba 10 templat laman web dalam Studio 0.4.0, 10 projek AI dan 10 aktiviti.",
+    "en": "Run a badminton cup, explore an arts festival or plan a school meal. Explore 10 website templates in Studio 0.4.0, 10 AI projects and 10 activities."
   },
   "theme": "violet",
   "workspace": "teens",
