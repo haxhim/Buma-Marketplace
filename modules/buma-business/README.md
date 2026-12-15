@@ -8,6 +8,20 @@ Build a shop, inventory system and invoice tool with AI. Review sales, test new 
 
 All transactions, prices and order codes are fictional. Start with the sales quiz, then feature the best-selling product in the content calendar.
 
+## Papan pemuka / Dashboard
+
+Di **Ringkasan**, pilih bulan untuk melihat baki bersih, carta harian atau mingguan dan saluran jualan. Tekan **Menunggu bayaran** untuk menyemak pesanan belum berbayar. **Cuba demo kedai kuih** menggunakan data contoh berasingan. Rekod kaunter POS kekal dalam akaun juruwang.
+
+Dalam Studio 0.5.0, pilih **Papan pemuka → Studio pemasaran** untuk menyimpan projek produk, mencari rujukan daripada PriceCatcher dan Wikipedia, menilai pasaran Malaysia serta menyediakan halaman jualan, Meta Ads dan draf media sosial. **Penjana Poster** mengeksport PNG setempat. Cadangan AI menggunakan sambungan lalai peribadi. Semak setiap hasil sebelum digunakan.
+
+Pilih **WhatsApp AI** untuk menyediakan balasan dan mengesahkan penghantaran. Penerimaan mesej sebenar memerlukan Meta Cloud API dan laluan webhook HTTPS. **POS** menerbitkan kaunter berasingan. Daftar akaun juruwang pada URL kaunter. Dalam tetapan sistem, **Tutup Studio sahaja** mengekalkan kaunter selagi peranti dan hos aplikasi berjalan.
+
+Choose a month on **Overview** to inspect the net balance, daily or weekly trends and sales channels. Select **Awaiting payment** for unpaid orders. **Try kuih shop demo** keeps sample records separate. Published POS sales remain in the cashier account.
+
+In Studio 0.5.0, open **Dashboard → Marketing studio** to research a product, save a campaign brief, plan Meta Ads or draft social posts. Export a poster locally or open a separate POS project. Sign in to the published counter to manage a private catalogue and cash sales. Reviewed WhatsApp replies use your preferred AI connection. Real messages require Meta Cloud API and an HTTPS webhook.
+
+[Setup and data handling](https://github.com/haxhim/BuatanMalaysia-AI#buma-business-tools)
+
 ## Bina dengan AI / Build with AI
 
 Cuba pratonton projek, pilih cadangan atau sunting arahan sendiri dan beri nama projek. Pilih **Buka ruang AI**, semak draf dan tekan **Hantar arahan** untuk menghubungi penyedia AI yang dikonfigurasi dalam Studio.

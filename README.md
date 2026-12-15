@@ -14,7 +14,7 @@ Katalog rasmi modul untuk [Buma AI Studio](https://github.com/haxhim/BuatanMalay
 1. Dalam Studio, buka **Sumber → Integrasi → Marketplace**. Studio memuatkan katalog rasmi daripada GitHub secara automatik.
 2. Pilih **Tambah modul**. Semak sumber, versi dan senarai templat, kemudian pilih **Pasang modul**.
 3. Jika versi lama sudah dipasang melalui sumber yang sama, pilih **Semak kemas kini** dan periksa senarai projek sebelum mengemas kini modul.
-4. Buka modul melalui bar sisi. Gunakan **Bina dengan AI** untuk mencuba projek, **Papan pemuka** untuk membuka alat modul atau **Aktiviti** untuk meneroka templat latihan.
+4. Buka modul melalui bar sisi. Dalam Studio 0.5.0, semua modul dibuka pada **Papan pemuka**. Susunan menu ialah **Papan pemuka → Bina dengan AI → Aktiviti → Templat laman web**.
 
 Untuk menggunakan fail tempatan, muat turun `buma.json` daripada folder modul yang dikehendaki. Dalam **Integrasi**, pilih **Tambah daripada GitHub atau fail**. Buka fail tersebut dan semak kandungannya sebelum memasang. Anda juga boleh memasukkan URL repositori GitHub awam. Bagi repositori satu modul, letakkan `buma.json` di direktori utama.
 
