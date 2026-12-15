@@ -10,15 +10,13 @@ All transactions, prices and order codes are fictional. Start with the sales qui
 
 ## Papan pemuka / Dashboard
 
-Di **Ringkasan**, pilih bulan untuk melihat baki bersih, carta harian atau mingguan dan saluran jualan. Tekan **Menunggu bayaran** untuk menyemak pesanan belum berbayar. **Cuba demo kedai kuih** menggunakan data contoh berasingan. Rekod kaunter POS kekal dalam akaun juruwang.
+Dalam Studio 0.5.1, pilih **Ringkasan → Tambah produk** untuk memasukkan nama, harga dan penerangan. Produk ini boleh digunakan di Studio pemasaran, WhatsApp AI, POS dan Penjana Poster. Kaunter baharu menyemak harga ketika jualan. Semua juruwang di kaunter tersebut boleh melihat nama dan harga. Stok peribadi dan resit disimpan dalam akaun masing-masing.
 
-Dalam Studio 0.5.0, pilih **Papan pemuka → Studio pemasaran** untuk menyimpan projek produk, mencari rujukan daripada PriceCatcher dan Wikipedia, menilai pasaran Malaysia serta menyediakan halaman jualan, Meta Ads dan draf media sosial. **Penjana Poster** mengeksport PNG setempat. Cadangan AI menggunakan sambungan lalai peribadi. Semak setiap hasil sebelum digunakan.
+Di hos tempatan, tetamu boleh memilih **WhatsApp AI → Papar kod QR** dan mengimbasnya melalui Peranti terpaut di telefon. Baileys ialah aplikasi tidak rasmi. Semak setiap balasan sebelum menghantar. Pilihan Meta Cloud API masih tersedia. Gunakan pelan ChatGPT untuk reka bentuk poster dan API imej yang serasi untuk menjana gambar terus dalam Studio.
 
-Pilih **WhatsApp AI** untuk menyediakan balasan dan mengesahkan penghantaran. Penerimaan mesej sebenar memerlukan Meta Cloud API dan laluan webhook HTTPS. **POS** menerbitkan kaunter berasingan. Daftar akaun juruwang pada URL kaunter. Dalam tetapan sistem, **Tutup Studio sahaja** mengekalkan kaunter selagi peranti dan hos aplikasi berjalan.
+In Studio 0.5.1, add a product on **Overview**. Marketing, WhatsApp drafts and posters can use the shared details. New POS counters show names and prices to signed-in cashiers, check prices on checkout and keep cashier sales private. Pause Studio to keep published counters running on the host.
 
-Choose a month on **Overview** to inspect the net balance, daily or weekly trends and sales channels. Select **Awaiting payment** for unpaid orders. **Try kuih shop demo** keeps sample records separate. Published POS sales remain in the cashier account.
-
-In Studio 0.5.0, open **Dashboard → Marketing studio** to research a product, save a campaign brief, plan Meta Ads or draft social posts. Export a poster locally or open a separate POS project. Sign in to the published counter to manage a private catalogue and cash sales. Reviewed WhatsApp replies use your preferred AI connection. Real messages require Meta Cloud API and an HTTPS webhook.
+Local guests can link WhatsApp via the unofficial Baileys QR option. Review each reply before sending. The optional Meta Cloud API requires a personal workspace. Create posters locally, design with a ChatGPT plan or generate images directly with an image API.
 
 [Setup and data handling](https://github.com/haxhim/BuatanMalaysia-AI#buma-business-tools)
 
