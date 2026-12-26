@@ -22,6 +22,23 @@ Connect **WhatsApp AI** using unofficial Baileys QR or the optional Meta Cloud A
 
 [Setup and data handling](https://github.com/haxhim/BuatanMalaysia-AI#buma-business-tools)
 
+### Direktori 27 alat / 27-tool directory
+
+Buka **Papan pemuka → Ringkasan** atau pilih ikon grid. Cari alat mengikut tugas. Anda boleh menukar alat tanpa meninggalkan papan pemuka. Gunakan binaan Studio yang menyertakan direktori ini. Memasang fail manifest sahaja tidak mengemas kini kod Studio.
+
+| Bahagian | Contoh kerja |
+| --- | --- |
+| Kepimpinan | Semak ringkasan harian, prestasi saluran, tenaga kerja dan aliran tunai. Tanya AI melalui teks atau suara. |
+| Jualan dan pemasaran | Terbitkan borang, urus prospek dan tawaran, sediakan iklan dan kempen mengikut kebenaran penerima. |
+| Kakitangan dan HR | Urus calon, pekerja, syif, cuti, slip gaji, tuntutan, penilaian dan nota mesyuarat. |
+| Kewangan dan akaun | Sediakan invois daripada tawaran yang berjaya, semak resit, padankan penyata bank dan lihat laporan SST. |
+
+Gunakan amaun berkanun yang telah disemak. Penghantaran MyInvois hanya untuk persekitaran ujian. Tiada pindahan wang atau pemfailan cukai. Sambungan luaran memerlukan tetapan hos.
+
+In an updated Studio build, open **Dashboard → Overview** or the grid button. Search across Leadership, Sales & marketing, People & HR, and Finance & accounts. Turn a won deal into an invoice, review a receipt photo or reconcile a statement. Each installation has separate records. Installing the manifest alone cannot update the Studio runtime.
+
+Follow-ups start in review mode. The signed-in owner can enable automatic handoffs for new opted-in events while local Studio runs. Ad drafts remain paused, payroll uses verified inputs and MyInvois uses the sandbox. No money transfers or tax filing. See the Studio README for provider settings, photo support and microphone requirements.
+
 ## Bina dengan AI / Build with AI
 
 Cuba pratonton projek, pilih cadangan atau sunting arahan sendiri dan beri nama projek. Pilih **Buka ruang AI**, semak draf dan tekan **Hantar arahan** untuk menghubungi penyedia AI yang dikonfigurasi dalam Studio.
