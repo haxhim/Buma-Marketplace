@@ -1,22 +1,18 @@
 # Buma Business
 
-Bina kedai, sistem stok dan invois dengan AI. Semak jualan, uji harga baharu dan susun kempen pemasaran untuk perniagaan anda.
+Dalam [Buma AI Studio](https://github.com/haxhim/BuatanMalaysia-AI/releases/latest), buka **Buma Business → Ringkasan**. Pilih daripada 27 alat untuk menyemak prestasi kedai, mengurus pasukan dan merancang kempen. Rekod contoh diasingkan daripada rekod anda.
 
-Semua transaksi, harga dan kod pesanan ialah rekaan. Mulakan dengan kuiz jualan, kemudian gunakan produk terlaris sebagai fokus kalendar kandungan.
-
-Build a shop, inventory system and invoice tool with AI. Review sales, test new prices and plan a campaign for your business.
-
-All transactions, prices and order codes are fictional. Start with the sales quiz, then feature the best-selling product in the content calendar.
+Open **Buma Business → Overview** in [Buma AI Studio](https://github.com/haxhim/BuatanMalaysia-AI/releases/latest). Choose from 27 tools to review sales, manage your team and plan campaigns. Demo records stay separate from your own.
 
 ## Papan pemuka / Dashboard
 
-Dalam Studio 0.5.2, tambahkan produk di **Ringkasan** tanpa had bilangan tetap. Ruang simpanan bergantung pada hos. Juruwang di POS yang dipautkan boleh melihat nama dan harga. Masukkan waktu operasi, penghantaran dan polisi pemulangan dalam **Pangkalan pengetahuan**.
+Gunakan Studio 0.6 atau lebih baharu untuk mengakses semua 27 alat. Tambahkan produk di **Ringkasan**. Ruang simpanan bergantung pada hos. Juruwang di POS yang dipautkan boleh melihat nama dan harga. Masukkan waktu operasi, penghantaran dan polisi pemulangan dalam **Pangkalan pengetahuan**.
 
 Di **Studio pemasaran → Meta Ads**, pilih matlamat dan ikuti 11 langkah secara manual atau tanya AI tentang langkah semasa. **Kalendar kandungan** menyediakan soalan susulan AI, tugasan, kapsyen dan cadangan waktu Malaysia. Semak dan simpan draf sebelum menyiarkan sendiri.
 
 **WhatsApp AI** menerima sambungan QR Baileys pihak ketiga atau Meta Cloud API. Hidupkan balasan automatik hanya jika mesej pelanggan dan maklumat kedai boleh dikongsi dengan AI pilihan anda. AI boleh terus membalas semasa Studio berjalan dengan sesi sah. Pelanggan boleh menghantar ADMIN atau STOP untuk menjeda AI, kemudian START untuk menyambung semula.
 
-In Studio 0.5.2, **Overview** has no fixed product count. Storage depends on the host. Linked cashiers see names and prices. Add customer-facing answers to **Knowledge base**. Use the 11-step manual guide or ask the Meta Ads coach in **Marketing studio**. The **Content calendar** can ask follow-up questions, suggest daily tasks, draft captions and recommend local posting times. Ads and posts require manual publication.
+Use Studio 0.6 or later for all 27 tools. Add products in **Overview**. Storage depends on the host. Linked cashiers see names and prices. Add customer-facing answers to **Knowledge base**. Use the 11-step manual guide or ask the Meta Ads coach in **Marketing studio**. The **Content calendar** can ask follow-up questions, suggest daily tasks, draft captions and recommend local posting times. Ads and posts require manual publication.
 
 Connect **WhatsApp AI** using unofficial Baileys QR or the optional Meta Cloud API. Opting in to **Auto AI reply** lets your selected provider receive new direct messages and relevant shop details and respond without review while Studio and the authorized session remain active. Customers can pause with ADMIN or STOP and resume with START.
 
@@ -96,4 +92,4 @@ Each activity includes an editable prompt in your chosen language.
 | Uji dua kapsyen jualan | Test two sales captions | Papan tugas / Task board |
 | Semakan tunai akhir hari | End-of-day cash check | Senarai semak / Checklist |
 
-[buma.json](./buma.json) · v1.2.0
+[buma.json](./buma.json) · v1.2.1

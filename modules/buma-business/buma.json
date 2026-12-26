@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "id": "buma-business",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "name": "Buma Business",
   "summary": {
-    "ms": "Bina laman kopitiam, kedai jahit atau studio fotografi. Cuba 10 templat laman web dalam Studio 0.4.0, 10 projek AI dan 10 aktiviti.",
-    "en": "Create a website for a coffee house, tailor or photo studio. Explore 10 website templates in Studio 0.4.0, 10 AI projects and 10 activities."
+    "ms": "Urus jualan, pemasaran, kakitangan dan kewangan dengan 27 alat dalam Studio 0.6 atau lebih baharu. Semak ringkasan harian, susun kempen dan sediakan invois.",
+    "en": "Manage sales, marketing, people and finances with 27 tools in Studio 0.6 or later. Review your daily briefing, plan campaigns and prepare invoices."
   },
-  "theme": "jade",
+  "theme": "violet",
   "workspace": "business",
   "templates": [
     {
