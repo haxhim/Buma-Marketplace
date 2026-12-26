@@ -41,9 +41,9 @@ Follow-ups start in review mode. The signed-in owner can enable automatic handof
 
 ## Bina dengan AI / Build with AI
 
-Cuba pratonton projek, pilih cadangan atau sunting arahan sendiri dan beri nama projek. Pilih **Buka ruang AI**, semak draf dan tekan **Hantar arahan** untuk menghubungi penyedia AI yang dikonfigurasi dalam Studio.
+Gunakan alat eksport dalam [panduan katalog](../../README.md) untuk mencuba projek di bawah. Buka templat laman web melalui **Templat → Templat modul**.
 
-Try the preview, choose a suggestion or edit the prompt, and name your project. Select **Open AI workspace**, review the draft and press **Send instruction** to contact the AI provider configured in Studio.
+Use the [catalogue export tool](../../README.md) for these ready-to-edit projects. Website starters are available under **Templates → Module templates**.
 
 | Pratonton | Bahasa Melayu | English | `kind` |
 | --- | --- | --- | --- |
@@ -60,9 +60,9 @@ Try the preview, choose a suggestion or edit the prompt, and name your project. 
 
 ## Templat laman web / Website templates
 
-Dalam Studio 0.4.0, buka **Templat laman web** untuk mencuba laman. Pilih **Gunakan templat** untuk mencipta projek atau **Simpan ke Templat saya** untuk menyimpan salinan sendiri. Data contoh dan pilihan dalam pratonton bersifat sementara.
+Dalam Studio, buka **Templat → Templat modul** untuk mencuba laman. Pilih **Gunakan templat** untuk mencipta projek atau **Simpan ke Templat saya** untuk menyimpan salinan sendiri. Data contoh dan pilihan dalam pratonton bersifat sementara.
 
-In Studio 0.4.0, open **Website templates** to try a site. Select **Use template** to start a project or **Save to My templates** to keep an independent copy. The previews use sample data and reset on reload.
+In Studio, open **Templates → Module templates** to try a site. Select **Use template** to start a project or **Save to My templates** to keep an independent copy. The previews use sample data and reset on reload.
 
 | Pratonton | Bahasa Melayu | English | ID |
 | --- | --- | --- | --- |

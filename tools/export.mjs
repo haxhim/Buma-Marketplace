@@ -5,8 +5,8 @@ import { pathToFileURL } from "node:url";
 // This developer command runs reviewed local source. Studio itself imports
 // only buma.json from GitHub. A fresh directory avoids overwriting work.
 const [pack, kind, lang, out] = process.argv.slice(2);
-if (!["kids","teens","uni","business"].includes(pack) || !["ms","en"].includes(lang) || !out)
- throw Error("Usage: node tools/export.mjs kids game ms ./my-kite");
+if (pack !== "business" || !["ms","en"].includes(lang) || !out)
+ throw Error("Usage: node tools/export.mjs business stock ms ./stok");
 const folder = new URL("../modules/buma-"+pack+"/",import.meta.url);
 const manifest = JSON.parse(await readFile(new URL("buma.json",folder),"utf8"));
 const sites = JSON.parse(await readFile(new URL("websites.json",folder),"utf8"));

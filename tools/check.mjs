@@ -4,11 +4,8 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const modules = fileURLToPath(new URL("../modules/", import.meta.url));
-const official = new Map(["kids", "teens", "uni", "business"].map((id) => ["buma-" + id, id]));
+const official = new Map([["buma-business", "business"]]);
 const builderKinds = {
-  kids: ["game", "cartoon", "animation", "music", "puzzle", "storybook", "paint", "space", "garden", "puppet"],
-  teens: ["poster", "chat", "portfolio", "beat", "film", "fashion", "arcade", "zine", "podcast", "club"],
-  uni: ["research", "study", "viva", "citations", "survey", "lab", "fyp", "campus", "revision", "internship"],
   business: ["sales", "pricing", "campaign", "invoice", "stock", "store", "crm", "cashflow", "brief", "booking"],
 };
 const activities = ["quiz", "cards", "checklist", "budget", "board", "sequence"];
@@ -223,6 +220,7 @@ function main() {
   for (const entry of readdirSync(modules, { withFileTypes: true })) {
     if (entry.name === ".DS_Store") continue;
     check(entry.isDirectory(), entry.name, "setiap entri modules/ mesti berupa folder modul");
+    check(official.has(entry.name), entry.name, "modul tiada dalam katalog rasmi");
     const counts = checkManifest(entry.name, ids);
     templates += counts.templates;
     builders += counts.builders;
